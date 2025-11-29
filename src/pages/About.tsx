@@ -1,4 +1,8 @@
 import empowermentImage from "@/assets/empowerment-fist.jpg";
+import esiNewtonImg from "@/assets/team-esi-newton.jpg";
+import brendaNewtonImg from "@/assets/team-brenda-newton.jpg";
+import joshuaAdekolaImg from "@/assets/team-joshua-adekola.jpg";
+import { BarChart, Bar, XAxis, YAxis, CartesianGrid, ResponsiveContainer } from "recharts";
 
 const About = () => {
   return (
@@ -133,6 +137,130 @@ const About = () => {
                 </span>
               </li>
             </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* Meet the Team Section */}
+      <section className="section-spacing">
+        <div className="container-custom">
+          <h2 className="font-display font-bold text-3xl md:text-4xl text-center mb-16">
+            Meet the Team
+          </h2>
+
+          {/* Team Members */}
+          <div className="grid md:grid-cols-3 gap-8 mb-16 max-w-5xl mx-auto">
+            <div className="text-center animate-fade-up">
+              <div className="relative w-64 h-64 mx-auto mb-4 overflow-hidden rounded-[3rem] bg-secondary">
+                <img
+                  src={esiNewtonImg}
+                  alt="Esi Newton"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <h3 className="font-display font-semibold text-xl text-primary">Esi Newton, President/Chairperson</h3>
+            </div>
+
+            <div className="text-center animate-fade-up" style={{ animationDelay: "0.1s" }}>
+              <div className="relative w-64 h-64 mx-auto mb-4 overflow-hidden rounded-[3rem] bg-muted">
+                <img
+                  src={brendaNewtonImg}
+                  alt="Brenda Newton"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <h3 className="font-display font-semibold text-xl text-primary">Brenda Newton, Director</h3>
+            </div>
+
+            <div className="text-center animate-fade-up" style={{ animationDelay: "0.2s" }}>
+              <div className="relative w-64 h-64 mx-auto mb-4 overflow-hidden rounded-[3rem] bg-muted">
+                <img
+                  src={joshuaAdekolaImg}
+                  alt="Joshua Adekola"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <h3 className="font-display font-semibold text-xl text-primary">Joshua Adekola, Vice Chairperson</h3>
+            </div>
+          </div>
+
+          {/* Awareness & Engagement Sections */}
+          <div className="grid md:grid-cols-2 gap-8 mb-16">
+            {/* Awareness Section */}
+            <div className="bg-[#C8E4F2] p-8 rounded-2xl animate-fade-up">
+              <h3 className="font-display font-bold text-2xl mb-6 text-[#2B6B84]">Awareness</h3>
+              <div className="space-y-4 text-[#2B6B84]">
+                <div>
+                  <h4 className="font-semibold mb-2">Stop Informed: Equipped You</h4>
+                  <p className="text-sm leading-relaxed">Understanding with the Latest Insights, Security and strategies, Driving Cyber Resilience, Digital Wellness, and Evolving Technology</p>
+                </div>
+                <div>
+                  <h4 className="font-semibold mb-2">Bridging Technology and Humanity:</h4>
+                  <p className="text-sm leading-relaxed">The intersections cybersecurity and why social health matters in digital defense.</p>
+                </div>
+                <div>
+                  <h4 className="font-semibold mb-2">Empowering Voices and Students:</h4>
+                  <p className="text-sm leading-relaxed">Highlighting untold stories of recovery, purpose through hands-on, purpose-driven learning programs.</p>
+                </div>
+                <div>
+                  <h4 className="font-semibold mb-2">The Future of Cyber Reseal How</h4>
+                  <p className="text-sm leading-relaxed">Collective protection, protect communities and safeguard global security.</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Engagement Section */}
+            <div className="bg-[#D4EEF7] p-8 rounded-2xl animate-fade-up" style={{ animationDelay: "0.1s" }}>
+              <h3 className="font-display font-bold text-2xl mb-6 text-[#2B6B84]">Engagement</h3>
+              <div className="space-y-4 text-[#2B6B84]">
+                <div>
+                  <p className="text-sm leading-relaxed">Your organization, institution, or community can partner with <span className="font-semibold">Guardian Tech Alliance</span> to co-create impactful security solutions, elevate your network programs, or workforce development efforts that build safer, more resilient digital ecosystems for all.</p>
+                </div>
+                <div>
+                  <h4 className="font-semibold mb-2">Partner Ways to Collaborate:</h4>
+                  <p className="text-sm leading-relaxed">Partner with us in cybersecurity education, digital wellness initiatives, or AI ethics research to advance your mission in connect, technology, funding, and purpose.</p>
+                </div>
+                <div>
+                  <h4 className="font-semibold mb-2">Request for Proposals:</h4>
+                  <p className="text-sm leading-relaxed">Submit partnership ideas, community projects, or research collaborations that align with our mission to empower, advance technology, funding, and purpose.</p>
+                </div>
+                <div>
+                  <h4 className="font-semibold mb-2">Join Our Advisory Network:</h4>
+                  <p className="text-sm leading-relaxed">Contribute expertise in cybersecurity, psychology, or education to guide our programs and help shape national standards for digital protection.</p>
+                </div>
+                <div>
+                  <h4 className="font-semibold mb-2">Volunteer or Mentor:</h4>
+                  <p className="text-sm leading-relaxed">Empower the next generation of defenders by mentoring veterans, students, or career changers, professionals in trauma-informed technical learning.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Digital Defense & Social Impact Chart */}
+          <div className="max-w-4xl mx-auto bg-card p-8 rounded-2xl shadow-xl animate-fade-up">
+            <h3 className="font-display font-bold text-2xl text-center mb-8">Digital Defense & Social Impact</h3>
+            <ResponsiveContainer width="100%" height={300}>
+              <BarChart
+                data={[
+                  { name: "Cyber Resilience", value: 180 },
+                  { name: "Bridging Tech with Mission", value: 165 },
+                  { name: "Voices Empowerment", value: 195 },
+                  { name: "Contributions", value: 120 },
+                ]}
+                margin={{ top: 20, right: 30, left: 20, bottom: 60 }}
+              >
+                <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
+                <XAxis 
+                  dataKey="name" 
+                  angle={-15}
+                  textAnchor="end"
+                  height={80}
+                  tick={{ fill: "hsl(var(--foreground))", fontSize: 12 }}
+                />
+                <YAxis tick={{ fill: "hsl(var(--foreground))" }} />
+                <Bar dataKey="value" fill="hsl(var(--primary))" radius={[8, 8, 0, 0]} />
+              </BarChart>
+            </ResponsiveContainer>
           </div>
         </div>
       </section>
