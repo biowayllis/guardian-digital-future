@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { Menu, X, Facebook, Instagram, Twitter } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { NavLink } from "@/components/NavLink";
+import guardianLogo from "@/assets/guardian-tech-logo.webp";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -34,13 +35,12 @@ const Navbar = () => {
       <div className="container-custom">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <Link to="/" className="flex items-center space-x-3">
-            <div className="w-12 h-12 bg-primary rounded-full flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-xl">G</span>
-            </div>
-            <span className="font-display font-bold text-xl hidden sm:block">
-              Guardian Tech Alliance
-            </span>
+          <Link to="/" className="flex items-center">
+            <img 
+              src={guardianLogo} 
+              alt="Guardian Tech Alliance Logo" 
+              className="h-12 w-auto"
+            />
           </Link>
 
           {/* Desktop Navigation */}
