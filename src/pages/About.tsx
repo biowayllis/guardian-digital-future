@@ -3,17 +3,17 @@ import esiNewtonImg from "@/assets/team-esi-newton.jpg";
 import brendaNewtonImg from "@/assets/team-brenda-newton.jpg";
 import joshuaAdekolaImg from "@/assets/team-joshua-adekola.jpg";
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, ResponsiveContainer } from "recharts";
-
 const About = () => {
-  return (
-    <div>
+  return <div>
       {/* Header Section */}
       <section className="section-spacing bg-gradient-to-br from-background to-muted">
         <div className="container-custom text-center">
           <h1 className="font-display font-bold text-4xl md:text-5xl lg:text-6xl mb-6 animate-fade-up">
             Empowering Purpose Through Technology
           </h1>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto animate-fade-up" style={{ animationDelay: "0.1s" }}>
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto animate-fade-up" style={{
+          animationDelay: "0.1s"
+        }}>
             Building a culture of protection, purpose, and empowerment
           </p>
         </div>
@@ -37,12 +37,10 @@ const About = () => {
                 technology—we empower people to become guardians of their digital future.
               </p>
             </div>
-            <div className="relative animate-fade-up" style={{ animationDelay: "0.2s" }}>
-              <img
-                src={empowermentImage}
-                alt="Empowerment symbol"
-                className="rounded-2xl shadow-xl w-full"
-              />
+            <div className="relative animate-fade-up" style={{
+            animationDelay: "0.2s"
+          }}>
+              <img src={empowermentImage} alt="Empowerment symbol" className="rounded-2xl shadow-xl w-full" />
             </div>
           </div>
         </div>
@@ -62,7 +60,9 @@ const About = () => {
                 to service. We help them translate their skills into rewarding cybersecurity careers.
               </p>
             </div>
-            <div className="bg-card p-8 rounded-2xl shadow-lg animate-fade-up" style={{ animationDelay: "0.1s" }}>
+            <div className="bg-card p-8 rounded-2xl shadow-lg animate-fade-up" style={{
+            animationDelay: "0.1s"
+          }}>
               <h3 className="font-display font-bold text-2xl mb-4">Students</h3>
               <p className="text-foreground/90 leading-relaxed">
                 Young learners eager to enter the tech field with cutting-edge skills. We provide
@@ -70,14 +70,18 @@ const About = () => {
                 challenges.
               </p>
             </div>
-            <div className="bg-card p-8 rounded-2xl shadow-lg animate-fade-up" style={{ animationDelay: "0.2s" }}>
+            <div className="bg-card p-8 rounded-2xl shadow-lg animate-fade-up" style={{
+            animationDelay: "0.2s"
+          }}>
               <h3 className="font-display font-bold text-2xl mb-4">Career Changers</h3>
               <p className="text-foreground/90 leading-relaxed">
                 Professionals seeking new opportunities in cybersecurity and technology. We offer
                 pathways that honor their existing experience while building new technical expertise.
               </p>
             </div>
-            <div className="bg-card p-8 rounded-2xl shadow-lg animate-fade-up" style={{ animationDelay: "0.3s" }}>
+            <div className="bg-card p-8 rounded-2xl shadow-lg animate-fade-up" style={{
+            animationDelay: "0.3s"
+          }}>
               <h3 className="font-display font-bold text-2xl mb-4">Underserved Communities</h3>
               <p className="text-foreground/90 leading-relaxed">
                 Individuals who face barriers to entry in tech. We create accessible programs that
@@ -152,33 +156,25 @@ const About = () => {
           <div className="grid md:grid-cols-3 gap-8 mb-16 max-w-5xl mx-auto">
             <div className="text-center animate-fade-up">
               <div className="relative w-64 h-64 mx-auto mb-4 overflow-hidden rounded-[3rem] bg-secondary">
-                <img
-                  src={esiNewtonImg}
-                  alt="Esi Newton"
-                  className="w-full h-full object-cover"
-                />
+                <img alt="Esi Newton" className="w-full h-full object-cover" src="/lovable-uploads/9324359f-eff5-48ca-b0bb-9f4f954f12a0.jpg" />
               </div>
               <h3 className="font-display font-semibold text-xl text-primary">Esi Newton, President/Chairperson</h3>
             </div>
 
-            <div className="text-center animate-fade-up" style={{ animationDelay: "0.1s" }}>
+            <div className="text-center animate-fade-up" style={{
+            animationDelay: "0.1s"
+          }}>
               <div className="relative w-64 h-64 mx-auto mb-4 overflow-hidden rounded-[3rem] bg-muted">
-                <img
-                  src={brendaNewtonImg}
-                  alt="Brenda Newton"
-                  className="w-full h-full object-cover"
-                />
+                <img alt="Brenda Newton" className="w-full h-full object-cover" src="/lovable-uploads/2d103d3a-0b97-48c2-80da-6ef051854085.webp" />
               </div>
               <h3 className="font-display font-semibold text-xl text-primary">Brenda Newton, Director</h3>
             </div>
 
-            <div className="text-center animate-fade-up" style={{ animationDelay: "0.2s" }}>
+            <div className="text-center animate-fade-up" style={{
+            animationDelay: "0.2s"
+          }}>
               <div className="relative w-64 h-64 mx-auto mb-4 overflow-hidden rounded-[3rem] bg-muted">
-                <img
-                  src={joshuaAdekolaImg}
-                  alt="Joshua Adekola"
-                  className="w-full h-full object-cover"
-                />
+                <img alt="Joshua Adekola" className="w-full h-full object-cover" src="/lovable-uploads/d28e12a0-2acd-4a19-8ee5-cac247e0106d.webp" />
               </div>
               <h3 className="font-display font-semibold text-xl text-primary">Joshua Adekola, Vice Chairperson</h3>
             </div>
@@ -210,7 +206,9 @@ const About = () => {
             </div>
 
             {/* Engagement Section */}
-            <div className="bg-[#D4EEF7] p-8 rounded-2xl animate-fade-up" style={{ animationDelay: "0.1s" }}>
+            <div className="bg-[#D4EEF7] p-8 rounded-2xl animate-fade-up" style={{
+            animationDelay: "0.1s"
+          }}>
               <h3 className="font-display font-bold text-2xl mb-6 text-[#2B6B84]">Engagement</h3>
               <div className="space-y-4 text-[#2B6B84]">
                 <div>
@@ -240,24 +238,32 @@ const About = () => {
           <div className="max-w-4xl mx-auto bg-card p-8 rounded-2xl shadow-xl animate-fade-up">
             <h3 className="font-display font-bold text-2xl text-center mb-8">Digital Defense & Social Impact</h3>
             <ResponsiveContainer width="100%" height={300}>
-              <BarChart
-                data={[
-                  { name: "Cyber Resilience", value: 180 },
-                  { name: "Bridging Tech with Mission", value: 165 },
-                  { name: "Voices Empowerment", value: 195 },
-                  { name: "Contributions", value: 120 },
-                ]}
-                margin={{ top: 20, right: 30, left: 20, bottom: 60 }}
-              >
+              <BarChart data={[{
+              name: "Cyber Resilience",
+              value: 180
+            }, {
+              name: "Bridging Tech with Mission",
+              value: 165
+            }, {
+              name: "Voices Empowerment",
+              value: 195
+            }, {
+              name: "Contributions",
+              value: 120
+            }]} margin={{
+              top: 20,
+              right: 30,
+              left: 20,
+              bottom: 60
+            }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
-                <XAxis 
-                  dataKey="name" 
-                  angle={-15}
-                  textAnchor="end"
-                  height={80}
-                  tick={{ fill: "hsl(var(--foreground))", fontSize: 12 }}
-                />
-                <YAxis tick={{ fill: "hsl(var(--foreground))" }} />
+                <XAxis dataKey="name" angle={-15} textAnchor="end" height={80} tick={{
+                fill: "hsl(var(--foreground))",
+                fontSize: 12
+              }} />
+                <YAxis tick={{
+                fill: "hsl(var(--foreground))"
+              }} />
                 <Bar dataKey="value" fill="hsl(var(--primary))" radius={[8, 8, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
@@ -275,8 +281,6 @@ const About = () => {
           </p>
         </div>
       </section>
-    </div>
-  );
+    </div>;
 };
-
 export default About;
