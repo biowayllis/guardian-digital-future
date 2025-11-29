@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Facebook, Instagram, Twitter } from "lucide-react";
+import guardianLogo from "@/assets/guardian-tech-logo-transparent.png";
 
 const Footer = () => {
   const quickLinks = [
@@ -17,14 +18,14 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
           {/* Logo & Mission */}
           <div className="space-y-4">
-            <div className="flex items-center space-x-3">
-              <div className="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
-                <span className="text-primary-foreground font-bold text-lg">G</span>
-              </div>
-              <span className="font-display font-bold text-lg">
-                Guardian Tech Alliance
-              </span>
-            </div>
+            <Link to="/" className="inline-block">
+              <img 
+                src={guardianLogo} 
+                alt="Guardian Tech Alliance Logo" 
+                className="h-16 w-auto"
+                style={{ filter: 'drop-shadow(0 2px 8px rgba(0, 0, 0, 0.15))' }}
+              />
+            </Link>
             <p className="text-sm text-secondary-foreground/80 leading-relaxed">
               Empowering communities through technology—training veterans, students, and career
               changers while integrating trauma-informed wellness to build safer digital futures.
