@@ -158,7 +158,7 @@ const About = () => {
               <div className="relative w-64 h-64 mx-auto mb-4 overflow-hidden rounded-[3rem] bg-secondary">
                 <img alt="Esi Newton" className="w-full h-full object-cover" src="/lovable-uploads/9324359f-eff5-48ca-b0bb-9f4f954f12a0.jpg" />
               </div>
-              <h3 className="font-display font-semibold text-xl text-primary">Esi Newton, President/Chairperson</h3>
+              <h3 className="font-display font-semibold text-xl text-primary">Pat Newton, President/Chairperson</h3>
             </div>
 
             <div className="text-center animate-fade-up" style={{
@@ -176,7 +176,7 @@ const About = () => {
               <div className="relative w-64 h-64 mx-auto mb-4 overflow-hidden rounded-[3rem] bg-muted">
                 <img alt="Joshua Adekola" className="w-full h-full object-cover" src="/lovable-uploads/d28e12a0-2acd-4a19-8ee5-cac247e0106d.webp" />
               </div>
-              <h3 className="font-display font-semibold text-xl text-primary">Joshua Adekola, Vice Chairperson</h3>
+              <h3 className="font-display font-semibold text-xl text-primary">Joshua Adekunle, Vice Chairperson</h3>
             </div>
           </div>
 
