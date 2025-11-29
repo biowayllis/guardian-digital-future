@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Shield, Users, Brain, Code, ArrowRight, Sparkles } from "lucide-react";
 import heroHandsImage from "@/assets/hero-hands.jpg";
-import communityBg from "@/assets/community-bg.jpg";
+import communityPeopleBg from "@/assets/community-people-bg.jpg";
 
 const Index = () => {
   const features = [
@@ -38,8 +38,8 @@ const Index = () => {
         {/* Background Image with Dark Overlay */}
         <div className="absolute inset-0 z-0">
           <img
-            src={communityBg}
-            alt="Community empowerment"
+            src={communityPeopleBg}
+            alt="Community empowerment and technology training"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black/70" />
