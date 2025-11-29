@@ -1,9 +1,51 @@
+import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Shield, Users, Brain, Code, ArrowRight, Sparkles } from "lucide-react";
 import heroHandsImage from "@/assets/hero-hands.jpg";
 import communityPeopleBg from "@/assets/community-people-bg.jpg";
+import veteransBg from "@/assets/veterans-cybersecurity-bg.jpg";
+import studentsBg from "@/assets/students-cybersecurity-bg.jpg";
+import careerChangersBg from "@/assets/career-changers-bg.jpg";
+import communityTechBg from "@/assets/community-tech-training-bg.jpg";
 
 const Index = () => {
+  const [currentSlide, setCurrentSlide] = useState(0);
+  const [isHovered, setIsHovered] = useState(false);
+
+  const heroSlides = [
+    {
+      image: communityPeopleBg,
+      alt: "Diverse community learning technology together",
+    },
+    {
+      image: veteransBg,
+      alt: "Veterans training in cybersecurity",
+    },
+    {
+      image: studentsBg,
+      alt: "Students learning cybersecurity skills",
+    },
+    {
+      image: careerChangersBg,
+      alt: "Career changers in digital forensics training",
+    },
+    {
+      image: communityTechBg,
+      alt: "Community members learning AI and technology",
+    },
+  ];
+
+  // Auto-rotate carousel
+  useEffect(() => {
+    if (isHovered) return;
+
+    const interval = setInterval(() => {
+      setCurrentSlide((prev) => (prev + 1) % heroSlides.length);
+    }, 5000); // Change slide every 5 seconds
+
+    return () => clearInterval(interval);
+  }, [isHovered, heroSlides.length]);
+
   const features = [
     {
       icon: Shield,
@@ -33,17 +75,28 @@ const Index = () => {
 
   return (
     <div className="overflow-hidden">
-      {/* Fullscreen Hero Section - Adventurous Resort Style */}
-      <section className="relative h-screen flex items-center justify-center">
-        {/* Background Image with Dark Overlay */}
-        <div className="absolute inset-0 z-0">
-          <img
-            src={communityPeopleBg}
-            alt="Community empowerment and technology training"
-            className="w-full h-full object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black/70" />
-        </div>
+      {/* Fullscreen Hero Carousel Section */}
+      <section 
+        className="relative h-screen flex items-center justify-center"
+        onMouseEnter={() => setIsHovered(true)}
+        onMouseLeave={() => setIsHovered(false)}
+      >
+        {/* Carousel Background Images */}
+        {heroSlides.map((slide, index) => (
+          <div
+            key={index}
+            className={`absolute inset-0 z-0 transition-opacity duration-1000 ${
+              index === currentSlide ? "opacity-100" : "opacity-0"
+            }`}
+          >
+            <img
+              src={slide.image}
+              alt={slide.alt}
+              className="w-full h-full object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black/70" />
+          </div>
+        ))}
 
         {/* Centered Content */}
         <div className="container-custom relative z-10 text-center">
@@ -85,6 +138,22 @@ const Index = () => {
               </Button>
             </div>
           </div>
+        </div>
+
+        {/* Navigation Dots */}
+        <div className="absolute bottom-24 left-1/2 -translate-x-1/2 z-20 flex gap-3">
+          {heroSlides.map((_, index) => (
+            <button
+              key={index}
+              onClick={() => setCurrentSlide(index)}
+              className={`transition-all duration-300 rounded-full ${
+                index === currentSlide
+                  ? "w-12 h-3 bg-white"
+                  : "w-3 h-3 bg-white/50 hover:bg-white/75"
+              }`}
+              aria-label={`Go to slide ${index + 1}`}
+            />
+          ))}
         </div>
 
         {/* Scroll Indicator */}
