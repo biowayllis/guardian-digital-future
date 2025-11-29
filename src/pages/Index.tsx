@@ -33,81 +33,64 @@ const Index = () => {
 
   return (
     <div className="overflow-hidden">
-      {/* Modern Hero Section with Community Background */}
-      <section className="relative min-h-[90vh] flex items-center">
-        {/* Background Image with Overlay */}
+      {/* Fullscreen Hero Section - Adventurous Resort Style */}
+      <section className="relative h-screen flex items-center justify-center">
+        {/* Background Image with Dark Overlay */}
         <div className="absolute inset-0 z-0">
           <img
             src={communityBg}
-            alt="Community background"
+            alt="Community empowerment"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-background/95 via-background/90 to-background/80" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black/70" />
         </div>
 
-        {/* Content */}
-        <div className="container-custom relative z-10 py-20">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="space-y-8">
-              <div className="inline-flex items-center space-x-2 bg-primary/10 border border-primary/20 rounded-full px-4 py-2 animate-fade-up">
-                <Sparkles className="w-4 h-4 text-primary" />
-                <span className="text-sm font-button font-semibold text-primary">
-                  Empowering Communities Through Technology
-                </span>
-              </div>
-              
-              <h1 className="font-display font-bold text-5xl md:text-6xl lg:text-7xl leading-tight text-balance animate-fade-up" style={{ animationDelay: "0.1s" }}>
-                Empowering People.{" "}
-                <span className="text-primary">Protecting Communities.</span>
-              </h1>
-              
-              <p className="text-xl md:text-2xl text-foreground/80 leading-relaxed animate-fade-up" style={{ animationDelay: "0.2s" }}>
-                Building a Safer Digital Future through technology training, trauma-informed wellness, and strategic partnerships.
-              </p>
-
-              <div className="bg-card/50 backdrop-blur-sm border border-border/50 rounded-2xl p-6 shadow-lg animate-fade-up" style={{ animationDelay: "0.3s" }}>
-                <p className="text-lg leading-relaxed text-foreground/90">
-                  Equipping communities through technology—training veterans, students, and career changers in cybersecurity, AI, and digital forensics while integrating trauma-informed wellness to build safer, resilient digital futures.
-                </p>
-              </div>
-
-              <div className="flex flex-col sm:flex-row gap-4 animate-fade-up" style={{ animationDelay: "0.4s" }}>
-                <Button
-                  asChild
-                  size="lg"
-                  className="bg-primary hover:bg-primary/90 text-primary-foreground font-button font-semibold text-lg group"
-                >
-                  <a href="#features" className="inline-flex items-center">
-                    Learn More
-                    <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />
-                  </a>
-                </Button>
-                <Button
-                  asChild
-                  size="lg"
-                  variant="outline"
-                  className="border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground font-button font-semibold text-lg"
-                >
-                  <a href="/contact">Get Started</a>
-                </Button>
-              </div>
+        {/* Centered Content */}
+        <div className="container-custom relative z-10 text-center">
+          <div className="max-w-5xl mx-auto space-y-8">
+            <div className="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-5 py-2 animate-fade-up">
+              <Sparkles className="w-4 h-4 text-white" />
+              <span className="text-sm font-button font-semibold text-white">
+                Empowering Communities Through Technology
+              </span>
             </div>
+            
+            <h1 className="font-display font-bold text-5xl md:text-6xl lg:text-8xl leading-tight text-white animate-fade-up" style={{ animationDelay: "0.1s" }}>
+              Empowering People.{" "}
+              <span className="text-primary">Protecting Communities.</span>
+            </h1>
+            
+            <p className="text-xl md:text-2xl lg:text-3xl text-white/90 leading-relaxed max-w-4xl mx-auto animate-fade-up" style={{ animationDelay: "0.2s" }}>
+              Building a Safer Digital Future through technology training, trauma-informed wellness, and strategic partnerships.
+            </p>
 
-            <div className="relative animate-fade-up" style={{ animationDelay: "0.3s" }}>
-              <div className="relative rounded-3xl overflow-hidden shadow-2xl">
-                <img
-                  src={heroHandsImage}
-                  alt="Hands clasped in solidarity"
-                  className="w-full object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent" />
-              </div>
-              {/* Floating stats cards */}
-              <div className="absolute -bottom-6 -left-6 bg-card border border-border rounded-2xl p-4 shadow-xl">
-                <div className="text-3xl font-bold text-primary">500+</div>
-                <div className="text-sm text-muted-foreground">Lives Transformed</div>
-              </div>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-up" style={{ animationDelay: "0.3s" }}>
+              <Button
+                asChild
+                size="lg"
+                className="bg-primary hover:bg-primary/90 text-primary-foreground font-button font-semibold text-lg group px-8 py-6"
+              >
+                <a href="#features" className="inline-flex items-center">
+                  Learn More
+                  <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />
+                </a>
+              </Button>
+              <Button
+                asChild
+                size="lg"
+                variant="outline"
+                className="border-2 border-white text-white hover:bg-white hover:text-foreground font-button font-semibold text-lg px-8 py-6"
+              >
+                <a href="/contact">Get Started</a>
+              </Button>
             </div>
+          </div>
+        </div>
+
+        {/* Scroll Indicator */}
+        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+          <div className="w-6 h-10 border-2 border-white/50 rounded-full flex items-start justify-center p-2">
+            <div className="w-1.5 h-3 bg-white/50 rounded-full" />
           </div>
         </div>
       </section>
