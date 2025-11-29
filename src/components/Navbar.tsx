@@ -39,7 +39,7 @@ const Navbar = () => {
             <img 
               src={guardianLogo} 
               alt="Guardian Tech Alliance Logo" 
-              className="h-16 w-auto"
+              className="h-16 w-auto mix-blend-multiply dark:mix-blend-screen"
             />
           </Link>
 
