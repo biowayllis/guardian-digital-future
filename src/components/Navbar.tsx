@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { Menu, X, Facebook, Instagram, Twitter } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { NavLink } from "@/components/NavLink";
-import guardianLogo from "@/assets/guardian-tech-logo.webp";
+import guardianLogo from "@/assets/guardian-tech-logo-transparent.png";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -39,8 +39,7 @@ const Navbar = () => {
             <img 
               src={guardianLogo} 
               alt="Guardian Tech Alliance Logo" 
-              className="h-16 w-auto mix-blend-multiply dark:mix-blend-screen opacity-90"
-              style={{ filter: 'contrast(1.1) brightness(0.95)' }}
+              className="h-16 w-auto"
             />
           </Link>
 
