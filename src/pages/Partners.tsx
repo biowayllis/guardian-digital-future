@@ -1,5 +1,5 @@
 import PartnerCard from "@/components/PartnerCard";
-import steveImage from "@/assets/partner-steve.jpg";
+import steveImage from "@/assets/partner-steve-mack.jpg";
 import annaImage from "@/assets/partner-anna.jpg";
 import placeholderImage from "@/assets/partner-placeholder.jpg";
 
