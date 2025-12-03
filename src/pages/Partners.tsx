@@ -1,6 +1,6 @@
 import PartnerCard from "@/components/PartnerCard";
 import steveImage from "@/assets/partner-steve-mack.jpg";
-import annaImage from "@/assets/partner-anna.jpg";
+import annaImage from "@/assets/partner-anna-garza.jpg";
 import placeholderImage from "@/assets/partner-placeholder.jpg";
 
 const Partners = () => {
