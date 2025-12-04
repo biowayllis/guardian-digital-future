@@ -21,16 +21,16 @@ All colors MUST be HSL.
     --popover-foreground: 0 0% 7%;
 
     /* Brand Colors */
-    --primary: 142 65% 32%; /* Guardian Green #1F8A3C */
+    --primary: 248 80% 15%; /* Deep Purple/Indigo #0D0A30 */
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 210 78% 8%; /* Deep blue/black #101820 */
+    --secondary: 248 70% 20%; /* Slightly lighter purple */
     --secondary-foreground: 0 0% 100%;
 
     --muted: 40 15% 85%;
     --muted-foreground: 0 0% 40%;
 
-    --accent: 142 50% 45%; /* Lighter green accent */
+    --accent: 248 65% 35%; /* Lighter purple accent */
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 72% 51%;
@@ -38,24 +38,24 @@ All colors MUST be HSL.
 
     --border: 0 0% 0% / 0.1; /* Soft borders */
     --input: 40 15% 80%;
-    --ring: 142 65% 32%;
+    --ring: 248 80% 15%;
 
     --radius: 0.75rem;
 
     /* Custom Design Tokens */
-    --hero-gradient: linear-gradient(135deg, hsl(142 65% 32%) 0%, hsl(142 50% 42%) 100%);
+    --hero-gradient: linear-gradient(135deg, hsl(248 80% 15%) 0%, hsl(248 65% 25%) 100%);
     --shadow-soft: 0 4px 20px hsl(0 0% 0% / 0.08);
     --shadow-card: 0 8px 30px hsl(0 0% 0% / 0.12);
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 
     --sidebar-background: 40 20% 89%;
     --sidebar-foreground: 0 0% 7%;
-    --sidebar-primary: 142 65% 32%;
+    --sidebar-primary: 248 80% 15%;
     --sidebar-primary-foreground: 0 0% 100%;
     --sidebar-accent: 40 20% 93%;
     --sidebar-accent-foreground: 0 0% 7%;
     --sidebar-border: 0 0% 0% / 0.1;
-    --sidebar-ring: 142 65% 32%;
+    --sidebar-ring: 248 80% 15%;
   }
 
   .dark {
@@ -68,33 +68,33 @@ All colors MUST be HSL.
     --popover: 210 50% 10%;
     --popover-foreground: 0 0% 95%;
 
-    --primary: 142 60% 45%;
+    --primary: 248 70% 50%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 210 50% 15%;
+    --secondary: 248 50% 25%;
     --secondary-foreground: 0 0% 95%;
 
-    --muted: 210 30% 20%;
+    --muted: 248 30% 20%;
     --muted-foreground: 0 0% 65%;
 
-    --accent: 142 55% 40%;
+    --accent: 248 60% 45%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 62% 50%;
     --destructive-foreground: 0 0% 100%;
 
     --border: 0 0% 100% / 0.1;
-    --input: 210 30% 20%;
-    --ring: 142 60% 45%;
+    --input: 248 30% 20%;
+    --ring: 248 70% 50%;
 
     --sidebar-background: 210 78% 8%;
     --sidebar-foreground: 0 0% 95%;
-    --sidebar-primary: 142 60% 45%;
+    --sidebar-primary: 248 70% 50%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 210 50% 15%;
+    --sidebar-accent: 248 50% 25%;
     --sidebar-accent-foreground: 0 0% 95%;
     --sidebar-border: 0 0% 100% / 0.1;
-    --sidebar-ring: 142 60% 45%;
+    --sidebar-ring: 248 70% 50%;
   }
 }
 
