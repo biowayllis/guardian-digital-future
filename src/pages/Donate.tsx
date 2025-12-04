@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Heart, Users, GraduationCap, Shield } from "lucide-react";
+import DonationForm from "@/components/DonationForm";
 
 const Donate = () => {
   const impactAreas = [
@@ -167,6 +168,9 @@ const Donate = () => {
           </p>
         </div>
       </section>
+
+      {/* Donation Form Section */}
+      <DonationForm />
 
       {/* Final CTA */}
       <section className="section-spacing bg-gradient-to-br from-primary to-accent text-primary-foreground">
