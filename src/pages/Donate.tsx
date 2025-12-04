@@ -117,37 +117,52 @@ const Donate = () => {
 
       {/* Donation Levels */}
       <section className="section-spacing">
-        <div className="container-custom max-w-5xl mx-auto">
-          <h2 className="font-display font-bold text-3xl md:text-4xl text-center mb-10">
-            Donation Levels
+        <div className="container-custom max-w-6xl mx-auto">
+          <h2 className="font-display font-bold text-3xl md:text-4xl text-primary mb-3">
+            How Your Gift Helps
           </h2>
-          <div className="grid md:grid-cols-3 gap-6">
-            <div className="bg-card p-8 rounded-2xl shadow-lg border-2 border-transparent hover:border-primary transition-all">
-              <h3 className="font-display font-bold text-2xl mb-3">Guardian</h3>
-              <p className="text-3xl font-bold text-primary mb-4">$50</p>
-              <p className="text-foreground/80">
-                Provides study materials and resources for one student
+          <p className="text-muted-foreground mb-10">
+            Every contribution strengthens the shield protecting our communities.
+          </p>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="bg-card p-6 rounded-lg border border-border/50 hover:shadow-lg transition-all duration-300">
+              <span className="text-xs font-button font-semibold text-primary uppercase tracking-wider">
+                Starter Impact
+              </span>
+              <p className="text-3xl md:text-4xl font-bold text-foreground mt-2 mb-3">$100</p>
+              <p className="text-sm text-muted-foreground leading-relaxed">
+                Funds online safety training for one youth or family.
               </p>
             </div>
-            <div className="bg-card p-8 rounded-2xl shadow-lg border-2 border-primary scale-105">
-              <div className="inline-block bg-primary text-primary-foreground px-3 py-1 rounded-full text-sm font-button font-semibold mb-3">
-                Most Popular
-              </div>
-              <h3 className="font-display font-bold text-2xl mb-3">Defender</h3>
-              <p className="text-3xl font-bold text-primary mb-4">$250</p>
-              <p className="text-foreground/80">
-                Covers certification exam fees for one student
+            <div className="bg-card p-6 rounded-lg border border-border/50 hover:shadow-lg transition-all duration-300">
+              <span className="text-xs font-button font-semibold text-primary uppercase tracking-wider">
+                Learning Tools
+              </span>
+              <p className="text-3xl md:text-4xl font-bold text-foreground mt-2 mb-3">$150</p>
+              <p className="text-sm text-muted-foreground leading-relaxed">
+                Provides cybersecurity course materials and labs.
               </p>
             </div>
-            <div className="bg-card p-8 rounded-2xl shadow-lg border-2 border-transparent hover:border-primary transition-all">
-              <h3 className="font-display font-bold text-2xl mb-3">Champion</h3>
-              <p className="text-3xl font-bold text-primary mb-4">$1,000</p>
-              <p className="text-foreground/80">
-                Sponsors a full scholarship for one student's training program
+            <div className="bg-card p-6 rounded-lg border border-border/50 hover:shadow-lg transition-all duration-300">
+              <span className="text-xs font-button font-semibold text-primary uppercase tracking-wider">
+                Resilience Support
+              </span>
+              <p className="text-3xl md:text-4xl font-bold text-foreground mt-2 mb-3">$350</p>
+              <p className="text-sm text-muted-foreground leading-relaxed">
+                Supports trauma-informed counseling & mentorship.
+              </p>
+            </div>
+            <div className="bg-card p-6 rounded-lg border border-border/50 hover:shadow-lg transition-all duration-300">
+              <span className="text-xs font-button font-semibold text-primary uppercase tracking-wider">
+                Scholarship
+              </span>
+              <p className="text-3xl md:text-4xl font-bold text-foreground mt-2 mb-3">$1,000+</p>
+              <p className="text-sm text-muted-foreground leading-relaxed">
+                Funds certification + workforce placement pathways.
               </p>
             </div>
           </div>
-          <p className="text-center text-muted-foreground mt-8">
+          <p className="text-center text-muted-foreground mt-10 text-sm">
             All donations are tax-deductible. Custom amounts are welcome and deeply appreciated.
           </p>
         </div>
