@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Check, Heart } from "lucide-react";
+import { useToast } from "@/hooks/use-toast";
 
 const donationAmounts = [
   { value: 50, label: "$50" },
@@ -18,21 +19,72 @@ const amountDescriptions: Record<number, string> = {
 };
 
 const DonationForm = () => {
+  const { toast } = useToast();
   const [frequency, setFrequency] = useState<"one-time" | "monthly">("one-time");
   const [selectedAmount, setSelectedAmount] = useState<number>(300);
   const [customAmount, setCustomAmount] = useState<string>("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
   const handleAmountSelect = (amount: number) => {
     setSelectedAmount(amount);
     setCustomAmount("");
+    setError(null);
   };
 
   const handleCustomAmountChange = (value: string) => {
     const numericValue = value.replace(/[^0-9]/g, "");
     setCustomAmount(numericValue);
+    setError(null);
     if (numericValue) {
       setSelectedAmount(parseInt(numericValue, 10));
     }
+  };
+
+  const validateAmount = (): boolean => {
+    const amount = customAmount ? parseInt(customAmount, 10) : selectedAmount;
+    
+    if (!amount || amount <= 0) {
+      setError("Please enter a valid donation amount");
+      return false;
+    }
+    
+    if (amount < 5) {
+      setError("Minimum donation amount is $5");
+      return false;
+    }
+    
+    if (amount > 100000) {
+      setError("For donations over $100,000, please contact us directly");
+      return false;
+    }
+    
+    return true;
+  };
+
+  const handleSubmit = async () => {
+    if (!validateAmount()) {
+      toast({
+        variant: "destructive",
+        title: "Invalid Amount",
+        description: error || "Please enter a valid donation amount",
+      });
+      return;
+    }
+
+    setIsSubmitting(true);
+    
+    // Simulate processing
+    await new Promise((resolve) => setTimeout(resolve, 1500));
+    
+    const amount = customAmount ? parseInt(customAmount, 10) : selectedAmount;
+    
+    toast({
+      title: "Thank you for your generosity!",
+      description: `Your ${frequency === "monthly" ? "monthly " : ""}donation of $${amount.toLocaleString()} is being processed.`,
+    });
+    
+    setIsSubmitting(false);
   };
 
   const displayAmount = customAmount || selectedAmount;
@@ -108,15 +160,22 @@ const DonationForm = () => {
             </div>
 
             {/* Custom Amount Input */}
-            <div className="relative">
-              <span className="absolute left-4 top-1/2 -translate-y-1/2 text-xl font-semibold text-foreground">$</span>
-              <Input
-                type="text"
-                placeholder="Other amount"
-                value={customAmount}
-                onChange={(e) => handleCustomAmountChange(e.target.value)}
-                className="pl-9 h-14 text-xl font-semibold border-border focus:border-primary"
-              />
+            <div className="space-y-2">
+              <div className="relative">
+                <span className="absolute left-4 top-1/2 -translate-y-1/2 text-xl font-semibold text-foreground">$</span>
+                <Input
+                  type="text"
+                  placeholder="Other amount"
+                  value={customAmount}
+                  onChange={(e) => handleCustomAmountChange(e.target.value)}
+                  className={`pl-9 h-14 text-xl font-semibold border-border focus:border-primary ${
+                    error ? "border-destructive focus:border-destructive" : ""
+                  }`}
+                />
+              </div>
+              {error && (
+                <p className="text-sm text-destructive font-medium">{error}</p>
+              )}
             </div>
 
             {/* Description */}
@@ -133,9 +192,11 @@ const DonationForm = () => {
             {/* Continue Button */}
             <Button
               size="lg"
-              className="w-full h-14 bg-primary hover:bg-primary/90 text-primary-foreground font-button font-bold text-lg"
+              onClick={handleSubmit}
+              disabled={isSubmitting}
+              className="w-full h-14 bg-primary hover:bg-primary/90 text-primary-foreground font-button font-bold text-lg disabled:opacity-70"
             >
-              Continue →
+              {isSubmitting ? "Processing..." : "Continue →"}
             </Button>
 
             {/* Footer Note */}
