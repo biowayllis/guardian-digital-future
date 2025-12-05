@@ -2,7 +2,14 @@ import empowermentImage from "@/assets/empowerment-fist.jpg";
 import esiNewtonImg from "@/assets/team-esi-newton.jpg";
 import brendaNewtonImg from "@/assets/team-brenda-newton.jpg";
 import joshuaAdekolaImg from "@/assets/team-joshua-adekola.jpg";
-import { BarChart, Bar, XAxis, YAxis, CartesianGrid, ResponsiveContainer } from "recharts";
+import { BarChart, Bar, XAxis, YAxis, CartesianGrid, ResponsiveContainer, Cell } from "recharts";
+
+const chartData = [
+  { name: "Cyber Resilience", value: 180, color: "#E74C6B" },
+  { name: "Bridging Tech with Mission", value: 165, color: "#5B8DEF" },
+  { name: "Voices Empowerment", value: 195, color: "#4CAF50" },
+  { name: "Contributions", value: 120, color: "#FF9800" },
+];
 const About = () => {
   return <div>
       {/* Header Section */}
@@ -238,33 +245,25 @@ const About = () => {
           <div className="max-w-4xl mx-auto bg-card p-8 rounded-2xl shadow-xl animate-fade-up">
             <h3 className="font-display font-bold text-2xl text-center mb-8">Digital Defense & Social Impact</h3>
             <ResponsiveContainer width="100%" height={300}>
-              <BarChart data={[{
-              name: "Cyber Resilience",
-              value: 180
-            }, {
-              name: "Bridging Tech with Mission",
-              value: 165
-            }, {
-              name: "Voices Empowerment",
-              value: 195
-            }, {
-              name: "Contributions",
-              value: 120
-            }]} margin={{
-              top: 20,
-              right: 30,
-              left: 20,
-              bottom: 60
-            }}>
+              <BarChart data={chartData} margin={{
+                top: 20,
+                right: 30,
+                left: 20,
+                bottom: 60
+              }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
                 <XAxis dataKey="name" angle={-15} textAnchor="end" height={80} tick={{
-                fill: "hsl(var(--foreground))",
-                fontSize: 12
-              }} />
+                  fill: "hsl(var(--foreground))",
+                  fontSize: 12
+                }} />
                 <YAxis tick={{
-                fill: "hsl(var(--foreground))"
-              }} />
-                <Bar dataKey="value" fill="#E74C6B" radius={[8, 8, 0, 0]} />
+                  fill: "hsl(var(--foreground))"
+                }} />
+                <Bar dataKey="value" radius={[8, 8, 0, 0]}>
+                  {chartData.map((entry, index) => (
+                    <Cell key={`cell-${index}`} fill={entry.color} />
+                  ))}
+                </Bar>
               </BarChart>
             </ResponsiveContainer>
           </div>
