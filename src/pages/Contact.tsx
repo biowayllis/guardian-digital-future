@@ -1,6 +1,6 @@
 import ContactForm from "@/components/ContactForm";
 import { Phone, Mail, MapPin } from "lucide-react";
-import hardDriveImage from "@/assets/hard-drive.jpg";
+import getInTouchImage from "@/assets/get-in-touch.jpg";
 
 const Contact = () => {
   return (
@@ -75,9 +75,9 @@ const Contact = () => {
 
               {/* Image */}
               <div className="relative rounded-2xl overflow-hidden shadow-xl mt-8">
-                <img
-                  src={hardDriveImage}
-                  alt="Technology and data storage"
+              <img
+                  src={getInTouchImage}
+                  alt="Diverse hands reaching together symbolizing community connection"
                   className="w-full object-cover"
                 />
               </div>
