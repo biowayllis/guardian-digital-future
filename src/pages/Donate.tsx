@@ -1,7 +1,9 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Heart, Users, GraduationCap, Shield } from "lucide-react";
-import DonationForm from "@/components/DonationForm";
+import { Heart, Users, GraduationCap, Shield, ExternalLink } from "lucide-react";
+
+// TODO: Replace this URL with your actual Squarespace donation page URL
+const SQUARESPACE_DONATION_URL = "https://your-squarespace-site.squarespace.com/donate";
 
 const Donate = () => {
   const impactAreas = [
@@ -43,9 +45,13 @@ const Donate = () => {
             size="lg"
             className="bg-primary hover:bg-primary/90 text-primary-foreground font-button font-bold text-xl px-12 py-7 animate-fade-up"
             style={{ animationDelay: "0.2s" }}
+            asChild
           >
-            <Heart className="mr-2 w-6 h-6" />
-            Donate Now
+            <a href={SQUARESPACE_DONATION_URL} target="_blank" rel="noopener noreferrer">
+              <Heart className="mr-2 w-6 h-6" />
+              Donate Now
+              <ExternalLink className="ml-2 w-5 h-5" />
+            </a>
           </Button>
         </div>
       </section>
@@ -169,8 +175,6 @@ const Donate = () => {
         </div>
       </section>
 
-      {/* Donation Form Section */}
-      <DonationForm />
 
       {/* Final CTA */}
       <section className="section-spacing bg-gradient-to-br from-primary to-accent text-primary-foreground">
@@ -185,8 +189,12 @@ const Donate = () => {
           <Button
             size="lg"
             className="bg-secondary hover:bg-secondary/90 text-secondary-foreground font-button font-bold text-xl px-12 py-7"
+            asChild
           >
-            Donate Now
+            <a href={SQUARESPACE_DONATION_URL} target="_blank" rel="noopener noreferrer">
+              Donate Now
+              <ExternalLink className="ml-2 w-5 h-5" />
+            </a>
           </Button>
           <p className="text-sm opacity-75 mt-6">
             Questions about donating? <a href="/contact" className="underline hover:no-underline">Contact us</a>
