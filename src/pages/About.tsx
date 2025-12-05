@@ -187,7 +187,7 @@ const About = () => {
               <h3 className="font-display font-bold text-2xl mb-6 text-[#2B6B84]">Awareness</h3>
               <div className="space-y-4 text-[#2B6B84]">
                 <div>
-                  <h4 className="font-semibold mb-2">Stop Informed: Equipped You</h4>
+                  <h4 className="font-semibold mb-2">Stay Informed</h4>
                   <p className="text-sm leading-relaxed">Understanding with the Latest Insights, Security and strategies, Driving Cyber Resilience, Digital Wellness, and Evolving Technology</p>
                 </div>
                 <div>
@@ -195,11 +195,11 @@ const About = () => {
                   <p className="text-sm leading-relaxed">The intersections cybersecurity and why social health matters in digital defense.</p>
                 </div>
                 <div>
-                  <h4 className="font-semibold mb-2">Empowering Voices and Students:</h4>
-                  <p className="text-sm leading-relaxed">Highlighting untold stories of recovery, purpose through hands-on, purpose-driven learning programs.</p>
+                  <h4 className="font-semibold mb-2">Empowering Veterans and Students:</h4>
+                  <p className="text-sm leading-relaxed">Highlighting untold stories of recovery, purpose through hands-on, purpose-driven learning programs. Building cybersecurity capacity through hands-on, purpose-driven learning programs.</p>
                 </div>
                 <div>
-                  <h4 className="font-semibold mb-2">The Future of Cyber Reseal How</h4>
+                  <h4 className="font-semibold mb-2">The Future of Cyber Peace   </h4>
                   <p className="text-sm leading-relaxed">Collective protection, protect communities and safeguard global security.</p>
                 </div>
               </div>
