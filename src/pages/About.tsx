@@ -264,7 +264,7 @@ const About = () => {
                 <YAxis tick={{
                 fill: "hsl(var(--foreground))"
               }} />
-                <Bar dataKey="value" fill="hsl(var(--primary))" radius={[8, 8, 0, 0]} />
+                <Bar dataKey="value" fill="#E74C6B" radius={[8, 8, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
