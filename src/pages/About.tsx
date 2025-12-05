@@ -2,7 +2,7 @@ import empowermentImage from "@/assets/empowerment-fist.jpg";
 import esiNewtonImg from "@/assets/team-esi-newton.jpg";
 import brendaNewtonImg from "@/assets/team-brenda-newton.jpg";
 import joshuaAdekolaImg from "@/assets/team-joshua-adekola.jpg";
-import { BarChart, Bar, XAxis, YAxis, CartesianGrid, ResponsiveContainer, Cell } from "recharts";
+import { BarChart, Bar, XAxis, YAxis, CartesianGrid, ResponsiveContainer, Cell, Tooltip } from "recharts";
 
 const chartData = [
   { name: "Cyber Resilience", value: 180, color: "#E74C6B" },
@@ -259,6 +259,15 @@ const About = () => {
                 <YAxis tick={{
                   fill: "hsl(var(--foreground))"
                 }} />
+                <Tooltip 
+                  contentStyle={{ 
+                    backgroundColor: "hsl(var(--card))", 
+                    border: "1px solid hsl(var(--border))",
+                    borderRadius: "8px"
+                  }}
+                  labelStyle={{ color: "hsl(var(--foreground))" }}
+                  cursor={{ fill: "hsl(var(--muted))", opacity: 0.3 }}
+                />
                 <Bar dataKey="value" radius={[8, 8, 0, 0]}>
                   {chartData.map((entry, index) => (
                     <Cell key={`cell-${index}`} fill={entry.color} />
