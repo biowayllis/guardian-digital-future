@@ -61,8 +61,8 @@ const Footer = () => {
               </p>
               <p className="text-sm text-secondary-foreground/80">
                 <strong>Email:</strong>{" "}
-                <a href="mailto:pnewton@guardiantechalliance.com" className="hover:text-primary transition-colors">
-                  pnewton@guardiantechalliance.com
+                <a href="mailto:engage@guardiantechalliance.com" className="hover:text-primary transition-colors">
+                  engage@guardiantechalliance.com
                 </a>
               </p>
               <div className="flex space-x-4 pt-2">
