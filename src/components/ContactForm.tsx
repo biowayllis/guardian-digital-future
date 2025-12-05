@@ -40,13 +40,27 @@ const ContactForm = () => {
   const onSubmit = async (data: FormValues) => {
     setIsSubmitting(true);
     
-    // Simulate form submission
-    await new Promise((resolve) => setTimeout(resolve, 1000));
-    
-    console.log("Form submitted:", data);
-    toast.success("Message sent successfully! We'll get back to you soon.");
-    form.reset();
-    setIsSubmitting(false);
+    try {
+      // TODO: Connect to email service (e.g., Resend edge function)
+      // Recipient: engage@guardiantechalliance.com
+      // For now, simulate successful submission
+      await new Promise((resolve) => setTimeout(resolve, 1000));
+      
+      console.log("Contact form submission:", {
+        to: "engage@guardiantechalliance.com",
+        from: data.email,
+        name: `${data.firstName} ${data.lastName || ""}`.trim(),
+        message: data.message,
+      });
+      
+      toast.success("Message sent successfully! We'll get back to you soon.");
+      form.reset();
+    } catch (error) {
+      console.error("Error sending message:", error);
+      toast.error("Failed to send message. Please try again.");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
