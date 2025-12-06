@@ -9,6 +9,7 @@ import Offerings from "./pages/Offerings";
 import Partners from "./pages/Partners";
 import Contact from "./pages/Contact";
 import Donate from "./pages/Donate";
+import ZeffyDonate from "./pages/ZeffyDonate";
 import NotFound from "./pages/NotFound";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -30,6 +31,7 @@ const App = () => (
             <Route path="/partners" element={<Partners />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/donate" element={<Donate />} />
+            <Route path="/donate/zeffy" element={<ZeffyDonate />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>
