@@ -30,10 +30,10 @@ const Partners = () => {
     },
     {
       name: "Jason Berg",
-      bio: "Bringing cutting-edge technology expertise and industry connections to support workforce development initiatives. Our technology partners help bridge the gap between education and employment opportunities in the tech sector.",
+      bio: "National-security and defense executive with expertise in advancing strategic initiatives, government partnerships, and mission-critical capabilities across armory, aerospace, technology, and public-safety domains.",
       imageSrc: jasonBergImage,
       imageAlt: "Jason Berg portrait",
-      linkedinUrl: "https://linkedin.com",
+      linkedinUrl: "https://www.linkedin.com/in/jasontberg/",
     },
     {
       name: "Education Partner",
