@@ -49,7 +49,7 @@ const Donate = () => {
             <iframe
               title="Donation form powered by Zeffy"
               src={ZEFFY_EMBED_URL}
-              style={{ width: "100%", minHeight: "700px", border: "none" }}
+              className="w-full border-none min-h-[500px] sm:min-h-[600px] md:min-h-[700px] lg:min-h-[800px]"
               allow="payment"
             />
           </div>
