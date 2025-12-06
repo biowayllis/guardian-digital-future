@@ -1,9 +1,12 @@
+import { useState } from "react";
 import { Card, CardContent } from "@/components/ui/card";
-import { Heart, Users, GraduationCap, Shield } from "lucide-react";
+import { Heart, Users, GraduationCap, Shield, Loader2 } from "lucide-react";
 
 const ZEFFY_EMBED_URL = "https://www.zeffy.com/en-US/embed/donation-form/defenders-are-made-not-born";
 
 const Donate = () => {
+  const [isLoading, setIsLoading] = useState(true);
+  
   const impactAreas = [
     {
       icon: GraduationCap,
@@ -48,12 +51,18 @@ const Donate = () => {
           <h2 className="font-display font-bold text-3xl md:text-4xl text-center mb-8">
             Make Your Donation
           </h2>
-          <div className="bg-card rounded-2xl shadow-xl overflow-hidden border border-border/50 p-4 sm:p-6 md:p-8">
+          <div className="bg-card rounded-2xl shadow-xl overflow-hidden border border-border/50 p-4 sm:p-6 md:p-8 relative">
+            {isLoading && (
+              <div className="absolute inset-0 flex items-center justify-center bg-card z-10">
+                <Loader2 className="w-10 h-10 text-primary animate-spin" />
+              </div>
+            )}
             <iframe
               title="Donation form powered by Zeffy"
               src={ZEFFY_EMBED_URL}
               className="w-full border-none rounded-xl min-h-[500px] sm:min-h-[600px] md:min-h-[700px] lg:min-h-[800px]"
               allow="payment"
+              onLoad={() => setIsLoading(false)}
             />
           </div>
         </div>
