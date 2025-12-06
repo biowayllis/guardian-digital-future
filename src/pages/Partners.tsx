@@ -3,6 +3,7 @@ import steveImage from "@/assets/partner-steve-mack.jpg";
 import annaImage from "@/assets/partner-anna-garza.jpg";
 import placeholderImage from "@/assets/partner-placeholder.jpg";
 import kenTappImage from "@/assets/partner-ken-tapp.png";
+import jasonBergImage from "@/assets/partner-jason-berg.jpeg";
 
 const Partners = () => {
   const partners = [
@@ -28,10 +29,10 @@ const Partners = () => {
       linkedinUrl: "https://linkedin.com",
     },
     {
-      name: "Technology Partner",
+      name: "Jason Berg",
       bio: "Bringing cutting-edge technology expertise and industry connections to support workforce development initiatives. Our technology partners help bridge the gap between education and employment opportunities in the tech sector.",
-      imageSrc: placeholderImage,
-      imageAlt: "Partner portrait",
+      imageSrc: jasonBergImage,
+      imageAlt: "Jason Berg portrait",
       linkedinUrl: "https://linkedin.com",
     },
     {
