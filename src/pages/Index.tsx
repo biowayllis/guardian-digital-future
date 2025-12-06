@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Shield, Users, Brain, Code, ArrowRight, Sun } from "lucide-react";
 import communityLearningBg from "@/assets/hero-community-learning.jpg";
@@ -78,7 +79,7 @@ const Index = () => {
                 </a>
               </Button>
               <Button asChild size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-foreground font-button font-semibold text-lg px-8 py-6">
-                <a href="/contact">Get Started</a>
+                <Link to="/contact">Get Started</Link>
               </Button>
             </div>
           </div>
@@ -179,10 +180,10 @@ const Index = () => {
                 We combine cutting-edge training in cybersecurity, AI, and digital forensics with trauma-informed wellness practices to create holistic, empowering learning experiences.
               </p>
               <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-button font-semibold text-lg group">
-                <a href="/offerings" className="inline-flex items-center">
+                <Link to="/offerings" className="inline-flex items-center">
                   Explore Our Offerings
                   <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />
-                </a>
+                </Link>
               </Button>
             </div>
 
