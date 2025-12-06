@@ -1,9 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Heart, Users, GraduationCap, Shield, ExternalLink } from "lucide-react";
-
-// TODO: Replace this URL with your actual Squarespace donation page URL
-const SQUARESPACE_DONATION_URL = "https://your-squarespace-site.squarespace.com/donate";
+import { Heart, Users, GraduationCap, Shield } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const Donate = () => {
   const impactAreas = [
@@ -47,11 +45,10 @@ const Donate = () => {
             style={{ animationDelay: "0.2s" }}
             asChild
           >
-            <a href={SQUARESPACE_DONATION_URL} target="_blank" rel="noopener noreferrer">
+            <Link to="/donate/zeffy">
               <Heart className="mr-2 w-6 h-6" />
               Donate Now
-              <ExternalLink className="ml-2 w-5 h-5" />
-            </a>
+            </Link>
           </Button>
         </div>
       </section>
@@ -191,10 +188,9 @@ const Donate = () => {
             className="bg-secondary hover:bg-secondary/90 text-secondary-foreground font-button font-bold text-xl px-12 py-7"
             asChild
           >
-            <a href={SQUARESPACE_DONATION_URL} target="_blank" rel="noopener noreferrer">
+            <Link to="/donate/zeffy">
               Donate Now
-              <ExternalLink className="ml-2 w-5 h-5" />
-            </a>
+            </Link>
           </Button>
           <p className="text-sm opacity-75 mt-6">
             Questions about donating? <a href="/contact" className="underline hover:no-underline">Contact us</a>
