@@ -60,12 +60,11 @@ const Index = () => {
       {/* Fullscreen Hero Carousel Section */}
       <section className="relative h-screen flex items-center justify-center" onMouseEnter={() => setIsHovered(true)} onMouseLeave={() => setIsHovered(false)}>
         {/* Carousel Background Images */}
-        {heroSlides.map((slide, index) => <div key={index} className={`absolute inset-0 z-0 transition-opacity duration-1000 ${index === currentSlide ? "opacity-100" : "opacity-0"}`}>
+        {heroSlides.map((slide, index) => <div key={index} className={`absolute inset-0 z-0 transition-opacity duration-1000 overflow-hidden ${index === currentSlide ? "opacity-100" : "opacity-0"}`}>
             <img 
               src={slide.image} 
               alt={slide.alt} 
-              className={`w-full h-full object-cover ${index === currentSlide ? "animate-ken-burns" : ""}`}
-              style={{ transformOrigin: index % 2 === 0 ? 'center center' : 'top left' }}
+              className={`w-full h-full object-cover ${index === currentSlide ? (index % 2 === 0 ? "animate-ken-burns" : "animate-ken-burns-alt") : ""}`}
             />
             <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black/70" />
           </div>)}
