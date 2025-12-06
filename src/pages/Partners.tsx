@@ -2,6 +2,7 @@ import PartnerCard from "@/components/PartnerCard";
 import steveImage from "@/assets/partner-steve-mack.jpg";
 import annaImage from "@/assets/partner-anna-garza.jpg";
 import placeholderImage from "@/assets/partner-placeholder.jpg";
+import kenTappImage from "@/assets/partner-ken-tapp.png";
 
 const Partners = () => {
   const partners = [
@@ -20,10 +21,10 @@ const Partners = () => {
       linkedinUrl: "https://linkedin.com",
     },
     {
-      name: "Community Partner",
+      name: "Ken Tapp",
       bio: "Dedicated to community empowerment, mental health collaboration, and trauma-informed technology contributions. Our partners bring diverse expertise in social services, mental health support, and community wellness to ensure holistic, compassionate training programs.",
-      imageSrc: placeholderImage,
-      imageAlt: "Partner portrait",
+      imageSrc: kenTappImage,
+      imageAlt: "Ken Tapp portrait",
       linkedinUrl: "https://linkedin.com",
     },
     {
