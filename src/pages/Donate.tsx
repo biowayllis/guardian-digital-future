@@ -1,12 +1,11 @@
-import { useState } from "react";
+import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Heart, Users, GraduationCap, Shield, Loader2 } from "lucide-react";
+import { Heart, Users, GraduationCap, Shield, ExternalLink } from "lucide-react";
 
-const ZEFFY_EMBED_URL = "https://www.zeffy.com/en-US/embed/donation-form/defenders-are-made-not-born";
+// TODO: Replace this URL with your actual Squarespace donation page URL
+const SQUARESPACE_DONATION_URL = "https://your-squarespace-site.squarespace.com/donate";
 
 const Donate = () => {
-  const [isLoading, setIsLoading] = useState(true);
-  
   const impactAreas = [
     {
       icon: GraduationCap,
@@ -42,29 +41,18 @@ const Donate = () => {
             Your donation empowers individuals to build safer digital futures through technology
             training, trauma-informed care, and community support.
           </p>
-        </div>
-      </section>
-
-      {/* Zeffy Donation Form Embed */}
-      <section className="section-spacing bg-muted/20">
-        <div className="container-custom max-w-4xl mx-auto">
-          <h2 className="font-display font-bold text-3xl md:text-4xl text-center mb-8">
-            Make Your Donation
-          </h2>
-          <div className="bg-card rounded-2xl shadow-xl overflow-hidden border border-border/50 p-4 sm:p-6 md:p-8 relative">
-            {isLoading && (
-              <div className="absolute inset-0 flex items-center justify-center bg-card z-10">
-                <Loader2 className="w-10 h-10 text-primary animate-spin" />
-              </div>
-            )}
-            <iframe
-              title="Donation form powered by Zeffy"
-              src={ZEFFY_EMBED_URL}
-              className="w-full border-none rounded-xl min-h-[500px] sm:min-h-[600px] md:min-h-[700px] lg:min-h-[800px]"
-              allow="payment"
-              onLoad={() => setIsLoading(false)}
-            />
-          </div>
+          <Button
+            size="lg"
+            className="bg-primary hover:bg-primary/90 text-primary-foreground font-button font-bold text-xl px-12 py-7 animate-fade-up"
+            style={{ animationDelay: "0.2s" }}
+            asChild
+          >
+            <a href={SQUARESPACE_DONATION_URL} target="_blank" rel="noopener noreferrer">
+              <Heart className="mr-2 w-6 h-6" />
+              Donate Now
+              <ExternalLink className="ml-2 w-5 h-5" />
+            </a>
+          </Button>
         </div>
       </section>
 
@@ -198,6 +186,16 @@ const Donate = () => {
             Every contribution, no matter the size, helps us empower more people to build safer,
             more secure digital futures.
           </p>
+          <Button
+            size="lg"
+            className="bg-secondary hover:bg-secondary/90 text-secondary-foreground font-button font-bold text-xl px-12 py-7"
+            asChild
+          >
+            <a href={SQUARESPACE_DONATION_URL} target="_blank" rel="noopener noreferrer">
+              Donate Now
+              <ExternalLink className="ml-2 w-5 h-5" />
+            </a>
+          </Button>
           <p className="text-sm opacity-75 mt-6">
             Questions about donating? <a href="/contact" className="underline hover:no-underline">Contact us</a>
           </p>
