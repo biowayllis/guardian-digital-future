@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Shield, Brain, Code, ArrowRight, CheckCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import studentsCodingImage from "@/assets/students-coding.jpg";
@@ -121,10 +122,10 @@ const Offerings = () => {
                     </div>
 
                     <Button asChild className={`bg-gradient-to-r ${service.gradient} hover:opacity-90 text-white font-button font-semibold group`}>
-                      <a href="/contact" className="inline-flex items-center">
+                      <Link to="/contact" className="inline-flex items-center">
                         Learn More
                         <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />
-                      </a>
+                      </Link>
                     </Button>
                   </div>
                 </div>
@@ -148,10 +149,10 @@ const Offerings = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button asChild size="lg" className="bg-white text-foreground hover:bg-white/90 font-button font-semibold">
-              <a href="/contact">Contact Us</a>
+              <Link to="/contact">Contact Us</Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white/10 font-button font-semibold">
-              <a href="/about">Learn About Our Mission</a>
+              <Link to="/about">Learn About Our Mission</Link>
             </Button>
           </div>
         </div>

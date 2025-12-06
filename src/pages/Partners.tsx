@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Heart, Users, Lightbulb, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import steveImage from "@/assets/partner-steve-mack.jpg";
@@ -153,10 +154,10 @@ const Partners = () => {
             mission of empowering communities through technology and trauma-informed care.
           </p>
           <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-button font-semibold group">
-            <a href="/contact" className="inline-flex items-center">
+            <Link to="/contact" className="inline-flex items-center">
               Get In Touch
               <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />
-            </a>
+            </Link>
           </Button>
         </div>
       </section>

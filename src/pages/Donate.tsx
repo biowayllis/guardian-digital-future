@@ -193,7 +193,7 @@ const Donate = () => {
             </Link>
           </Button>
           <p className="text-sm opacity-75 mt-6">
-            Questions about donating? <a href="/contact" className="underline hover:no-underline">Contact us</a>
+            Questions about donating? <Link to="/contact" className="underline hover:no-underline">Contact us</Link>
           </p>
         </div>
       </section>
