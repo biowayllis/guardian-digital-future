@@ -188,9 +188,10 @@ const Index = () => {
 
             {/* Right - Stacked Cards */}
             <div className="space-y-4">
-              <div className="group bg-background/5 backdrop-blur-sm border border-background/10 rounded-2xl p-6 hover:bg-background/10 transition-all duration-300">
+              {/* Cybersecurity - Deep Blue */}
+              <div className="group bg-gradient-to-r from-[hsl(203,78%,25%)]/20 to-[hsl(210,80%,18%)]/10 backdrop-blur-sm border border-[hsl(203,78%,45%)]/30 rounded-2xl p-6 hover:border-[hsl(203,78%,45%)]/60 transition-all duration-300">
                 <div className="flex items-center gap-4">
-                  <div className="w-14 h-14 bg-gradient-to-br from-primary to-accent rounded-xl flex items-center justify-center flex-shrink-0">
+                  <div className="w-14 h-14 bg-gradient-to-br from-[hsl(203,78%,35%)] to-[hsl(210,80%,25%)] rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
                     <Shield className="w-7 h-7 text-white" />
                   </div>
                   <div>
@@ -200,9 +201,10 @@ const Index = () => {
                 </div>
               </div>
 
-              <div className="group bg-background/5 backdrop-blur-sm border border-background/10 rounded-2xl p-6 hover:bg-background/10 transition-all duration-300">
+              {/* AI & ML - Vibrant Purple */}
+              <div className="group bg-gradient-to-r from-[hsl(270,60%,40%)]/20 to-[hsl(280,55%,35%)]/10 backdrop-blur-sm border border-[hsl(270,60%,50%)]/30 rounded-2xl p-6 hover:border-[hsl(270,60%,50%)]/60 transition-all duration-300">
                 <div className="flex items-center gap-4">
-                  <div className="w-14 h-14 bg-gradient-to-br from-accent to-primary rounded-xl flex items-center justify-center flex-shrink-0">
+                  <div className="w-14 h-14 bg-gradient-to-br from-[hsl(270,60%,45%)] to-[hsl(280,55%,35%)] rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
                     <Brain className="w-7 h-7 text-white" />
                   </div>
                   <div>
@@ -212,9 +214,10 @@ const Index = () => {
                 </div>
               </div>
 
-              <div className="group bg-background/5 backdrop-blur-sm border border-background/10 rounded-2xl p-6 hover:bg-background/10 transition-all duration-300">
+              {/* Forensics - Teal/Emerald */}
+              <div className="group bg-gradient-to-r from-[hsl(168,70%,35%)]/20 to-[hsl(175,65%,28%)]/10 backdrop-blur-sm border border-[hsl(168,70%,45%)]/30 rounded-2xl p-6 hover:border-[hsl(168,70%,45%)]/60 transition-all duration-300">
                 <div className="flex items-center gap-4">
-                  <div className="w-14 h-14 bg-gradient-to-br from-primary to-accent rounded-xl flex items-center justify-center flex-shrink-0">
+                  <div className="w-14 h-14 bg-gradient-to-br from-[hsl(168,70%,40%)] to-[hsl(175,65%,30%)] rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
                     <Code className="w-7 h-7 text-white" />
                   </div>
                   <div>
