@@ -39,7 +39,7 @@ const Navbar = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center">
             <img alt="Guardian Tech Alliance Logo" className="h-16 w-auto" style={{
-            filter: 'drop-shadow(0 2px 8px rgba(0, 0, 0, 0.15))'
+            filter: 'drop-shadow(0 3px 12px rgba(0, 0, 0, 0.35))'
           }} src={guardianLogo} />
           </Link>
 
