@@ -1,11 +1,13 @@
-import { ArrowLeft } from "lucide-react";
+import { useState } from "react";
+import { ArrowLeft, Loader2 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 
-// TODO: Replace this with your actual Zeffy form URL
 const ZEFFY_FORM_URL = "https://www.zeffy.com/embed/donation-form/defenders-are-made-not-born";
 
 const ZeffyDonate = () => {
+  const [isLoading, setIsLoading] = useState(true);
+
   return (
     <div className="min-h-screen bg-background">
       {/* Header */}
@@ -28,10 +30,19 @@ const ZeffyDonate = () => {
 
       {/* Zeffy Embed */}
       <div className="container-custom py-12">
-        <div className="max-w-3xl mx-auto bg-card rounded-2xl shadow-xl overflow-hidden">
+        <div className="max-w-3xl mx-auto bg-card rounded-2xl shadow-xl overflow-hidden relative">
+          {isLoading && (
+            <div className="absolute inset-0 flex items-center justify-center bg-card z-10">
+              <div className="text-center">
+                <Loader2 className="w-10 h-10 text-primary animate-spin mx-auto mb-4" />
+                <p className="text-muted-foreground">Loading donation form...</p>
+              </div>
+            </div>
+          )}
           <iframe
             src={ZEFFY_FORM_URL}
             title="Zeffy Donation Form"
+            onLoad={() => setIsLoading(false)}
             style={{
               width: "100%",
               minHeight: "800px",
