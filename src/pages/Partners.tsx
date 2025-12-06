@@ -23,7 +23,7 @@ const Partners = () => {
     },
     {
       name: "Ken Tapp",
-      bio: "Dedicated to community empowerment, mental health collaboration, and trauma-informed technology contributions. Our partners bring diverse expertise in social services, mental health support, and community wellness to ensure holistic, compassionate training programs.",
+      bio: "Aerospace growth leader, technology-driven Chairman, and strategic Company Secretary advancing innovation, resilience, and business performance. Experienced in guiding organizations toward scalable growth, operational excellence, and long-term impact across multiple sectors.",
       imageSrc: kenTappImage,
       imageAlt: "Ken Tapp portrait",
       linkedinUrl: "https://linkedin.com",
