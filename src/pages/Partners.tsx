@@ -35,13 +35,6 @@ const Partners = () => {
       imageAlt: "Jason Berg portrait",
       linkedinUrl: "https://www.linkedin.com/in/jasontberg/",
     },
-    {
-      name: "Education Partner",
-      bio: "Committed to accessible education and skills development for underserved communities. Our education partners provide curriculum expertise, mentorship programs, and pathways to certification and career advancement.",
-      imageSrc: placeholderImage,
-      imageAlt: "Partner portrait",
-      linkedinUrl: "https://linkedin.com",
-    },
   ];
 
   return (
