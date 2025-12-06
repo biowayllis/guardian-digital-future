@@ -35,27 +35,6 @@ const Index = () => {
 
     return () => clearInterval(interval);
   }, [isHovered, heroSlides.length]);
-  const features = [{
-    icon: Shield,
-    title: "Veterans",
-    description: "Supporting those who served with career transformation",
-    gradient: "from-primary/20 to-primary/5"
-  }, {
-    icon: Users,
-    title: "Students",
-    description: "Building the next generation of tech professionals",
-    gradient: "from-accent/20 to-accent/5"
-  }, {
-    icon: Brain,
-    title: "Career Changers",
-    description: "Empowering transitions into cybersecurity",
-    gradient: "from-primary/20 to-primary/5"
-  }, {
-    icon: Code,
-    title: "Community Programs",
-    description: "Accessible training for underserved communities",
-    gradient: "from-accent/20 to-accent/5"
-  }];
   return <div className="overflow-hidden">
       {/* Fullscreen Hero Carousel Section */}
       <section className="relative h-screen flex items-center justify-center" onMouseEnter={() => setIsHovered(true)} onMouseLeave={() => setIsHovered(false)}>
@@ -118,11 +97,14 @@ const Index = () => {
         </div>
       </section>
 
-      {/* Modern Features Grid */}
-      <section id="features" className="section-spacing relative">
-        <div className="container-custom">
+      {/* Who We Serve - Asymmetric Bento Grid */}
+      <section id="features" className="section-spacing relative overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-accent/5" />
+        
+        <div className="container-custom relative z-10">
           <div className="text-center mb-16">
-            <h2 className="font-display font-bold text-4xl md:text-5xl mb-4">
+            <span className="inline-block text-sm font-button font-semibold text-primary uppercase tracking-widest mb-4">Our Mission</span>
+            <h2 className="font-display font-bold text-4xl md:text-6xl mb-6">
               Who We Serve
             </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
@@ -130,66 +112,115 @@ const Index = () => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {features.map((feature, index) => <div key={feature.title} className="group relative animate-fade-up" style={{
-            animationDelay: `${index * 0.1}s`
-          }}>
-                <div className={`absolute inset-0 bg-gradient-to-br ${feature.gradient} rounded-3xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
-                <div className="relative bg-card border border-border hover:border-primary/50 rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 h-full">
-                  <div className="flex flex-col items-center text-center space-y-4">
-                    <div className="w-16 h-16 bg-gradient-to-br from-primary to-accent rounded-2xl flex items-center justify-center transform group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300">
-                      <feature.icon className="w-8 h-8 text-primary-foreground" />
-                    </div>
-                    <h3 className="font-display font-bold text-2xl">{feature.title}</h3>
-                    <p className="text-muted-foreground leading-relaxed">{feature.description}</p>
-                  </div>
-                </div>
-              </div>)}
+          {/* Bento Grid Layout */}
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+            {/* Large Feature Card - Veterans */}
+            <div className="group lg:col-span-2 lg:row-span-2 relative rounded-3xl overflow-hidden bg-gradient-to-br from-primary to-secondary p-8 md:p-12 min-h-[300px] md:min-h-[400px] flex flex-col justify-end animate-fade-up">
+              <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC4wNSI+PHBhdGggZD0iTTM2IDM0djItSDI0di0yaDEyek0zNiAyNHYySDI0di0yaDF6Ii8+PC9nPjwvZz48L3N2Zz4=')] opacity-50" />
+              <Shield className="w-16 h-16 text-white/80 mb-6 group-hover:scale-110 transition-transform duration-300" />
+              <h3 className="font-display font-bold text-3xl md:text-4xl text-white mb-3">Veterans</h3>
+              <p className="text-white/80 text-lg md:text-xl max-w-md">
+                Supporting those who served with meaningful career transformation into cybersecurity and tech leadership roles.
+              </p>
+            </div>
+
+            {/* Students Card */}
+            <div className="group relative rounded-3xl overflow-hidden bg-card border border-border p-6 md:p-8 min-h-[200px] flex flex-col justify-end hover:border-primary/50 transition-all duration-300 animate-fade-up" style={{ animationDelay: '0.1s' }}>
+              <div className="absolute top-6 right-6 w-12 h-12 bg-gradient-to-br from-accent to-primary rounded-xl flex items-center justify-center group-hover:scale-110 group-hover:rotate-6 transition-transform duration-300">
+                <Users className="w-6 h-6 text-white" />
+              </div>
+              <h3 className="font-display font-bold text-2xl mb-2">Students</h3>
+              <p className="text-muted-foreground">Building the next generation of tech professionals</p>
+            </div>
+
+            {/* Career Changers Card */}
+            <div className="group relative rounded-3xl overflow-hidden bg-card border border-border p-6 md:p-8 min-h-[200px] flex flex-col justify-end hover:border-primary/50 transition-all duration-300 animate-fade-up" style={{ animationDelay: '0.2s' }}>
+              <div className="absolute top-6 right-6 w-12 h-12 bg-gradient-to-br from-primary to-accent rounded-xl flex items-center justify-center group-hover:scale-110 group-hover:rotate-6 transition-transform duration-300">
+                <Brain className="w-6 h-6 text-white" />
+              </div>
+              <h3 className="font-display font-bold text-2xl mb-2">Career Changers</h3>
+              <p className="text-muted-foreground">Empowering transitions into cybersecurity</p>
+            </div>
+
+            {/* Community Programs - Wide Card */}
+            <div className="group lg:col-span-3 relative rounded-3xl overflow-hidden bg-gradient-to-r from-accent/10 via-primary/5 to-accent/10 border border-border p-8 md:p-10 flex flex-col md:flex-row items-center gap-6 hover:border-primary/50 transition-all duration-300 animate-fade-up" style={{ animationDelay: '0.3s' }}>
+              <div className="w-16 h-16 bg-gradient-to-br from-accent to-primary rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
+                <Code className="w-8 h-8 text-white" />
+              </div>
+              <div className="text-center md:text-left">
+                <h3 className="font-display font-bold text-2xl md:text-3xl mb-2">Community Programs</h3>
+                <p className="text-muted-foreground text-lg">Accessible training for underserved communities—bringing digital skills to those who need them most.</p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Technology Focus Section - Modern Design */}
-      <section className="section-spacing bg-gradient-to-br from-muted/30 to-background relative overflow-hidden">
-        {/* Decorative elements */}
-        <div className="absolute top-0 right-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-accent/5 rounded-full blur-3xl" />
+      {/* Technology Focus Section - Split Design */}
+      <section className="section-spacing relative overflow-hidden bg-foreground text-background">
+        {/* Decorative Grid */}
+        <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:60px_60px]" />
         
         <div className="container-custom relative z-10">
-          <div className="max-w-4xl mx-auto text-center space-y-8">
-            <h2 className="font-display font-bold text-4xl md:text-5xl">
-              Technology as a{" "}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">
-                Force for Good
-              </span>
-            </h2>
-            
-            <p className="text-xl md:text-2xl text-foreground/80 leading-relaxed">
-              We combine cutting-edge training in cybersecurity, AI, and digital forensics with
-              trauma-informed wellness practices to create holistic, empowering learning experiences.
-            </p>
-
-            <div className="grid md:grid-cols-3 gap-6 mt-12">
-              <div className="bg-card/50 backdrop-blur-sm border border-border rounded-2xl p-6">
-                <div className="text-4xl font-bold text-primary mb-2">Cybersecurity</div>
-                <p className="text-muted-foreground">Comprehensive defense training</p>
-              </div>
-              <div className="bg-card/50 backdrop-blur-sm border border-border rounded-2xl p-6">
-                <div className="text-4xl font-bold text-primary mb-2">AI & ML</div>
-                <p className="text-muted-foreground">Emerging tech education</p>
-              </div>
-              <div className="bg-card/50 backdrop-blur-sm border border-border rounded-2xl p-6">
-                <div className="text-4xl font-bold text-primary mb-2">Forensics</div>
-                <p className="text-muted-foreground">Digital investigation skills</p>
-              </div>
+          <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+            {/* Left Content */}
+            <div className="space-y-8">
+              <span className="inline-block text-sm font-button font-semibold text-accent uppercase tracking-widest">What We Teach</span>
+              <h2 className="font-display font-bold text-4xl md:text-5xl lg:text-6xl leading-tight">
+                Technology as a{" "}
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent to-primary">
+                  Force for Good
+                </span>
+              </h2>
+              <p className="text-xl text-background/70 leading-relaxed">
+                We combine cutting-edge training in cybersecurity, AI, and digital forensics with trauma-informed wellness practices to create holistic, empowering learning experiences.
+              </p>
+              <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-button font-semibold text-lg group">
+                <a href="/offerings" className="inline-flex items-center">
+                  Explore Our Offerings
+                  <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />
+                </a>
+              </Button>
             </div>
 
-            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-button font-semibold text-lg mt-8 group">
-              <a href="/offerings" className="inline-flex items-center">
-                Explore Our Offerings
-                <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />
-              </a>
-            </Button>
+            {/* Right - Stacked Cards */}
+            <div className="space-y-4">
+              <div className="group bg-background/5 backdrop-blur-sm border border-background/10 rounded-2xl p-6 hover:bg-background/10 transition-all duration-300">
+                <div className="flex items-center gap-4">
+                  <div className="w-14 h-14 bg-gradient-to-br from-primary to-accent rounded-xl flex items-center justify-center flex-shrink-0">
+                    <Shield className="w-7 h-7 text-white" />
+                  </div>
+                  <div>
+                    <h3 className="font-display font-bold text-2xl text-background">Cybersecurity</h3>
+                    <p className="text-background/60">Comprehensive defense training</p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="group bg-background/5 backdrop-blur-sm border border-background/10 rounded-2xl p-6 hover:bg-background/10 transition-all duration-300">
+                <div className="flex items-center gap-4">
+                  <div className="w-14 h-14 bg-gradient-to-br from-accent to-primary rounded-xl flex items-center justify-center flex-shrink-0">
+                    <Brain className="w-7 h-7 text-white" />
+                  </div>
+                  <div>
+                    <h3 className="font-display font-bold text-2xl text-background">AI & ML</h3>
+                    <p className="text-background/60">Emerging tech education</p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="group bg-background/5 backdrop-blur-sm border border-background/10 rounded-2xl p-6 hover:bg-background/10 transition-all duration-300">
+                <div className="flex items-center gap-4">
+                  <div className="w-14 h-14 bg-gradient-to-br from-primary to-accent rounded-xl flex items-center justify-center flex-shrink-0">
+                    <Code className="w-7 h-7 text-white" />
+                  </div>
+                  <div>
+                    <h3 className="font-display font-bold text-2xl text-background">Forensics</h3>
+                    <p className="text-background/60">Digital investigation skills</p>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
