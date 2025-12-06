@@ -45,6 +45,9 @@ const Donate = () => {
       {/* Zeffy Donation Form Embed */}
       <section className="section-spacing bg-muted/20">
         <div className="container-custom max-w-4xl mx-auto">
+          <h2 className="font-display font-bold text-3xl md:text-4xl text-center mb-8">
+            Make Your Donation
+          </h2>
           <div className="bg-card rounded-2xl shadow-xl overflow-hidden border border-border/50 p-4 sm:p-6 md:p-8">
             <iframe
               title="Donation form powered by Zeffy"
