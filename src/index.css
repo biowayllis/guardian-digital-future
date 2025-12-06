@@ -159,15 +159,28 @@ All colors MUST be HSL.
 
   /* Ken Burns effect for cinematic image motion */
   .animate-ken-burns {
-    animation: ken-burns 8s ease-out forwards;
+    animation: ken-burns 10s ease-out forwards;
+  }
+
+  .animate-ken-burns-alt {
+    animation: ken-burns-alt 10s ease-out forwards;
   }
 
   @keyframes ken-burns {
     from {
-      transform: scale(1);
+      transform: scale(1) translate(0, 0);
     }
     to {
-      transform: scale(1.1);
+      transform: scale(1.2) translate(-2%, -1%);
+    }
+  }
+
+  @keyframes ken-burns-alt {
+    from {
+      transform: scale(1.1) translate(-2%, -2%);
+    }
+    to {
+      transform: scale(1) translate(1%, 1%);
     }
   }
 }
