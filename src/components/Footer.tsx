@@ -29,7 +29,7 @@ const Footer = () => {
             <Link to="/" className="inline-block">
               <img alt="Guardian Tech Alliance Logo" className="h-16 w-auto" style={{
               filter: 'drop-shadow(0 2px 12px rgba(0, 0, 0, 0.35))'
-            }} src={guardianLogo} />
+            }} src="/lovable-uploads/1d07b911-4f28-4730-bdc4-8609f4e21c47.webp" />
             </Link>
             <p className="text-sm text-secondary-foreground/80 leading-relaxed">
               Empowering communities through technology—training veterans, students, and career
