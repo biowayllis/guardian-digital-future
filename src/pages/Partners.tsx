@@ -26,6 +26,20 @@ const Partners = () => {
       imageAlt: "Partner portrait",
       linkedinUrl: "https://linkedin.com",
     },
+    {
+      name: "Technology Partner",
+      bio: "Bringing cutting-edge technology expertise and industry connections to support workforce development initiatives. Our technology partners help bridge the gap between education and employment opportunities in the tech sector.",
+      imageSrc: placeholderImage,
+      imageAlt: "Partner portrait",
+      linkedinUrl: "https://linkedin.com",
+    },
+    {
+      name: "Education Partner",
+      bio: "Committed to accessible education and skills development for underserved communities. Our education partners provide curriculum expertise, mentorship programs, and pathways to certification and career advancement.",
+      imageSrc: placeholderImage,
+      imageAlt: "Partner portrait",
+      linkedinUrl: "https://linkedin.com",
+    },
   ];
 
   return (
