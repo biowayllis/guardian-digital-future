@@ -12,28 +12,24 @@ const Partners = () => {
       bio: "eDiscovery consultant with extensive experience in global investigations and litigation technology. Steve brings decades of expertise in digital forensics, helping organizations navigate complex legal challenges through innovative technology solutions.",
       imageSrc: steveImage,
       imageAlt: "Steve Mack portrait",
-      linkedinUrl: "https://linkedin.com",
     },
     {
       name: "Anna Garza",
       bio: "Anti-trafficking advocate and national training expert with strong federal partnerships. Anna has dedicated her career to fighting human trafficking through education, policy advocacy, and community empowerment, bringing critical social impact expertise to our mission.",
       imageSrc: annaImage,
       imageAlt: "Anna Garza portrait",
-      linkedinUrl: "https://linkedin.com",
     },
     {
       name: "Ken Tapp",
       bio: "Aerospace growth leader, technology-driven Chairman, and strategic Company Secretary advancing innovation, resilience, and business performance. Experienced in guiding organizations toward scalable growth, operational excellence, and long-term impact across multiple sectors.",
       imageSrc: kenTappImage,
       imageAlt: "Ken Tapp portrait",
-      linkedinUrl: "https://linkedin.com",
     },
     {
       name: "Jason Berg",
       bio: "National-security and defense executive with expertise in advancing strategic initiatives, government partnerships, and mission-critical capabilities across armory, aerospace, technology, and public-safety domains.",
       imageSrc: jasonBergImage,
       imageAlt: "Jason Berg portrait",
-      linkedinUrl: "https://www.linkedin.com/in/jasontberg/",
     },
   ];
 
@@ -67,7 +63,6 @@ const Partners = () => {
                   bio={partner.bio}
                   imageSrc={partner.imageSrc}
                   imageAlt={partner.imageAlt}
-                  linkedinUrl={partner.linkedinUrl}
                 />
               </div>
             ))}
