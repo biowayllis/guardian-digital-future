@@ -62,7 +62,7 @@ const Index = () => {
         {/* Carousel Background Images */}
         {heroSlides.map((slide, index) => <div key={index} className={`absolute inset-0 z-0 transition-opacity duration-1000 overflow-hidden ${index === currentSlide ? "opacity-100" : "opacity-0"}`}>
             <img src={slide.image} alt={slide.alt} className={`w-full h-full object-cover ${index === currentSlide ? index % 2 === 0 ? "animate-ken-burns" : "animate-ken-burns-alt" : ""}`} />
-            <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black/70 shadow-sm" />
+            <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/75 to-black/85" />
           </div>)}
 
         {/* Centered Content */}
