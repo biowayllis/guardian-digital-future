@@ -1,23 +1,22 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Shield, Users, Brain, Code, ArrowRight, Sun } from "lucide-react";
-import heroHandsImage from "@/assets/hero-hands.jpg";
-import communityPeopleBg from "@/assets/community-people-bg.jpg";
-import veteransBg from "@/assets/veterans-cybersecurity-bg.jpg";
-import studentsBg from "@/assets/students-cybersecurity-bg.jpg";
-import careerChangersBg from "@/assets/career-changers-bg.jpg";
-import communityTechBg from "@/assets/community-tech-training-bg.jpg";
+import communityLearningBg from "@/assets/hero-community-learning.jpg";
+import veteransTrainingBg from "@/assets/hero-veterans-training.jpg";
+import studentsCodingBg from "@/assets/hero-students-coding.jpg";
+import careerChangersBg from "@/assets/hero-career-changers.jpg";
+import communityTechBg from "@/assets/hero-community-tech.jpg";
 const Index = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [isHovered, setIsHovered] = useState(false);
   const heroSlides = [{
-    image: communityPeopleBg,
+    image: communityLearningBg,
     alt: "Diverse community learning technology together"
   }, {
-    image: veteransBg,
+    image: veteransTrainingBg,
     alt: "Veterans training in cybersecurity"
   }, {
-    image: studentsBg,
+    image: studentsCodingBg,
     alt: "Students learning cybersecurity skills"
   }, {
     image: careerChangersBg,
