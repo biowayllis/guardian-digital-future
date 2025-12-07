@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Facebook, Instagram, Twitter } from "lucide-react";
+
 import guardianLogo from "@/assets/guardian-tech-logo-transparent.png";
 const Footer = () => {
   const quickLinks = [{
@@ -65,17 +65,6 @@ const Footer = () => {
                   engage@guardiantechalliance.com
                 </a>
               </p>
-              <div className="flex space-x-4 pt-2">
-                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="text-secondary-foreground/60 hover:text-primary transition-colors">
-                  <Facebook className="w-5 h-5" />
-                </a>
-                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-secondary-foreground/60 hover:text-primary transition-colors">
-                  <Instagram className="w-5 h-5" />
-                </a>
-                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="text-secondary-foreground/60 hover:text-primary transition-colors">
-                  <Twitter className="w-5 h-5" />
-                </a>
-              </div>
             </div>
           </div>
         </div>
