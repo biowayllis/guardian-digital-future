@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
-import { Menu, X, Facebook, Instagram, Twitter } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { NavLink } from "@/components/NavLink";
 import guardianLogo from "@/assets/guardian-tech-logo-transparent.png";
@@ -51,17 +51,8 @@ const Navbar = () => {
               </NavLink>)}
           </div>
 
-          {/* Social Icons + CTA */}
-          <div className="hidden lg:flex items-center space-x-4">
-            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="text-foreground/60 hover:text-primary transition-colors">
-              <Facebook className="w-5 h-5" />
-            </a>
-            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-foreground/60 hover:text-primary transition-colors">
-              <Instagram className="w-5 h-5" />
-            </a>
-            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="text-foreground/60 hover:text-primary transition-colors">
-              <Twitter className="w-5 h-5" />
-            </a>
+          {/* CTA */}
+          <div className="hidden lg:flex items-center">
             <Button className="bg-primary hover:bg-primary/90 text-primary-foreground font-button font-semibold">
               Book Now
             </Button>
@@ -79,17 +70,6 @@ const Navbar = () => {
               {navLinks.map(link => <NavLink key={link.to} to={link.to} onClick={() => setIsOpen(false)} className="px-4 py-3 text-foreground/80 hover:text-primary hover:bg-muted/50 rounded-md transition-colors" activeClassName="text-primary font-semibold bg-muted">
                   {link.label}
                 </NavLink>)}
-              <div className="flex items-center justify-center space-x-6 pt-4">
-                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="text-foreground/60 hover:text-primary transition-colors">
-                  <Facebook className="w-5 h-5" />
-                </a>
-                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-foreground/60 hover:text-primary transition-colors">
-                  <Instagram className="w-5 h-5" />
-                </a>
-                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="text-foreground/60 hover:text-primary transition-colors">
-                  <Twitter className="w-5 h-5" />
-                </a>
-              </div>
               <Button className="bg-primary hover:bg-primary/90 text-primary-foreground font-button font-semibold mx-4 mt-4">
                 Book Now
               </Button>
