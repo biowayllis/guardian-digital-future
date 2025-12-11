@@ -1,14 +1,23 @@
 import empowermentImage from "@/assets/empowerment-fist.jpg";
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, ResponsiveContainer, Cell, Tooltip } from "recharts";
 import { Shield, Users, Brain, Heart } from "lucide-react";
-
-const chartData = [
-  { name: "Cyber Resilience", value: 180, color: "#E74C6B" },
-  { name: "Bridging Tech with Mission", value: 165, color: "#5B8DEF" },
-  { name: "Voices Empowerment", value: 195, color: "#4CAF50" },
-  { name: "Contributions", value: 120, color: "#FF9800" },
-];
-
+const chartData = [{
+  name: "Cyber Resilience",
+  value: 180,
+  color: "#E74C6B"
+}, {
+  name: "Bridging Tech with Mission",
+  value: 165,
+  color: "#5B8DEF"
+}, {
+  name: "Voices Empowerment",
+  value: 195,
+  color: "#4CAF50"
+}, {
+  name: "Contributions",
+  value: 120,
+  color: "#FF9800"
+}];
 const About = () => {
   return <div>
       {/* Header Section */}
@@ -16,13 +25,17 @@ const About = () => {
         <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:60px_60px]" />
         <div className="container-custom text-center relative z-10">
           <span className="inline-block text-sm font-button font-semibold text-accent uppercase tracking-widest mb-4 animate-fade-up">Our Story</span>
-          <h1 className="font-display font-bold text-4xl md:text-5xl lg:text-7xl mb-6 animate-fade-up" style={{ animationDelay: "0.1s" }}>
+          <h1 className="font-display font-bold text-4xl md:text-5xl lg:text-7xl mb-6 animate-fade-up" style={{
+          animationDelay: "0.1s"
+        }}>
             Empowering Purpose{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent to-primary">
               Through Technology
             </span>
           </h1>
-          <p className="text-xl text-background/70 max-w-3xl mx-auto animate-fade-up" style={{ animationDelay: "0.2s" }}>
+          <p className="text-xl text-background/70 max-w-3xl mx-auto animate-fade-up" style={{
+          animationDelay: "0.2s"
+        }}>
             Building a culture of protection, purpose, and empowerment
           </p>
         </div>
@@ -47,7 +60,9 @@ const About = () => {
                 technology—we empower people to become guardians of their digital future.
               </p>
             </div>
-            <div className="relative animate-fade-up" style={{ animationDelay: "0.2s" }}>
+            <div className="relative animate-fade-up" style={{
+            animationDelay: "0.2s"
+          }}>
               <div className="absolute -inset-4 bg-gradient-to-br from-primary/20 to-accent/20 rounded-3xl blur-2xl" />
               <img src={empowermentImage} alt="Empowerment symbol" className="relative rounded-3xl shadow-2xl w-full" />
             </div>
@@ -80,7 +95,9 @@ const About = () => {
             </div>
 
             {/* Students - Warm Amber */}
-            <div className="group relative rounded-3xl overflow-hidden bg-gradient-to-br from-[hsl(38,80%,50%)] to-[hsl(28,85%,45%)] p-8 min-h-[280px] flex flex-col justify-end animate-fade-up" style={{ animationDelay: "0.1s" }}>
+            <div className="group relative rounded-3xl overflow-hidden bg-gradient-to-br from-[hsl(38,80%,50%)] to-[hsl(28,85%,45%)] p-8 min-h-[280px] flex flex-col justify-end animate-fade-up" style={{
+            animationDelay: "0.1s"
+          }}>
               <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.15),transparent_50%)]" />
               <div className="absolute top-6 right-6 w-14 h-14 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
                 <Users className="w-7 h-7 text-white" />
@@ -94,7 +111,9 @@ const About = () => {
             </div>
 
             {/* Career Changers - Teal */}
-            <div className="group relative rounded-3xl overflow-hidden bg-gradient-to-br from-[hsl(168,70%,40%)] to-[hsl(175,65%,30%)] p-8 min-h-[280px] flex flex-col justify-end animate-fade-up" style={{ animationDelay: "0.2s" }}>
+            <div className="group relative rounded-3xl overflow-hidden bg-gradient-to-br from-[hsl(168,70%,40%)] to-[hsl(175,65%,30%)] p-8 min-h-[280px] flex flex-col justify-end animate-fade-up" style={{
+            animationDelay: "0.2s"
+          }}>
               <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.15),transparent_50%)]" />
               <div className="absolute top-6 right-6 w-14 h-14 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
                 <Brain className="w-7 h-7 text-white" />
@@ -107,7 +126,9 @@ const About = () => {
             </div>
 
             {/* Underserved Communities - Deep Purple */}
-            <div className="group relative rounded-3xl overflow-hidden bg-gradient-to-br from-[hsl(270,60%,35%)] to-[hsl(280,55%,28%)] p-8 min-h-[280px] flex flex-col justify-end animate-fade-up" style={{ animationDelay: "0.3s" }}>
+            <div className="group relative rounded-3xl overflow-hidden bg-gradient-to-br from-[hsl(270,60%,35%)] to-[hsl(280,55%,28%)] p-8 min-h-[280px] flex flex-col justify-end animate-fade-up" style={{
+            animationDelay: "0.3s"
+          }}>
               <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.15),transparent_50%)]" />
               <div className="absolute top-6 right-6 w-14 h-14 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
                 <Heart className="w-7 h-7 text-white" />
@@ -199,16 +220,20 @@ const About = () => {
               <p className="text-primary font-button font-semibold">President/Chairperson</p>
             </div>
 
-            <div className="text-center animate-fade-up group" style={{ animationDelay: "0.1s" }}>
+            <div className="text-center animate-fade-up group" style={{
+            animationDelay: "0.1s"
+          }}>
               <div className="relative w-64 h-64 mx-auto mb-6 overflow-hidden rounded-3xl">
                 <div className="absolute inset-0 bg-gradient-to-br from-[hsl(38,80%,50%)] to-[hsl(28,85%,45%)] opacity-0 group-hover:opacity-20 transition-opacity duration-300" />
                 <img alt="Brenda Newton" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="/lovable-uploads/2d103d3a-0b97-48c2-80da-6ef051854085.webp" />
               </div>
-              <h3 className="font-display font-bold text-xl text-foreground">Brenda Newton</h3>
+              <h3 className="font-display font-bold text-xl text-foreground">Brendy Newton</h3>
               <p className="text-primary font-button font-semibold">Director</p>
             </div>
 
-            <div className="text-center animate-fade-up group" style={{ animationDelay: "0.2s" }}>
+            <div className="text-center animate-fade-up group" style={{
+            animationDelay: "0.2s"
+          }}>
               <div className="relative w-64 h-64 mx-auto mb-6 overflow-hidden rounded-3xl">
                 <div className="absolute inset-0 bg-gradient-to-br from-[hsl(168,70%,40%)] to-[hsl(175,65%,30%)] opacity-0 group-hover:opacity-20 transition-opacity duration-300" />
                 <img alt="Joshua Adekola" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="/lovable-uploads/d28e12a0-2acd-4a19-8ee5-cac247e0106d.webp" />
@@ -244,7 +269,9 @@ const About = () => {
             </div>
 
             {/* Engagement Section - Indigo */}
-            <div className="bg-gradient-to-br from-[hsl(240,55%,50%)] to-[hsl(250,60%,42%)] p-8 rounded-3xl animate-fade-up" style={{ animationDelay: "0.1s" }}>
+            <div className="bg-gradient-to-br from-[hsl(240,55%,50%)] to-[hsl(250,60%,42%)] p-8 rounded-3xl animate-fade-up" style={{
+            animationDelay: "0.1s"
+          }}>
               <h3 className="font-display font-bold text-2xl mb-6 text-white">Engagement</h3>
               <div className="space-y-4 text-white/90">
                 <div className="bg-white/10 backdrop-blur-sm p-4 rounded-xl">
@@ -270,23 +297,32 @@ const About = () => {
           <div className="max-w-4xl mx-auto bg-card p-8 rounded-3xl shadow-2xl animate-fade-up">
             <h3 className="font-display font-bold text-2xl text-center mb-8">Digital Defense & Social Impact</h3>
             <ResponsiveContainer width="100%" height={300}>
-              <BarChart data={chartData} margin={{ top: 20, right: 30, left: 20, bottom: 60 }}>
+              <BarChart data={chartData} margin={{
+              top: 20,
+              right: 30,
+              left: 20,
+              bottom: 60
+            }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
-                <XAxis dataKey="name" angle={-15} textAnchor="end" height={80} tick={{ fill: "hsl(var(--foreground))", fontSize: 12 }} />
-                <YAxis tick={{ fill: "hsl(var(--foreground))" }} />
-                <Tooltip 
-                  contentStyle={{ 
-                    backgroundColor: "hsl(var(--card))", 
-                    border: "1px solid hsl(var(--border))",
-                    borderRadius: "12px"
-                  }}
-                  labelStyle={{ color: "hsl(var(--foreground))" }}
-                  cursor={{ fill: "hsl(var(--muted))", opacity: 0.3 }}
-                />
+                <XAxis dataKey="name" angle={-15} textAnchor="end" height={80} tick={{
+                fill: "hsl(var(--foreground))",
+                fontSize: 12
+              }} />
+                <YAxis tick={{
+                fill: "hsl(var(--foreground))"
+              }} />
+                <Tooltip contentStyle={{
+                backgroundColor: "hsl(var(--card))",
+                border: "1px solid hsl(var(--border))",
+                borderRadius: "12px"
+              }} labelStyle={{
+                color: "hsl(var(--foreground))"
+              }} cursor={{
+                fill: "hsl(var(--muted))",
+                opacity: 0.3
+              }} />
                 <Bar dataKey="value" radius={[12, 12, 0, 0]}>
-                  {chartData.map((entry, index) => (
-                    <Cell key={`cell-${index}`} fill={entry.color} />
-                  ))}
+                  {chartData.map((entry, index) => <Cell key={`cell-${index}`} fill={entry.color} />)}
                 </Bar>
               </BarChart>
             </ResponsiveContainer>
