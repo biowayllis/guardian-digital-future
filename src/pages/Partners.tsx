@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { Heart, Users, Lightbulb, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import steveImage from "@/assets/partner-steve-mack.jpg";
+import steveImage from "@/assets/partner-steve-mack-real.jpg";
 import annaImage from "@/assets/partner-anna-garza.jpg";
 import kenTappImage from "@/assets/partner-ken-tapp.png";
 import jasonBergImage from "@/assets/partner-jason-berg.jpeg";
@@ -10,6 +10,7 @@ const Partners = () => {
   const partners = [
     {
       name: "Steve Mack",
+      title: "Director",
       bio: "eDiscovery consultant with extensive experience in global investigations and litigation technology. Steve brings decades of expertise in digital forensics, helping organizations navigate complex legal challenges through innovative technology solutions.",
       imageSrc: steveImage,
       imageAlt: "Steve Mack portrait",
@@ -101,7 +102,10 @@ const Partners = () => {
                 </div>
                 
                 <div className="relative z-10">
-                  <h3 className="font-display font-bold text-2xl md:text-3xl mb-4 text-white">{partner.name}</h3>
+                  <h3 className="font-display font-bold text-2xl md:text-3xl mb-1 text-white">{partner.name}</h3>
+                  {partner.title && (
+                    <p className="text-accent font-semibold text-sm uppercase tracking-wider mb-4">{partner.title}</p>
+                  )}
                   <p className="text-white/80 leading-relaxed">{partner.bio}</p>
                 </div>
               </div>
