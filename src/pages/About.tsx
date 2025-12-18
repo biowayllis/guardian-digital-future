@@ -1,4 +1,5 @@
 import empowermentImage from "@/assets/empowerment-fist.jpg";
+import steveMackImage from "@/assets/partner-steve-mack-real.jpg";
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, ResponsiveContainer, Cell, Tooltip } from "recharts";
 import { Shield, Users, Brain, Heart } from "lucide-react";
 const chartData = [{
@@ -210,11 +211,11 @@ const About = () => {
           </div>
 
           {/* Team Members */}
-          <div className="grid md:grid-cols-3 gap-8 mb-16 max-w-5xl mx-auto">
+          <div className="grid md:grid-cols-4 gap-8 mb-16 max-w-6xl mx-auto">
             <div className="text-center animate-fade-up group">
-              <div className="relative w-64 h-64 mx-auto mb-6 overflow-hidden rounded-3xl">
+              <div className="relative w-48 h-48 mx-auto mb-6 overflow-hidden rounded-3xl">
                 <div className="absolute inset-0 bg-gradient-to-br from-[hsl(203,78%,32%)] to-[hsl(210,80%,22%)] opacity-0 group-hover:opacity-20 transition-opacity duration-300" />
-                <img alt="Esi Newton" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="/lovable-uploads/9324359f-eff5-48ca-b0bb-9f4f954f12a0.jpg" />
+                <img alt="Pat Newton" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="/lovable-uploads/9324359f-eff5-48ca-b0bb-9f4f954f12a0.jpg" />
               </div>
               <h3 className="font-display font-bold text-xl text-foreground">Pat Newton</h3>
               <p className="text-primary font-button font-semibold">President/Chairperson</p>
@@ -223,9 +224,9 @@ const About = () => {
             <div className="text-center animate-fade-up group" style={{
             animationDelay: "0.1s"
           }}>
-              <div className="relative w-64 h-64 mx-auto mb-6 overflow-hidden rounded-3xl">
+              <div className="relative w-48 h-48 mx-auto mb-6 overflow-hidden rounded-3xl">
                 <div className="absolute inset-0 bg-gradient-to-br from-[hsl(38,80%,50%)] to-[hsl(28,85%,45%)] opacity-0 group-hover:opacity-20 transition-opacity duration-300" />
-                <img alt="Brenda Newton" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="/lovable-uploads/2d103d3a-0b97-48c2-80da-6ef051854085.webp" />
+                <img alt="Brandy Newton" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="/lovable-uploads/2d103d3a-0b97-48c2-80da-6ef051854085.webp" />
               </div>
               <h3 className="font-display font-bold text-xl text-foreground">Brandy Newton</h3>
               <p className="text-primary font-button font-semibold">Director</p>
@@ -234,12 +235,23 @@ const About = () => {
             <div className="text-center animate-fade-up group" style={{
             animationDelay: "0.2s"
           }}>
-              <div className="relative w-64 h-64 mx-auto mb-6 overflow-hidden rounded-3xl">
+              <div className="relative w-48 h-48 mx-auto mb-6 overflow-hidden rounded-3xl">
                 <div className="absolute inset-0 bg-gradient-to-br from-[hsl(168,70%,40%)] to-[hsl(175,65%,30%)] opacity-0 group-hover:opacity-20 transition-opacity duration-300" />
-                <img alt="Joshua Adekola" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="/lovable-uploads/d28e12a0-2acd-4a19-8ee5-cac247e0106d.webp" />
+                <img alt="Joshua Adekunle" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="/lovable-uploads/d28e12a0-2acd-4a19-8ee5-cac247e0106d.webp" />
               </div>
               <h3 className="font-display font-bold text-xl text-foreground">Joshua Adekunle</h3>
               <p className="text-primary font-button font-semibold">Vice Chairperson</p>
+            </div>
+
+            <div className="text-center animate-fade-up group" style={{
+            animationDelay: "0.3s"
+          }}>
+              <div className="relative w-48 h-48 mx-auto mb-6 overflow-hidden rounded-3xl">
+                <div className="absolute inset-0 bg-gradient-to-br from-[hsl(270,60%,35%)] to-[hsl(280,55%,28%)] opacity-0 group-hover:opacity-20 transition-opacity duration-300" />
+                <img alt="Steve Mack" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src={steveMackImage} />
+              </div>
+              <h3 className="font-display font-bold text-xl text-foreground">Steve Mack</h3>
+              <p className="text-primary font-button font-semibold">Director</p>
             </div>
           </div>
 
