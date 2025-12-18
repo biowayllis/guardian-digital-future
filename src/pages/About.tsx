@@ -206,7 +206,7 @@ const About = () => {
           <div className="text-center mb-16">
             <span className="inline-block text-sm font-button font-semibold text-primary uppercase tracking-widest mb-4">Leadership</span>
             <h2 className="font-display font-bold text-3xl md:text-5xl">
-              Brandy Newton
+              Meet the Team
             </h2>
           </div>
 
