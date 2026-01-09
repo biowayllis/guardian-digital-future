@@ -9,7 +9,7 @@ const Partners = () => {
   const partners = [
     {
       name: "Anna Garza",
-      bio: "Anti-trafficking advocate and national training expert with strong federal partnerships. Anna has dedicated her career to fighting human trafficking through education, policy advocacy, and community empowerment, bringing critical social impact expertise to our mission.",
+      bio: "Co-founder of the International Trauma Care Alliance (ITCA) graduate student at Divine Mercy University.\n\nITCA was established with the aim of providing psycho-education support and resources to the vulnerable by offering trauma care training, education, and additional resources. We are a dedicated alliance of professionals who are committed to serving the vulnerable populations around the world. Our goal is to support leaders in rural communities, such as orphanages, or first responders, so that they can successfully guide and empower those under their care.",
       imageSrc: annaImage,
       imageAlt: "Anna Garza portrait",
       gradient: "from-[hsl(340,65%,47%)] to-[hsl(350,70%,40%)]",
