@@ -9,7 +9,7 @@ const Partners = () => {
   const partners = [
     {
       name: "Brandy Newton",
-      bio: "Co-founder of the International Trauma Care Alliance (ITCA) graduate student at Divine Mercy University.\n\nITCA was established with the aim of providing psycho-education support and resources to the vulnerable by offering trauma care training, education, and additional resources. We are a dedicated alliance of professionals who are committed to serving the vulnerable populations around the world. Our goal is to support leaders in rural communities, such as orphanages, or first responders, so that they can successfully guide and empower those under their care.",
+      bio: "Co-founder of the International Trauma Care Alliance (ITCA) and graduate student at Divine Mercy University. Dedicated to providing psycho-education support and trauma care training to vulnerable populations worldwide, empowering leaders in rural communities and first responders.",
       imageSrc: brandyNewtonImage,
       imageAlt: "Brandy Newton portrait",
       gradient: "from-[hsl(340,65%,47%)] to-[hsl(350,70%,40%)]",
