@@ -78,7 +78,7 @@ const Partners = () => {
             {partners.map((partner, index) => (
               <div
                 key={partner.name}
-                className={`group relative rounded-3xl overflow-hidden bg-gradient-to-br ${partner.gradient} p-8 min-h-[400px] flex flex-col justify-end animate-fade-up`}
+                className={`group relative rounded-3xl overflow-hidden bg-gradient-to-br ${partner.gradient} p-8 min-h-[420px] flex flex-col justify-end animate-fade-up`}
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.1),transparent_50%)]" />
