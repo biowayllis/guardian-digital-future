@@ -19,6 +19,7 @@ const chartData = [{
   value: 120,
   color: "#FF9800"
 }];
+
 const About = () => {
   return <div>
       {/* Header Section */}
@@ -139,6 +140,111 @@ const About = () => {
                 Individuals who face barriers to entry in tech. We create accessible programs that
                 remove obstacles and open doors to high-demand careers.
               </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Cyber Threats Awareness Section */}
+      <section className="section-spacing">
+        <div className="container-custom">
+          <div className="text-center mb-16">
+            <span className="inline-block text-sm font-button font-semibold text-primary uppercase tracking-widest mb-4">Our Approach</span>
+            <h2 className="font-display font-bold text-3xl md:text-5xl">
+              Cyber Threats Awareness
+            </h2>
+            <p className="text-lg text-foreground/70 max-w-3xl mx-auto mt-4">
+              Understanding digital dangers to protect our communities
+            </p>
+          </div>
+          
+          <div className="grid md:grid-cols-2 gap-6 max-w-6xl mx-auto">
+            {/* Cyberbullying - Red */}
+            <div className="group relative rounded-3xl overflow-hidden bg-gradient-to-br from-[hsl(340,65%,47%)] to-[hsl(350,70%,40%)] p-8 min-h-[320px] flex flex-col justify-end animate-fade-up">
+              <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.15),transparent_50%)]" />
+              <div className="relative z-10">
+                <h3 className="font-display font-bold text-2xl mb-6 text-white">Cyberbullying</h3>
+                <ul className="space-y-3 text-white/90">
+                  <li className="flex items-start">
+                    <span className="text-white mr-3 mt-1">•</span>
+                    <span>Persistent harassment</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-white mr-3 mt-1">•</span>
+                    <span>Reputation damage</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-white mr-3 mt-1">•</span>
+                    <span>Psychological harm</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Cyber Sex Trafficking - Purple */}
+            <div className="group relative rounded-3xl overflow-hidden bg-gradient-to-br from-[hsl(270,60%,35%)] to-[hsl(280,55%,28%)] p-8 min-h-[320px] flex flex-col justify-end animate-fade-up" style={{ animationDelay: "0.1s" }}>
+              <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.15),transparent_50%)]" />
+              <div className="relative z-10">
+                <h3 className="font-display font-bold text-2xl mb-6 text-white">Cyber Sex Trafficking</h3>
+                <ul className="space-y-3 text-white/90">
+                  <li className="flex items-start">
+                    <span className="text-white mr-3 mt-1">•</span>
+                    <span>Online grooming tactics</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-white mr-3 mt-1">•</span>
+                    <span>Manipulation via social platforms</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-white mr-3 mt-1">•</span>
+                    <span>Digital recruitment schemes</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Cyber Pedophilia - Navy */}
+            <div className="group relative rounded-3xl overflow-hidden bg-gradient-to-br from-[hsl(203,78%,25%)] to-[hsl(210,80%,18%)] p-8 min-h-[320px] flex flex-col justify-end animate-fade-up" style={{ animationDelay: "0.2s" }}>
+              <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.1),transparent_50%)]" />
+              <div className="relative z-10">
+                <h3 className="font-display font-bold text-2xl mb-6 text-white">Cyber Pedophilia</h3>
+                <ul className="space-y-3 text-white/90">
+                  <li className="flex items-start">
+                    <span className="text-white mr-3 mt-1">•</span>
+                    <span>Anonymous predator networks</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-white mr-3 mt-1">•</span>
+                    <span>Exploitation rings</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-white mr-3 mt-1">•</span>
+                    <span>Dark web ecosystems</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Digital Trauma - Teal */}
+            <div className="group relative rounded-3xl overflow-hidden bg-gradient-to-br from-[hsl(168,70%,40%)] to-[hsl(175,65%,30%)] p-8 min-h-[320px] flex flex-col justify-end animate-fade-up" style={{ animationDelay: "0.3s" }}>
+              <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.15),transparent_50%)]" />
+              <div className="relative z-10">
+                <h3 className="font-display font-bold text-2xl mb-6 text-white">Digital Trauma</h3>
+                <ul className="space-y-3 text-white/90">
+                  <li className="flex items-start">
+                    <span className="text-white mr-3 mt-1">•</span>
+                    <span>Exposure to online abuse</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-white mr-3 mt-1">•</span>
+                    <span>Prevention strategies</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-white mr-3 mt-1">•</span>
+                    <span>Healing and recovery support</span>
+                  </li>
+                </ul>
+              </div>
             </div>
           </div>
         </div>
