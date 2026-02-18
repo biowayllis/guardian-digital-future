@@ -226,7 +226,7 @@ const About = () => {
           }}>
               <div className="relative w-48 h-48 mx-auto mb-6 overflow-hidden rounded-3xl">
                 <div className="absolute inset-0 bg-gradient-to-br from-[hsl(38,80%,50%)] to-[hsl(28,85%,45%)] opacity-0 group-hover:opacity-20 transition-opacity duration-300" />
-                <img alt="Brandy Newton" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="/lovable-uploads/6af2a70d-1937-4b59-b195-e15409cf2eea.jpg" />
+                <img alt="Anna Garza" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="/lovable-uploads/6af2a70d-1937-4b59-b195-e15409cf2eea.jpg" />
               </div>
               <h3 className="font-display font-bold text-xl text-foreground">Anna Garza</h3>
               <p className="text-primary font-button font-semibold">Executive Director</p>
