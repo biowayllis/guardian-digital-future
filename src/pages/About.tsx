@@ -52,9 +52,9 @@ const About = () => {
               <h2 className="font-display font-bold text-3xl md:text-5xl">Why We Exist</h2>
               <p className="text-lg leading-relaxed text-foreground/90">
                 At Guardian Tech Alliance, we believe technology is more than code and circuits—it's
-                a tool for protection, healing, and transformation. We're committed to serving
-                humanity with integrity by combining cybersecurity excellence with mental health
-                awareness and workforce development.
+                a tool for protection, Prevention, and transformation. We're committed to serving
+                humanity with integrity by combining cybersecurity excellence with Cyber & Digital-Based Trauma
+                Prevention and workforce development.
               </p>
               <p className="text-lg leading-relaxed text-foreground/90">
                 Our mission is to equip individuals and communities with the knowledge, skills, and
