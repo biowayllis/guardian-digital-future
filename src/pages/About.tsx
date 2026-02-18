@@ -154,154 +154,154 @@ const About = () => {
               Cyber Threats Awareness
             </h2>
             <p className="text-lg text-foreground/70 max-w-3xl mx-auto mt-4">
-              Understanding digital dangers to protect our communities
+              Understanding digital dangers to protect our communities. We provide comprehensive education and training to identify, prevent, and respond to cyber threats that target vulnerable populations.
             </p>
           </div>
           
-          <div className="grid md:grid-cols-2 gap-6 max-w-6xl mx-auto">
+          <div className="grid md:grid-cols-2 gap-6 max-w-6xl mx-auto mb-16">
             {/* Cyberbullying - Red */}
-            <div className="group relative rounded-3xl overflow-hidden bg-gradient-to-br from-[hsl(340,65%,47%)] to-[hsl(350,70%,40%)] p-8 min-h-[320px] flex flex-col justify-end animate-fade-up">
+            <div className="group relative rounded-3xl overflow-hidden bg-gradient-to-br from-[hsl(340,65%,47%)] to-[hsl(350,70%,40%)] p-8 min-h-[380px] flex flex-col justify-end animate-fade-up">
               <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.15),transparent_50%)]" />
               <div className="relative z-10">
-                <h3 className="font-display font-bold text-2xl mb-6 text-white">Cyberbullying</h3>
+                <h3 className="font-display font-bold text-2xl mb-4 text-white">Cyberbullying</h3>
+                <p className="text-white/80 mb-4 text-sm leading-relaxed">
+                  Digital harassment that targets individuals through online platforms, causing lasting emotional and psychological damage.
+                </p>
                 <ul className="space-y-3 text-white/90">
                   <li className="flex items-start">
                     <span className="text-white mr-3 mt-1">•</span>
-                    <span>Persistent harassment</span>
+                    <span>Persistent harassment across multiple platforms</span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-white mr-3 mt-1">•</span>
-                    <span>Reputation damage</span>
+                    <span>Reputation damage through doxing and impersonation</span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-white mr-3 mt-1">•</span>
-                    <span>Psychological harm</span>
+                    <span>Psychological harm including anxiety and depression</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-white mr-3 mt-1">•</span>
+                    <span>Prevention: Report, block, and document all incidents</span>
                   </li>
                 </ul>
               </div>
             </div>
 
             {/* Cyber Sex Trafficking - Purple */}
-            <div className="group relative rounded-3xl overflow-hidden bg-gradient-to-br from-[hsl(270,60%,35%)] to-[hsl(280,55%,28%)] p-8 min-h-[320px] flex flex-col justify-end animate-fade-up" style={{ animationDelay: "0.1s" }}>
+            <div className="group relative rounded-3xl overflow-hidden bg-gradient-to-br from-[hsl(270,60%,35%)] to-[hsl(280,55%,28%)] p-8 min-h-[380px] flex flex-col justify-end animate-fade-up" style={{ animationDelay: "0.1s" }}>
               <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.15),transparent_50%)]" />
               <div className="relative z-10">
-                <h3 className="font-display font-bold text-2xl mb-6 text-white">Cyber Sex Trafficking</h3>
+                <h3 className="font-display font-bold text-2xl mb-4 text-white">Cyber Sex Trafficking</h3>
+                <p className="text-white/80 mb-4 text-sm leading-relaxed">
+                  Online exploitation networks that manipulate and coerce victims into sexual exploitation through digital means.
+                </p>
                 <ul className="space-y-3 text-white/90">
                   <li className="flex items-start">
                     <span className="text-white mr-3 mt-1">•</span>
-                    <span>Online grooming tactics</span>
+                    <span>Online grooming tactics building false trust</span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-white mr-3 mt-1">•</span>
-                    <span>Manipulation via social platforms</span>
+                    <span>Manipulation via social platforms and messaging apps</span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-white mr-3 mt-1">•</span>
-                    <span>Digital recruitment schemes</span>
+                    <span>Digital recruitment schemes targeting vulnerable youth</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-white mr-3 mt-1">•</span>
+                    <span>Prevention: Recognize warning signs, maintain privacy controls</span>
                   </li>
                 </ul>
               </div>
             </div>
 
             {/* Cyber Pedophilia - Navy */}
-            <div className="group relative rounded-3xl overflow-hidden bg-gradient-to-br from-[hsl(203,78%,25%)] to-[hsl(210,80%,18%)] p-8 min-h-[320px] flex flex-col justify-end animate-fade-up" style={{ animationDelay: "0.2s" }}>
+            <div className="group relative rounded-3xl overflow-hidden bg-gradient-to-br from-[hsl(203,78%,25%)] to-[hsl(210,80%,18%)] p-8 min-h-[380px] flex flex-col justify-end animate-fade-up" style={{ animationDelay: "0.2s" }}>
               <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.1),transparent_50%)]" />
               <div className="relative z-10">
-                <h3 className="font-display font-bold text-2xl mb-6 text-white">Cyber Pedophilia</h3>
+                <h3 className="font-display font-bold text-2xl mb-4 text-white">Cyber Pedophilia</h3>
+                <p className="text-white/80 mb-4 text-sm leading-relaxed">
+                  Sophisticated online predator networks that exploit children through digital channels and encrypted communications.
+                </p>
                 <ul className="space-y-3 text-white/90">
                   <li className="flex items-start">
                     <span className="text-white mr-3 mt-1">•</span>
-                    <span>Anonymous predator networks</span>
+                    <span>Anonymous predator networks on gaming and social platforms</span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-white mr-3 mt-1">•</span>
-                    <span>Exploitation rings</span>
+                    <span>Exploitation rings using encrypted messaging services</span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-white mr-3 mt-1">•</span>
-                    <span>Dark web ecosystems</span>
+                    <span>Dark web ecosystems facilitating illegal content distribution</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-white mr-3 mt-1">•</span>
+                    <span>Prevention: Monitor online activity, educate children on safety</span>
                   </li>
                 </ul>
               </div>
             </div>
 
             {/* Digital Trauma - Teal */}
-            <div className="group relative rounded-3xl overflow-hidden bg-gradient-to-br from-[hsl(168,70%,40%)] to-[hsl(175,65%,30%)] p-8 min-h-[320px] flex flex-col justify-end animate-fade-up" style={{ animationDelay: "0.3s" }}>
+            <div className="group relative rounded-3xl overflow-hidden bg-gradient-to-br from-[hsl(168,70%,40%)] to-[hsl(175,65%,30%)] p-8 min-h-[380px] flex flex-col justify-end animate-fade-up" style={{ animationDelay: "0.3s" }}>
               <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.15),transparent_50%)]" />
               <div className="relative z-10">
-                <h3 className="font-display font-bold text-2xl mb-6 text-white">Digital Trauma</h3>
+                <h3 className="font-display font-bold text-2xl mb-4 text-white">Digital Trauma</h3>
+                <p className="text-white/80 mb-4 text-sm leading-relaxed">
+                  Psychological and emotional harm resulting from online abuse, harassment, or traumatic digital experiences.
+                </p>
                 <ul className="space-y-3 text-white/90">
                   <li className="flex items-start">
                     <span className="text-white mr-3 mt-1">•</span>
-                    <span>Exposure to online abuse</span>
+                    <span>Exposure to online abuse, hate speech, and violent content</span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-white mr-3 mt-1">•</span>
-                    <span>Prevention strategies</span>
+                    <span>Prevention strategies through digital literacy training</span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-white mr-3 mt-1">•</span>
-                    <span>Healing and recovery support</span>
+                    <span>Healing and recovery support with mental health resources</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-white mr-3 mt-1">•</span>
+                    <span>Building resilience through community support networks</span>
                   </li>
                 </ul>
               </div>
             </div>
           </div>
-        </div>
-      </section>
 
-      {/* Trauma-Informed Approach */}
-      <section className="section-spacing">
-        <div className="container-custom max-w-4xl mx-auto">
-          <div className="text-center mb-12">
-            <span className="inline-block text-sm font-button font-semibold text-primary uppercase tracking-widest mb-4">Our Approach</span>
-            <h2 className="font-display font-bold text-3xl md:text-5xl">
-              Trauma-Informed Care
-            </h2>
-          </div>
-          <div className="bg-gradient-to-br from-[hsl(340,65%,47%)] to-[hsl(350,70%,40%)] p-10 rounded-3xl shadow-2xl space-y-6">
-            <p className="text-lg leading-relaxed text-white/90">
-              We recognize that many of the people we serve have experienced trauma—whether from
-              combat, personal hardship, or systemic barriers. That's why we integrate
-              trauma-informed practices into everything we do.
-            </p>
-            <ul className="space-y-4 text-white/90">
-              <li className="flex items-start bg-white/10 backdrop-blur-sm p-4 rounded-xl">
-                <span className="text-white mr-3 mt-0.5 font-bold text-lg">•</span>
-                <span>
-                  <strong className="text-white">Licensed Therapists:</strong> Access to mental health professionals who
-                  understand the unique challenges of our community
-                </span>
-              </li>
-              <li className="flex items-start bg-white/10 backdrop-blur-sm p-4 rounded-xl">
-                <span className="text-white mr-3 mt-0.5 font-bold text-lg">•</span>
-                <span>
-                  <strong className="text-white">Trauma Specialists:</strong> Training environments designed with safety,
-                  dignity, and respect at the forefront
-                </span>
-              </li>
-              <li className="flex items-start bg-white/10 backdrop-blur-sm p-4 rounded-xl">
-                <span className="text-white mr-3 mt-0.5 font-bold text-lg">•</span>
-                <span>
-                  <strong className="text-white">Social Impact Partners:</strong> Collaboration with organizations focused
-                  on community wellness and justice
-                </span>
-              </li>
-              <li className="flex items-start bg-white/10 backdrop-blur-sm p-4 rounded-xl">
-                <span className="text-white mr-3 mt-0.5 font-bold text-lg">•</span>
-                <span>
-                  <strong className="text-white">Burnout Awareness:</strong> Programs that prioritize work-life balance and
-                  sustainable career practices
-                </span>
-              </li>
-              <li className="flex items-start bg-white/10 backdrop-blur-sm p-4 rounded-xl">
-                <span className="text-white mr-3 mt-0.5 font-bold text-lg">•</span>
-                <span>
-                  <strong className="text-white">Digital Safety Wellness:</strong> Education about healthy technology use
-                  and online safety
-                </span>
-              </li>
-            </ul>
+          {/* Additional Prevention Resources */}
+          <div className="max-w-4xl mx-auto bg-muted/50 p-8 rounded-3xl animate-fade-up">
+            <h3 className="font-display font-bold text-2xl text-center mb-6 text-foreground">Taking Action Against Cyber Threats</h3>
+            <div className="grid md:grid-cols-3 gap-6">
+              <div className="text-center">
+                <div className="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Shield className="w-6 h-6 text-primary" />
+                </div>
+                <h4 className="font-semibold mb-2">Educate</h4>
+                <p className="text-sm text-foreground/70">Learn the warning signs and red flags of online exploitation</p>
+              </div>
+              <div className="text-center">
+                <div className="w-12 h-12 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Heart className="w-6 h-6 text-accent" />
+                </div>
+                <h4 className="font-semibold mb-2">Protect</h4>
+                <p className="text-sm text-foreground/70">Implement strong privacy controls and security measures</p>
+              </div>
+              <div className="text-center">
+                <div className="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Brain className="w-6 h-6 text-primary" />
+                </div>
+                <h4 className="font-semibold mb-2">Respond</h4>
+                <p className="text-sm text-foreground/70">Know how to report incidents and access support resources</p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
