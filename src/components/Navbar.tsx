@@ -24,6 +24,9 @@ const Navbar = () => {
     to: "/offerings",
     label: "Offerings"
   }, {
+    to: "/events",
+    label: "Events"
+  }, {
     to: "/partners",
     label: "Partners"
   }, {

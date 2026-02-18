@@ -12,6 +12,9 @@ const Footer = () => {
     to: "/offerings",
     label: "Services"
   }, {
+    to: "/events",
+    label: "Events"
+  }, {
     to: "/partners",
     label: "Partners"
   }, {

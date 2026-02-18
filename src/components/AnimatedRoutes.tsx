@@ -7,6 +7,7 @@ import Partners from "@/pages/Partners";
 import Contact from "@/pages/Contact";
 import Donate from "@/pages/Donate";
 import ZeffyDonate from "@/pages/ZeffyDonate";
+import Events from "@/pages/Events";
 import NotFound from "@/pages/NotFound";
 import PageTransition from "./PageTransition";
 
@@ -20,6 +21,7 @@ const AnimatedRoutes = () => {
         <Route path="/about" element={<PageTransition><About /></PageTransition>} />
         <Route path="/offerings" element={<PageTransition><Offerings /></PageTransition>} />
         <Route path="/partners" element={<PageTransition><Partners /></PageTransition>} />
+        <Route path="/events" element={<PageTransition><Events /></PageTransition>} />
         <Route path="/contact" element={<PageTransition><Contact /></PageTransition>} />
         <Route path="/donate" element={<PageTransition><Donate /></PageTransition>} />
         <Route path="/donate/zeffy" element={<PageTransition><ZeffyDonate /></PageTransition>} />
