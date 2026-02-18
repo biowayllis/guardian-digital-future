@@ -308,33 +308,40 @@ const Events = () => {
                   <h3 className="font-display font-bold text-3xl md:text-4xl mb-2">{day.title}</h3>
                 </div>
 
-                {day.items && day.items.map((item, itemIndex) => (
-                  <div key={itemIndex} className="mb-6 last:mb-0">
-                    <div className="flex items-start gap-4 mb-3">
-                      <div className="w-12 h-12 bg-[#00BFFF]/20 rounded-xl flex items-center justify-center flex-shrink-0">
-                        <item.icon className="w-6 h-6 text-[#00BFFF]" />
-                      </div>
-                      <div>
-                        <h4 className="font-semibold text-xl mb-1">{item.title}</h4>
-                        <p className="text-white/70">{item.desc}</p>
-                      </div>
-                    </div>
-                  </div>
-                ))}
-
-                {day.items && day.items.map((category, catIndex) => (
-                  <div key={catIndex} className="mb-8 last:mb-0">
-                    <h4 className="font-semibold text-xl mb-4 text-[#00BFFF]">{category.category}</h4>
-                    <div className="grid md:grid-cols-2 gap-4">
-                      {category.tracks.map((track, trackIndex) => (
-                        <div key={trackIndex} className="flex items-center gap-3 bg-white/10 rounded-xl p-4">
-                          <CheckCircle className="w-5 h-5 text-[#00BFFF] flex-shrink-0" />
-                          <span className="text-white/90">{track}</span>
+                {day.items && day.items.map((item, itemIndex) => {
+                  // Check if item has category property (Day 2 structure)
+                  if (item.category) {
+                    return (
+                      <div key={itemIndex} className="mb-8 last:mb-0">
+                        <h4 className="font-semibold text-xl mb-4 text-[#00BFFF]">{item.category}</h4>
+                        <div className="grid md:grid-cols-2 gap-4">
+                          {item.tracks.map((track, trackIndex) => (
+                            <div key={trackIndex} className="flex items-center gap-3 bg-white/10 rounded-xl p-4">
+                              <CheckCircle className="w-5 h-5 text-[#00BFFF] flex-shrink-0" />
+                              <span className="text-white/90">{track}</span>
+                            </div>
+                          ))}
                         </div>
-                      ))}
+                      </div>
+                    );
+                  }
+                  
+                  // Day 1 structure with icon, title, desc
+                  const IconComponent = item.icon;
+                  return (
+                    <div key={itemIndex} className="mb-6 last:mb-0">
+                      <div className="flex items-start gap-4 mb-3">
+                        <div className="w-12 h-12 bg-[#00BFFF]/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                          <IconComponent className="w-6 h-6 text-[#00BFFF]" />
+                        </div>
+                        <div>
+                          <h4 className="font-semibold text-xl mb-1">{item.title}</h4>
+                          <p className="text-white/70">{item.desc}</p>
+                        </div>
+                      </div>
                     </div>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
             ))}
           </div>
