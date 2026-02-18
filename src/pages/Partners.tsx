@@ -1,19 +1,11 @@
 import { Link } from "react-router-dom";
 import { Heart, Users, Lightbulb, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import brandyNewtonImage from "@/assets/partner-brandy-newton.webp";
 import kenTappImage from "@/assets/partner-ken-tapp.png";
 import jasonBergImage from "@/assets/partner-jason-berg.jpeg";
 
 const Partners = () => {
   const partners = [
-    {
-      name: "Brandy Newton",
-      bio: "Co-founder of the International Trauma Care Alliance (ITCA) and graduate student at Divine Mercy University. Dedicated to providing psycho-education support and trauma care training to vulnerable populations worldwide, empowering leaders in rural communities and first responders.",
-      imageSrc: brandyNewtonImage,
-      imageAlt: "Brandy Newton portrait",
-      gradient: "from-[hsl(340,65%,47%)] to-[hsl(350,70%,40%)]",
-    },
     {
       name: "Ken Tapp",
       bio: "Aerospace growth leader, technology-driven Chairman, and strategic Company Secretary advancing innovation, resilience, and business performance. Experienced in guiding organizations toward scalable growth, operational excellence, and long-term impact across multiple sectors.",
