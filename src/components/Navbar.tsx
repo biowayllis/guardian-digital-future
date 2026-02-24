@@ -51,21 +51,21 @@ const Navbar = () => {
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center space-x-1">
-            {navLinks.map(link => <NavLink key={link.to} to={link.to} className={`px-4 py-2 transition-colors relative group ${scrolled ? "text-foreground/80 hover:text-primary" : "text-white/90 hover:text-white"}`} activeClassName={`${scrolled ? "text-primary" : "text-white"} font-semibold`}>
+            {navLinks.map(link => <NavLink key={link.to} to={link.to} className="px-4 py-2 text-foreground/80 hover:text-primary transition-colors relative group" activeClassName="text-primary font-semibold">
                 {link.label}
-                <span className={`absolute bottom-0 left-0 w-0 h-0.5 transition-all duration-300 group-hover:w-full ${scrolled ? "bg-primary" : "bg-white"}`} />
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full" />
               </NavLink>)}
           </div>
 
           {/* CTA */}
           <div className="hidden lg:flex items-center">
-            <Button className={`font-button font-semibold ${scrolled ? "bg-primary hover:bg-primary/90 text-primary-foreground" : "bg-white hover:bg-white/90 text-foreground"}`}>
+            <Button className="bg-primary hover:bg-primary/90 text-primary-foreground font-button font-semibold">
               Book Now
             </Button>
           </div>
 
           {/* Mobile Menu Button */}
-          <button onClick={() => setIsOpen(!isOpen)} className={`lg:hidden p-2 transition-colors ${scrolled ? "text-foreground hover:text-primary" : "text-white hover:text-white/80"}`}>
+          <button onClick={() => setIsOpen(!isOpen)} className="lg:hidden p-2 text-foreground hover:text-primary transition-colors">
             {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
         </div>
