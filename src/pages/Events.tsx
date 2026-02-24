@@ -125,7 +125,7 @@ const Events = () => {
                 </div>
               </div>
 
-              <div className="space-y-4 md:space-y-6 -mt-20 md:-mt-40">
+              <div className="space-y-4 md:space-y-6 -mt-40 md:-mt-56 lg:-mt-64">
                 <h1 className="font-display font-bold text-3xl md:text-4xl lg:text-5xl xl:text-6xl lg:text-7xl leading-tight">
                   Technology Meets Human Security
                   <br className="hidden sm:block" />
