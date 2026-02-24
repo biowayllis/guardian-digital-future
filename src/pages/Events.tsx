@@ -117,17 +117,17 @@ const Events = () => {
             {/* Left Side */}
             <div className="space-y-6 md:space-y-8 order-2 lg:order-1">
               <div className="space-y-4 relative">
-                <div className="text-6xl sm:text-8xl md:text-9xl lg:text-[12rem] xl:text-[14rem] font-bold leading-none bg-gradient-to-br from-white/10 to-white/5 text-transparent bg-clip-text select-none">
+                <div className="text-6xl sm:text-8xl md:text-9xl lg:text-[10rem] xl:text-[14rem] font-bold leading-none bg-gradient-to-br from-white/5 to-white/2 text-transparent bg-clip-text select-none">
                   2026
                 </div>
-                <div className="absolute top-24 sm:top-32 md:top-40 left-0 text-6xl sm:text-8xl md:text-9xl lg:text-[12rem] xl:text-[14rem] font-bold leading-none text-transparent bg-clip-text bg-gradient-to-br from-[#00BFFF] to-[#06b6d4] opacity-50 select-none pointer-events-none">
+                <div className="absolute top-24 sm:top-32 md:top-40 left-0 text-6xl sm:text-8xl md:text-9xl lg:text-[10rem] xl:text-[14rem] font-bold leading-none text-transparent bg-clip-text bg-gradient-to-br from-[#06b6d4] to-[#00BFFF] opacity-40 select-none pointer-events-none -z-10">
                   2026
                 </div>
               </div>
 
-              <div className="space-y-4 md:space-y-6 -mt-40 md:-mt-56 lg:-mt-64">
+              <div className="space-y-4 md:space-y-6 -mt-56 md:-mt-72 lg:-mt-80">
                 <h1 className="font-display font-bold text-3xl md:text-4xl lg:text-5xl xl:text-6xl lg:text-7xl leading-tight">
-                  <span className="text-white font-extrabold">Technology Meets Trauma</span>
+                  <span className="text-[#FF4DB8] font-extrabold">Technology Meets Trauma</span>
                   <br className="hidden sm:block" />
                   <span className="text-[#00BFFF] font-extrabold">
                     Conference
