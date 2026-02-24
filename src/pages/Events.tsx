@@ -127,7 +127,7 @@ const Events = () => {
 
               <div className="space-y-4 md:space-y-6 -mt-56 md:-mt-72 lg:-mt-80">
                 <h1 className="font-display font-bold text-3xl md:text-4xl lg:text-5xl xl:text-6xl lg:text-7xl leading-tight">
-                  <span className="text-[#FF4DB8] font-extrabold">Technology Meets Trauma</span>
+                  <span className="text-[#FF4DB8] font-extrabold">Technology Meets Human Security</span>
                   <br className="hidden sm:block" />
                   <span className="text-[#00BFFF] font-extrabold">
                     Conference
@@ -220,7 +220,7 @@ const Events = () => {
             </p>
 
             <p className="text-base md:text-lg lg:text-xl xl:text-2xl leading-relaxed text-white/90 mb-6">
-              Technology Meets Trauma shifts the conversation from reaction to prevention by bringing together leaders in:
+              Technology Meets Human Security shifts the conversation from reaction to prevention by bringing together leaders in:
             </p>
 
             <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 mt-6 md:mt-8">
@@ -229,7 +229,7 @@ const Events = () => {
                 "Cybersecurity",
                 "Digital Forensics",
                 "Public Safety",
-                "Trauma-Informed Care",
+                "Digital Harm Prevention",
                 "Community Protection",
               ].map((item, index) => (
                 <div key={index} className="flex items-center gap-3 bg-white/10 rounded-xl p-3 md:p-4">
