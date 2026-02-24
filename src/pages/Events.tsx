@@ -127,9 +127,9 @@ const Events = () => {
 
               <div className="space-y-4 md:space-y-6 -mt-40 md:-mt-56 lg:-mt-64">
                 <h1 className="font-display font-bold text-3xl md:text-4xl lg:text-5xl xl:text-6xl lg:text-7xl leading-tight">
-                  Technology Meets Human Security
+                  <span className="text-white font-extrabold">Technology Meets Trauma</span>
                   <br className="hidden sm:block" />
-                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00BFFF] to-[#06b6d4]">
+                  <span className="text-[#00BFFF] font-extrabold">
                     Conference
                   </span>
                 </h1>
