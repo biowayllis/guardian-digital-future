@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Heart, Users, GraduationCap, Shield } from "lucide-react";
+import { Sunrise, Users, GraduationCap, Shield } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const Donate = () => {
@@ -16,9 +16,9 @@ const Donate = () => {
       description: "Provide transition assistance and certification costs for military veterans",
     },
     {
-      icon: Heart,
-      title: "Mental Health Services",
-      description: "Support trauma-informed care and wellness programs for all participants",
+      icon: Sunrise,
+      title: "Digital Safety & Resilience Services",
+      description: "Strengthen participants through digital safety awareness, prevention training, and community-based resilience programs",
     },
     {
       icon: Users,
@@ -36,8 +36,7 @@ const Donate = () => {
             Support Our Mission
           </h1>
           <p className="text-xl text-muted-foreground mb-10 animate-fade-up" style={{ animationDelay: "0.1s" }}>
-            Your donation empowers individuals to build safer digital futures through technology
-            training, trauma-informed care, and community support.
+            Your donation empowers individuals to build safer digital futures through technology training, digital harm prevention, and community-driven support.
           </p>
           <Button
             size="lg"
@@ -46,7 +45,7 @@ const Donate = () => {
             asChild
           >
             <Link to="/donate/zeffy">
-              <Heart className="mr-2 w-6 h-6" />
+              <Sunrise className="mr-2 w-6 h-6" />
               Donate Now
             </Link>
           </Button>
@@ -153,7 +152,7 @@ const Donate = () => {
               </span>
               <p className="text-3xl md:text-4xl font-bold text-foreground mt-2 mb-3">$350</p>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Supports trauma-informed counseling & mentorship.
+                Offers digital harm prevention support and community-centered mentorship.
               </p>
             </div>
             <div className="bg-card p-6 rounded-lg border border-border/50 hover:shadow-lg transition-all duration-300">

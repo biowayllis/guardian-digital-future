@@ -51,10 +51,10 @@ const About = () => {
               <span className="inline-block text-sm font-button font-semibold text-primary uppercase tracking-widest">Our Mission</span>
               <h2 className="font-display font-bold text-3xl md:text-5xl">Why We Exist</h2>
               <p className="text-lg leading-relaxed text-foreground/90">
-                At Guardian Tech Alliance, we believe technology is more than code and circuits—it's
-                a tool for protection, Prevention, and transformation. We're committed to serving
-                humanity with integrity by combining cybersecurity excellence with Cyber & Digital-Based Trauma
-                Prevention and workforce development.
+                At Guardian Tech Alliance, technology is a force for protection and transformation. 
+                We believe innovation should strengthen people, families, and communities—not just systems. 
+                By integrating cybersecurity leadership with digital safety and prevention strategies, 
+                we equip individuals and organizations to defend against evolving digital threats while building resilience in an increasingly connected world.
               </p>
               <p className="text-lg leading-relaxed text-foreground/90">
                 Our mission is to equip individuals and communities with the knowledge, skills, and
@@ -246,13 +246,13 @@ const About = () => {
               </div>
             </div>
 
-            {/* Digital Trauma - Teal */}
+            {/* Digital Exploitation - Teal */}
             <div className="group relative rounded-3xl overflow-hidden bg-gradient-to-br from-[hsl(168,70%,40%)] to-[hsl(175,65%,30%)] p-8 min-h-[380px] flex flex-col justify-end animate-fade-up" style={{ animationDelay: "0.3s" }}>
               <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.15),transparent_50%)]" />
               <div className="relative z-10">
-                <h3 className="font-display font-bold text-2xl mb-4 text-white">Digital Trauma</h3>
+                <h3 className="font-display font-bold text-2xl mb-4 text-white">Digital Exploitation</h3>
                 <p className="text-white/80 mb-4 text-sm leading-relaxed">
-                  Psychological and emotional harm resulting from online abuse, harassment, or traumatic digital experiences.
+                  Psychological and emotional harm resulting from online abuse, harassment, or adverse digital experiences.
                 </p>
                 <ul className="space-y-3 text-white/90">
                   <li className="flex items-start">

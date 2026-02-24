@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Heart, Users, Lightbulb, ArrowRight } from "lucide-react";
+import { Award, Users, Lightbulb, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import kenTappImage from "@/assets/partner-ken-tapp.png";
 import jasonBergImage from "@/assets/partner-jason-berg.jpeg";
@@ -24,9 +24,9 @@ const Partners = () => {
 
   const values = [
     {
-      icon: Heart,
-      title: "Expertise Meets Compassion",
-      description: "Our partners bring decades of combined experience in technology, legal services, social impact, and mental health. This multidisciplinary approach ensures our programs are technically rigorous, legally sound, and trauma-informed.",
+      icon: Award,
+      title: "Protection-Driven Excellence",
+      description: "Our partners bring decades of combined experience in cybersecurity, digital forensics, legal services, and workforce development. This multidisciplinary approach ensures our programs are technically rigorous, prevention-focused, and centered on digital safety and human security.",
       gradient: "from-[hsl(340,65%,47%)] to-[hsl(350,70%,40%)]",
     },
     {
@@ -134,8 +134,7 @@ const Partners = () => {
             Interested in Partnering With Us?
           </h2>
           <p className="text-lg text-white/80 mb-8">
-            We're always looking for passionate professionals and organizations who share our
-            mission of empowering communities through technology and trauma-informed care.
+            We welcome professionals and partners who believe in advancing digital defense, human security, and community empowerment through technology.
           </p>
           <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-button font-semibold group">
             <Link to="/contact" className="inline-flex items-center">

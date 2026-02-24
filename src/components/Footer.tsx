@@ -38,8 +38,7 @@ const Footer = () => {
             }} src="/lovable-uploads/1d07b911-4f28-4730-bdc4-8609f4e21c47.webp" />
             </Link>
             <p className="text-sm text-secondary-foreground/80 leading-relaxed">
-              Empowering communities through technology—training veterans, students, and career
-              changers while integrating trauma-informed wellness to build safer digital futures.
+              Protecting People, Strengthening Communities, Advancing Digital Security.
             </p>
           </div>
 

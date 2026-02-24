@@ -32,7 +32,7 @@ const Events = () => {
             "AI & children safety",
             "Home cybersecurity",
             "Digital footprints management",
-            "Trauma-informed tech safety",
+            "Resilience-Focused Cyber Safety",
           ],
         },
         {
@@ -94,7 +94,7 @@ const Events = () => {
     "Stronger families equipped with knowledge",
     "Trained technology workforce",
     "Reduced digital exploitation cases",
-    "Earlier trauma intervention",
+    "Early digital harm prevention and intervention",
     "Enhanced community resilience",
   ];
 
@@ -127,7 +127,7 @@ const Events = () => {
 
               <div className="space-y-6 -mt-40">
                 <h1 className="font-display font-bold text-5xl md:text-6xl lg:text-7xl leading-tight">
-                  Technology Meets Trauma
+                  Technology Meets Human Security
                   <br />
                   <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00BFFF] to-[#06b6d4]">
                     Conference
@@ -220,7 +220,7 @@ const Events = () => {
             </p>
 
             <p className="text-xl md:text-2xl leading-relaxed text-white/90 mb-6">
-              Technology Meets Trauma shifts the conversation from reaction to prevention by bringing together leaders in:
+              Technology Meets Human Security shifts the conversation from reaction to prevention by bringing together leaders in:
             </p>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
@@ -229,7 +229,7 @@ const Events = () => {
                 "Cybersecurity",
                 "Digital Forensics",
                 "Public Safety",
-                "Trauma-Informed Care",
+                "Cyber Safety & Well-Being",
                 "Community Protection",
               ].map((item, index) => (
                 <div key={index} className="flex items-center gap-3 bg-white/10 rounded-xl p-4">
@@ -266,7 +266,7 @@ const Events = () => {
               "Children exposed daily to AI-generated exploitation",
               "Parents lack practical digital safety tools",
               "Law enforcement faces rapidly evolving tech",
-              "Trauma often detected long after harm occurs",
+              "Digital harm is often detected long after the damage is done",
             ].map((problem, index) => (
               <div
                 key={index}

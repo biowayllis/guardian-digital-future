@@ -66,7 +66,7 @@ const Index = () => {
             <p className="text-xl md:text-2xl lg:text-3xl text-white/90 leading-relaxed max-w-4xl mx-auto animate-fade-up" style={{
             animationDelay: "0.2s"
           }}>
-              Building a Safer Digital Future through technology training, trauma-informed wellness, and strategic partnerships.
+              Building a Safer Digital Future through protective technology education and human-centered strategic alliances.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-up" style={{
@@ -109,7 +109,7 @@ const Index = () => {
               Who We Serve
             </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Empowering diverse communities with accessible, trauma-informed technology education
+              Empowering diverse communities through accessible digital defense education that protects, prevents, and strengthens human security
             </p>
           </div>
 
@@ -177,7 +177,7 @@ const Index = () => {
                 </span>
               </h2>
               <p className="text-xl text-background/70 leading-relaxed">
-                We combine cutting-edge training in cybersecurity, AI, and digital forensics with trauma-informed wellness practices to create holistic, empowering learning experiences.
+                We deliver cutting-edge cyber and AI education grounded in prevention-focused, community-strengthening practices.
               </p>
               <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-button font-semibold text-lg group">
                 <Link to="/offerings" className="inline-flex items-center">
