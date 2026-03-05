@@ -90,27 +90,37 @@ const Events = () => {
     <div className="min-h-screen bg-[#1F2937] text-white">
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center">
-        <div className="absolute inset-0 bg-gradient-to-br from-[#8B0000] via-[#1F2937] to-[#1F2937] opacity-90" />
-        <div className="absolute inset-0 bg-[linear-gradient(rgba(139,0,0,0.3)_1px,transparent_1px),linear-gradient(90deg,rgba(139,0,0,0.3)_1px,transparent_1px)] bg-[size:40px_40px]" />
+        {/* Background Image */}
+        <div className="absolute inset-0">
+          <img 
+            src="/lovable-uploads/e3906ea913d7c97b5ffb0f826bde2970.jpg"
+            alt="Technology Conference Background"
+            className="w-full h-full object-cover"
+          />
+          {/* Dark Overlay for readability */}
+          <div className="absolute inset-0 bg-gradient-to-b from-[#1F2937]/95 via-[#0d2847]/90 to-[#0B1F3B]" />
+        </div>
         
-        <div className="container-custom relative z-10 py-20">
+        {/* Content Overlay */}
+        <div className="relative z-10 container-custom py-20">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             {/* Left Content */}
-            <div className="space-y-8 order-2 lg:order-1">
-              <div className="inline-block bg-[#FF9999]/20 border border-[#FF9999]/40 rounded-full px-6 py-3 mb-6">
-                <span className="text-[#FF9999] font-bold text-sm uppercase tracking-widest">Conference</span>
-              </div>
+            <div className="space-y-6 md:space-y-8 order-2 lg:order-1">
+              <div className="space-y-4">
+                <div className="bg-[#FF9999]/20 border border-[#FF9999]/40 rounded-full px-6 py-3 mb-6">
+                  <span className="text-[#FF9999] font-bold text-sm uppercase tracking-widest">Conference</span>
+                </div>
 
-              <h1 className="font-display font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-tight mb-6">
-                National Technology,<br className="hidden sm:block" />
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FF9999] via-[#6A0DAD] to-[#6A0DAD]">
-                  Crime & Digital Protection Conference
-                </span>
-              </h1>
+                <h1 className="font-display font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-tight">
+                  <span className="text-white">National Technology,</span>
+                  <br className="hidden sm:block" />
+                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FF9999] via-[#6A0DAD] to-[#6A0DAD]">
+                    Crime & Digital Protection Conference
+                  </span>
+                </h1>
 
-              <div className="h-1 w-32 bg-gradient-to-r from-[#FF9999] via-[#6A0DAD] to-[#6A0DAD]" />
+                <div className="h-1 w-32 bg-gradient-to-r from-[#FF9999] to-[#6A0DAD]" />
 
-              <div className="space-y-6">
                 <p className="text-2xl md:text-3xl text-white/90 font-light">
                   Hosted by
                   <span className="font-semibold">NN Forensics & Guardian Tech Alliance (GTA)</span>
@@ -133,6 +143,14 @@ const Events = () => {
                       <div className="text-white/60">Irving, Texas</div>
                     </div>
                   </div>
+
+                  <div className="flex items-center gap-3">
+                    <Shield className="w-6 h-6 text-[#FF9999] flex-shrink-0" />
+                    <div>
+                      <div className="font-semibold text-lg">National Movement</div>
+                      <div className="text-white/70">Building safer digital futures</div>
+                    </div>
+                  </div>
                 </div>
               </div>
 
@@ -149,7 +167,7 @@ const Events = () => {
         </div>
 
         {/* Scroll Indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce z-20">
           <ArrowRight className="w-8 h-8 text-white/50 rotate-90" />
         </div>
       </section>
