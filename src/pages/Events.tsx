@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Calendar, MapPin, Shield, Users, Target, CheckCircle, ArrowRight, Send, Mail, Phone, Facebook, Twitter, Linkedin, Instagram, Zap, Briefcase, GraduationCap, AlertTriangle, Award, Code, FileText, UserCheck, Lock, FileKey } from "lucide-react";
+import { Calendar, MapPin, Shield, Users, Target, CheckCircle, ArrowRight, Send, Mail, Phone, Facebook, Twitter, Linkedin, Instagram, Zap, Briefcase, GraduationCap, AlertTriangle, Award, Code, FileText, Lock, FileKey } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -35,7 +35,7 @@ const Events = () => {
   ];
 
   const differences = [
-    { icon: UsersCheck, title: "Federal, state, and local enforcement" },
+    { icon: Users, title: "Federal, state, and local enforcement" },
     { icon: FileText, title: "District Attorneys and policymakers" },
     { icon: Lock, title: "Technology executives" },
     { icon: Code, title: "Digital forensic experts" },
