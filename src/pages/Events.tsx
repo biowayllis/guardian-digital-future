@@ -7,7 +7,6 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 
 const Events = () => {
-  const [showSponsorForm, setShowSponsorForm] = useState(false);
   const [formData, setFormData] = useState({
     organization: '',
     contactName: '',
@@ -22,7 +21,6 @@ const Events = () => {
     console.log('Sponsor inquiry submitted:', formData);
     alert('Thank you for your interest! We will contact you shortly.');
     setFormData({ organization: '', contactName: '', email: '', phone: '', level: '', message: '' });
-    setShowSponsorForm(false);
   };
 
   const challenges = [
@@ -158,7 +156,12 @@ const Events = () => {
                 <Button size="lg" className="bg-gradient-to-r from-[#FF9999] to-[#6A0DAD] hover:opacity-90 text-white font-bold text-lg px-8 py-4">
                   Register Interest
                 </Button>
-                <Button size="lg" variant="outline" className="border-2 border-[#6A0DAD] text-[#6A0DAD] hover:bg-[#6A0DAD]/10 font-semibold text-lg px-8 py-4">
+                <Button 
+                  size="lg" 
+                  variant="outline" 
+                  className="border-2 border-[#6A0DAD] text-[#6A0DAD] hover:bg-[#6A0DAD]/10 font-semibold text-lg px-8 py-4"
+                  onClick={() => document.getElementById('sponsors')?.scrollIntoView({ behavior: 'smooth' })}
+                >
                   Become a Sponsor
                 </Button>
               </div>
@@ -494,11 +497,20 @@ const Events = () => {
                 Every sponsorship dollar offsets costs and expands accessibility.
               </p>
               <div className="flex gap-4 mt-6">
-                <Button size="lg" className="flex-1 bg-gradient-to-r from-[#FF9999] to-[#6A0DAD] hover:opacity-90 text-white font-bold text-lg">
-                  <Link to="#sponsors">View Sponsorship Levels</Link>
+                <Button 
+                  size="lg" 
+                  className="flex-1 bg-gradient-to-r from-[#FF9999] to-[#6A0DAD] hover:opacity-90 text-white font-bold text-lg"
+                  onClick={() => document.getElementById('sponsors')?.scrollIntoView({ behavior: 'smooth' })}
+                >
+                  View Sponsorship Levels
                 </Button>
-                <Button size="lg" variant="outline" className="flex-1 border-2 border-[#6A0DAD] text-[#6A0DAD] hover:bg-[#6A0DAD]/10 font-bold text-lg">
-                  <Link to="#sponsor-form">Become a Sponsor</Link>
+                <Button 
+                  size="lg" 
+                  variant="outline" 
+                  className="flex-1 border-2 border-[#6A0DAD] text-[#6A0DAD] hover:bg-[#6A0DAD]/10 font-bold text-lg"
+                  onClick={() => document.getElementById('sponsor-form')?.scrollIntoView({ behavior: 'smooth' })}
+                >
+                  Become a Sponsor
                 </Button>
               </div>
             </div>
@@ -537,7 +549,10 @@ const Events = () => {
                   </li>
                 </ul>
 
-                <Button className="w-full mt-6 bg-white/10 hover:bg-white/20 text-white font-semibold border border-white/20">
+                <Button 
+                  className="w-full mt-6 bg-white/10 hover:bg-white/20 text-white font-semibold border border-white/20"
+                  onClick={() => document.getElementById('sponsor-form')?.scrollIntoView({ behavior: 'smooth' })}
+                >
                   Select Level
                 </Button>
               </div>
@@ -572,7 +587,10 @@ const Events = () => {
                   </li>
                 </ul>
 
-                <Button className="w-full mt-6 bg-white/10 hover:bg-white/20 text-white font-semibold border border-white/20">
+                <Button 
+                  className="w-full mt-6 bg-white/10 hover:bg-white/20 text-white font-semibold border border-white/20"
+                  onClick={() => document.getElementById('sponsor-form')?.scrollIntoView({ behavior: 'smooth' })}
+                >
                   Select Level
                 </Button>
               </div>
@@ -607,7 +625,10 @@ const Events = () => {
                   </li>
                 </ul>
 
-                <Button className="w-full mt-6 bg-white/10 hover:bg-white/20 text-white font-semibold border border-white/20">
+                <Button 
+                  className="w-full mt-6 bg-white/10 hover:bg-white/20 text-white font-semibold border border-white/20"
+                  onClick={() => document.getElementById('sponsor-form')?.scrollIntoView({ behavior: 'smooth' })}
+                >
                   Select Level
                 </Button>
               </div>
@@ -657,7 +678,10 @@ const Events = () => {
                   </li>
                 </ul>
 
-                <Button className="w-full mt-6 bg-[#FF9999]/20 hover:bg-[#FF9999]/30 text-white font-semibold border border-[#FF9999]/40">
+                <Button 
+                  className="w-full mt-6 bg-[#FF9999]/20 hover:bg-[#FF9999]/30 text-white font-semibold border border-[#FF9999]/40"
+                  onClick={() => document.getElementById('sponsor-form')?.scrollIntoView({ behavior: 'smooth' })}
+                >
                   Select Level
                 </Button>
               </div>
@@ -712,10 +736,19 @@ const Events = () => {
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
-              <Button size="lg" className="w-full sm:w-auto bg-gradient-to-r from-[#FF9999] to-[#6A0DAD] hover:opacity-90 text-white font-bold text-lg px-10 py-4">
+              <Button 
+                size="lg" 
+                className="w-full sm:w-auto bg-gradient-to-r from-[#FF9999] to-[#6A0DAD] hover:opacity-90 text-white font-bold text-lg px-10 py-4"
+                onClick={() => document.getElementById('sponsor-form')?.scrollIntoView({ behavior: 'smooth' })}
+              >
                 Become a Sponsor
               </Button>
-              <Button size="lg" variant="outline" className="w-full sm:w-auto border-2 border-[#6A0DAD] text-[#6A0DAD] hover:bg-[#6A0DAD]/10 font-bold text-lg px-10 py-4">
+              <Button 
+                size="lg" 
+                variant="outline" 
+                className="w-full sm:w-auto border-2 border-[#6A0DAD] text-[#6A0DAD] hover:bg-[#6A0DAD]/10 font-bold text-lg px-10 py-4"
+                onClick={() => document.getElementById('sponsor-form')?.scrollIntoView({ behavior: 'smooth' })}
+              >
                 Request Conference Information
               </Button>
             </div>
@@ -723,10 +756,20 @@ const Events = () => {
             <div className="h-px w-full bg-white/10 my-6" />
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" variant="outline" className="w-full sm:w-auto border-2 border-white/20 text-white hover:bg-white/10 font-semibold text-lg px-10 py-4">
-                <Link to="#sponsor-form">Sponsor Inquiry Form</Link>
+              <Button 
+                size="lg" 
+                variant="outline" 
+                className="w-full sm:w-auto border-2 border-white/20 text-white hover:bg-white/10 font-semibold text-lg px-10 py-4"
+                onClick={() => document.getElementById('sponsor-form')?.scrollIntoView({ behavior: 'smooth' })}
+              >
+                Sponsor Inquiry Form
               </Button>
-              <Button size="lg" variant="outline" className="w-full sm:w-auto border-2 border-white/20 text-white hover:bg-white/10 font-semibold text-lg px-10 py-4">
+              <Button 
+                size="lg" 
+                variant="outline" 
+                className="w-full sm:w-auto border-2 border-white/20 text-white hover:bg-white/10 font-semibold text-lg px-10 py-4"
+                asChild
+              >
                 <Link to="/contact">Contact Us</Link>
               </Button>
             </div>
@@ -841,7 +884,7 @@ const Events = () => {
       {/* Footer */}
       <footer className="bg-[#1F2937] border-t border-white/10">
         <div className="container-custom py-12">
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+          <div className="grid md:grid-cols-3 gap-8 mb-12">
             {/* Organization */}
             <div className="space-y-4">
               <div className="flex items-center gap-3 mb-4">
@@ -887,17 +930,17 @@ const Events = () => {
                 </a>
               </div>
             </div>
+          </div>
 
-            {/* Legal */}
-            <div className="space-y-2">
-              <div className="h-px w-full bg-white/10 mb-2" />
-              <div className="text-center text-sm text-white/60">
-                <p>© {new Date().getFullYear()} Guardian Tech Alliance. All rights reserved.</p>
-                <div className="flex justify-center gap-4 mt-2">
-                  <Link to="/privacy" className="hover:text-[#6A0DAD] transition-colors">Privacy Policy</Link>
-                  <span>•</span>
-                  <Link to="/terms" className="hover:text-[#6A0DAD] transition-colors">Terms of Service</Link>
-                </div>
+          {/* Legal */}
+          <div className="space-y-2">
+            <div className="h-px w-full bg-white/10 mb-2" />
+            <div className="text-center text-sm text-white/60">
+              <p>© {new Date().getFullYear()} Guardian Tech Alliance. All rights reserved.</p>
+              <div className="flex justify-center gap-4 mt-2">
+                <Link to="/privacy" className="hover:text-[#6A0DAD] transition-colors">Privacy Policy</Link>
+                <span>•</span>
+                <Link to="/terms" className="hover:text-[#6A0DAD] transition-colors">Terms of Service</Link>
               </div>
             </div>
           </div>
