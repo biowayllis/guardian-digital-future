@@ -176,7 +176,7 @@ const Events = () => {
       </section>
 
       {/* Executive Summary */}
-      <section className="section-spacing bg-gradient-to-b from-[#1F2937] to-[#8B0000]">
+      <section className="section-spacing bg-gradient-to-b from-[#1F2937] to-[#1F2937]">
         <div className="container-custom max-w-6xl mx-auto">
           <div className="text-center mb-12 md:mb-16">
             <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">Our Vision</span>
@@ -227,7 +227,7 @@ const Events = () => {
       </section>
 
       {/* The Challenge */}
-      <section className="section-spacing bg-[#8B0000]">
+      <section className="section-spacing bg-[#1F2937]">
         <div className="container-custom max-w-6xl mx-auto">
           <div className="text-center mb-12 md:mb-16">
             <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">The Challenge</span>
@@ -262,7 +262,7 @@ const Events = () => {
       </section>
 
       {/* Our Mission */}
-      <section className="section-spacing bg-gradient-to-b from-[#8B0000] to-[#1F2937]">
+      <section className="section-spacing bg-gradient-to-b from-[#1F2937] to-[#1F2937]">
         <div className="container-custom max-w-6xl mx-auto">
           <div className="text-center mb-12 md:mb-16">
             <span className="inline-block text-xs md:text-sm font-bold text-[#6A0DAD] uppercase tracking-widest mb-4">Our Purpose</span>
@@ -341,7 +341,7 @@ const Events = () => {
       </section>
 
       {/* Conference Program */}
-      <section className="section-spacing bg-gradient-to-b from-[#1F2937] to-[#8B0000]">
+      <section className="section-spacing bg-gradient-to-b from-[#1F2937] to-[#1F2937]">
         <div className="container-custom max-w-6xl mx-auto">
           <div className="text-center mb-12 md:mb-16">
             <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">Agenda</span>
@@ -374,8 +374,8 @@ const Events = () => {
 
           {/* Day 2 */}
           <div className="mb-16">
-            <div className="bg-gradient-to-br from-[#8B0000]/20 to-[#8B0000]/10 border border-white/20 rounded-2xl md:rounded-3xl overflow-hidden">
-              <div className="bg-[#8B0000] p-6 md:p-8">
+            <div className="bg-gradient-to-br from-[#1F2937]/20 to-[#1F2937]/10 border border-white/20 rounded-2xl md:rounded-3xl overflow-hidden">
+              <div className="bg-[#1F2937] p-6 md:p-8">
                 <div className="flex items-center justify-between mb-6">
                   <h3 className="font-display font-bold text-2xl md:text-3xl">Day 2 – Crime, Forensics & Solutions</h3>
                   <div className="bg-[#6A0DAD]/20 rounded-full px-6 py-2 text-sm font-bold text-white">
@@ -397,7 +397,7 @@ const Events = () => {
       </section>
 
       {/* Who Attends */}
-      <section className="section-spacing bg-[#8B0000]">
+      <section className="section-spacing bg-[#1F2937]">
         <div className="container-custom max-w-6xl mx-auto">
           <div className="text-center mb-12 md:mb-16">
             <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">Attendees</span>
@@ -423,7 +423,7 @@ const Events = () => {
       </section>
 
       {/* Event Investment Overview */}
-      <section className="section-spacing bg-gradient-to-b from-[#8B0000] to-[#1F2937]">
+      <section className="section-spacing bg-gradient-to-b from-[#1F2937] to-[#1F2937]">
         <div className="container-custom max-w-6xl mx-auto">
           <div className="text-center mb-12 md:mb-16">
             <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">Investment</span>
@@ -534,7 +534,7 @@ const Events = () => {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
             {/* Community Guardian */}
             <div className="relative rounded-2xl md:rounded-3xl overflow-hidden border-2 border-white/10 transition-all hover:scale-105">
-              <div className="absolute inset-0 bg-gradient-to-br from-[#8B0000] to-[#1F2937]" />
+              <div className="absolute inset-0 bg-gradient-to-br from-[#1F2937] to-[#1F2937]" />
               <div className="relative z-10 p-6 md:p-8 flex flex-col h-full">
                 <div className="mb-6">
                   <h3 className="font-display font-bold text-xl md:text-2xl mb-2">Community Guardian</h3>
@@ -598,7 +598,7 @@ const Events = () => {
 
             {/* Technology Protector */}
             <div className="relative rounded-2xl md:rounded-3xl overflow-hidden border-2 border-white/10 transition-all hover:scale-105">
-              <div className="absolute inset-0 bg-gradient-to-br from-[#1F2937] to-[#8B0000]" />
+              <div className="absolute inset-0 bg-gradient-to-br from-[#1F2937] to-[#1F2937]" />
               <div className="relative z-10 p-6 md:p-8 flex flex-col h-full">
                 <div className="mb-6">
                   <h3 className="font-display font-bold text-xl md:text-2xl mb-2">Technology Protector</h3>
@@ -691,7 +691,7 @@ const Events = () => {
       </section>
 
       {/* Long-Term Impact */}
-      <section className="section-spacing bg-[#8B0000]">
+      <section className="section-spacing bg-[#1F2937]">
         <div className="container-custom max-w-6xl mx-auto">
           <div className="text-center mb-12 md:mb-16">
             <span className="inline-block text-xs md:text-sm font-bold text-[#6A0DAD] uppercase tracking-widest mb-4">Our Impact</span>
@@ -717,9 +717,9 @@ const Events = () => {
       </section>
 
       {/* Call to Action */}
-      <section className="section-spacing bg-gradient-to-br from-[#1F2937] via-[#8B0000] to-[#8B0000]">
+      <section className="section-spacing bg-gradient-to-br from-[#1F2937] via-[#1F2937] to-[#1F2937]">
         <div className="container-custom max-w-6xl mx-auto">
-          <div className="bg-gradient-to-br from-[#1F2937] to-[#8B0000] border border-white/10 rounded-2xl md:rounded-3xl p-8 md:p-12 text-center">
+          <div className="bg-gradient-to-br from-[#1F2937] to-[#1F2937] border border-white/10 rounded-2xl md:rounded-3xl p-8 md:p-12 text-center">
             <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
               Stand With Guardian Tech Alliance
             </h2>
