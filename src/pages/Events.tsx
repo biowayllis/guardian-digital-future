@@ -88,16 +88,8 @@ const Events = () => {
     <div className="min-h-screen bg-[#1F2937] text-white">
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center">
-        {/* Background Image */}
-        <div className="absolute inset-0">
-          <img 
-            src="/lovable-uploads/e3906ea913d7c97b5ffb0f826bde2970.jpg"
-            alt="Technology Conference Background"
-            className="w-full h-full object-cover"
-          />
-          {/* Dark Overlay for readability */}
-          <div className="absolute inset-0 bg-gradient-to-b from-[#1F2937]/40 via-[#0d2847]/50 to-[#0B1F3B]/70" />
-        </div>
+        {/* Background */}
+        <div className="absolute inset-0 bg-[#1F2937]" />
         
         {/* Content Overlay */}
         <div className="relative z-10 container-custom py-20">
