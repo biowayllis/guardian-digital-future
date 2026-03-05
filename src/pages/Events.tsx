@@ -1,195 +1,147 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Calendar, MapPin, Shield, Users, Target, CheckCircle, ArrowRight, Download, Star, Zap, Code, Lock, GraduationCap, Award, Heart } from "lucide-react";
+import { Calendar, MapPin, Shield, Users, Target, CheckCircle, ArrowRight, Send, Mail, Phone, Facebook, Twitter, Linkedin, Instagram, Zap, Briefcase, GraduationCap, AlertTriangle, Award, Code, FileText, UserCheck, Lock, FileKey } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { Label } from "@/components/ui/label";
 
 const Events = () => {
-  const programDays = [
-    {
-      day: "Day 1",
-      title: "Vision & Technology Foundations",
-      items: [
-        { icon: Star, title: "Opening Keynote", desc: "Vision for protecting children through technology" },
-        { icon: Users, title: "AI, Cybersecurity & Forensics Panel", desc: "Expert perspectives on emerging threats" },
-        { icon: Code, title: "Apprentice-Led Labs", desc: "Hands-on technical demonstrations" },
-      ],
-    },
-    {
-      day: "Day 2",
-      title: "Deep Dives",
-      items: [
-        {
-          category: "Technical Tracks",
-          tracks: [
-            "Deepfake detection workshops",
-            "Cyber defense simulations",
-            "E-Discovery labs",
-            "Advanced digital forensics",
-          ],
-        },
-        {
-          category: "Community Tracks",
-          tracks: [
-            "AI & children safety",
-            "Home cybersecurity",
-            "Digital footprints management",
-            "Resilience-Focused Cyber Safety",
-          ],
-        },
-        {
-          category: "Workforce & Collaboration",
-          tracks: [
-            "National apprenticeship roundtable",
-            "Law enforcement panels",
-            "Career pathways in AI & Cyber",
-          ],
-        },
-      ],
-    },
+  const [showSponsorForm, setShowSponsorForm] = useState(false);
+  const [formData, setFormData] = useState({
+    organization: '',
+    contactName: '',
+    email: '',
+    phone: '',
+    level: '',
+    message: '',
+  });
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    console.log('Sponsor inquiry submitted:', formData);
+    alert('Thank you for your interest! We will contact you shortly.');
+    setFormData({ organization: '', contactName: '', email: '', phone: '', level: '', message: '' });
+    setShowSponsorForm(false);
+  };
+
+  const challenges = [
+    { icon: Zap, title: "Rapid AI misuse and deepfake proliferation" },
+    { icon: AlertTriangle, title: "Increasing cyber-enabled crime affecting communities nationwide" },
+    { icon: Shield, title: "Prosecutorial and evidentiary challenges in digital cases" },
+    { icon: Users, title: "Shortage of trained cybersecurity and forensic professionals" },
+    { icon: Briefcase, title: "Legislative lag behind technological change" },
+    { icon: GraduationCap, title: "Limited workforce pathways into high-demand technology careers" },
+  ];
+
+  const differences = [
+    { icon: UsersCheck, title: "Federal, state, and local enforcement" },
+    { icon: FileText, title: "District Attorneys and policymakers" },
+    { icon: Lock, title: "Technology executives" },
+    { icon: Code, title: "Digital forensic experts" },
+    { icon: Briefcase, title: "Workforce development partners" },
+    { icon: GraduationCap, title: "Apprentices and future professionals" },
+  ];
+
+  const day1Sessions = [
+    { time: "9:00 – 9:30 AM", title: "Opening Welcome & Strategic Overview" },
+    { time: "9:30 – 10:30 AM", title: "Panel: Digital Forensics\nEmerging investigative techniques, evidentiary standards, and case development." },
+    { time: "10:30 – 11:30 AM", title: "Panel: Artificial Intelligence\nAI risk mitigation, responsible deployment, and protection strategies." },
+    { time: "11:30 – 12:30 PM", title: "Lunch & Networking" },
+    { time: "12:30 – 1:30 PM", title: "Panel: Cybersecurity\nCurrent threat landscapes and enterprise defense strategy." },
+    { time: "1:30 – 2:30 PM", title: "E-Discovery & Data Intelligence Session" },
+    { time: "2:30 – 3:30 PM", title: "Industry Leadership Forum" },
+    { time: "3:30 – 4:30 PM", title: "Audience Q&A & Strategic Dialogue" },
+  ];
+
+  const day2Sessions = [
+    { time: "9:00 – 9:30 AM", title: "Welcome & Day Two Briefing" },
+    { time: "9:30 – 10:30 AM", title: "Panel: Crime & Enforcement\nHomeland Security Investigations\nDistrict Attorney, Sheriff, Legislator" },
+    { time: "10:30 – 11:30 AM", title: "Keynote Address\nBrandon Guffey" },
+    { time: "11:30 – 12:30 PM", title: "Lunch & Strategic Networking" },
+    { time: "12:30 – 1:30 PM", title: "Digital Forensics in Action\nCase-driven investigation discussion" },
+    { time: "1:30 – 2:30 PM", title: "Panel: Policy & Practical Solutions Panel" },
+    { time: "2:30 – 3:30 PM", title: "Closing Strategic Discussion" },
   ];
 
   const attendees = [
-    { icon: Heart, title: "Parents & Guardians" },
-    { icon: GraduationCap, title: "K–12 Educators" },
-    { icon: Shield, title: "Law Enforcement" },
-    { icon: Lock, title: "Cybersecurity Leaders" },
-    { icon: Users, title: "Workforce Partners" },
-    { icon: Target, title: "Registered Apprentices" },
-    { icon: Award, title: "Community & Nonprofit Leaders" },
-  ];
-
-  const sponsorLevels = [
-    {
-      name: "Community Guardian",
-      price: "$1,000",
-      highlight: "Sponsors 10 parent registrations",
-      features: ["Logo on conference materials", "Social media recognition", "2 attendee passes"],
-      gradient: "from-[hsl(203,78%,25%)] to-[hsl(210,80%,18%)]",
-    },
-    {
-      name: "Digital Defender",
-      price: "$5,000",
-      highlight: "Funds one youth safety lab session",
-      features: ["All Community Guardian benefits", "Exhibit booth space", "Speaking opportunity", "5 attendee passes"],
-      gradient: "from-[hsl(168,70%,40%)] to-[hsl(175,65%,30%)]",
-      popular: true,
-    },
-    {
-      name: "Technology Protector",
-      price: "$10,000",
-      highlight: "Sponsors law enforcement training track",
-      features: ["All Digital Defender benefits", "Prime booth location", "VIP dinner access", "10 attendee passes"],
-      gradient: "from-[hsl(270,60%,35%)] to-[hsl(280,55%,28%)]",
-    },
-    {
-      name: "Founding Partner",
-      price: "$25,000+",
-      highlight: "Supports scholarship fund + keynote recognition",
-      features: ["All Technology Protector benefits", "Keynote speaking slot", "Logo on all marketing", "15 attendee passes", "Advisory board seat"],
-      gradient: "from-[hsl(38,80%,50%)] to-[hsl(28,85%,45%)]",
-    },
+    "Federal, state, and local law enforcement",
+    "District Attorneys and prosecutors",
+    "Legislators and policymakers",
+    "Cybersecurity leaders",
+    "AI specialists and technologists",
+    "K-12 administrators",
+    "Workforce development agencies",
+    "Registered apprentices",
+    "Corporate partners",
+    "Community leaders",
   ];
 
   const impacts = [
-    "Safer schools with enhanced digital protection",
-    "Stronger families equipped with knowledge",
-    "Trained technology workforce",
-    "Reduced digital exploitation cases",
-    "Early digital harm prevention and intervention",
-    "Enhanced community resilience",
+    "Stronger digital crime enforcement",
+    "Improved evidentiary standards",
+    "Expanded apprenticeship pipelines",
+    "Workforce-ready cybersecurity professionals",
+    "Reduced digital crime exposure",
+    "Public-private national coordination",
   ];
 
   return (
-    <div className="bg-[#0B1F3B] text-white">
-      {/* Hero Section - Flyer Style */}
-      <section className="relative min-h-screen overflow-hidden">
-        {/* Background */}
-        <div className="absolute inset-0 bg-gradient-to-br from-[#0B1F3B] via-[#0d2847] to-[#0B1F3B]" />
-        <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:100px_100px]" />
+    <div className="min-h-screen bg-[#1F2937] text-white">
+      {/* Hero Section */}
+      <section className="relative min-h-screen flex items-center">
+        <div className="absolute inset-0 bg-gradient-to-br from-[#8B0000] via-[#1F2937] to-[#1F2937] opacity-90" />
+        <div className="absolute inset-0 bg-[linear-gradient(rgba(139,0,0,0.3)_1px,transparent_1px),linear-gradient(90deg,rgba(139,0,0,0.3)_1px,transparent_1px)] bg-[size:40px_40px]" />
         
-        {/* AI Network Overlay */}
-        <div className="absolute inset-0 opacity-20">
-          <div className="absolute top-1/4 left-1/4 w-48 h-48 md:w-96 md:h-96 bg-[radial-gradient(circle,rgba(59,130,246,0.3),transparent_70%)] animate-pulse" />
-          <div className="absolute bottom-1/3 right-1/4 w-40 h-40 md:w-80 md:h-80 bg-[radial-gradient(circle,rgba(6,182,212,0.3),transparent_70%)] animate-pulse" style={{ animationDelay: "1s" }} />
-        </div>
-
-        <div className="container-custom relative z-10 min-h-screen flex items-center py-12 md:py-20">
-          <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-            {/* Left Side */}
-            <div className="space-y-6 md:space-y-8 order-2 lg:order-1">
-              <div className="space-y-4 relative">
-                <div className="text-6xl sm:text-8xl md:text-9xl lg:text-[10rem] xl:text-[14rem] font-bold leading-none bg-gradient-to-br from-white/5 to-white/2 text-transparent bg-clip-text select-none">
-                  2026
-                </div>
-                <div className="absolute top-24 sm:top-32 md:top-40 left-0 text-6xl sm:text-8xl md:text-9xl lg:text-[10rem] xl:text-[14rem] font-bold leading-none text-transparent bg-clip-text bg-gradient-to-br from-[#06b6d4] to-[#00BFFF] opacity-40 select-none pointer-events-none -z-10">
-                  2026
-                </div>
+        <div className="container-custom relative z-10 py-20">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            {/* Left Content */}
+            <div className="space-y-8 order-2 lg:order-1">
+              <div className="inline-block bg-[#FF9999]/20 border border-[#FF9999]/40 rounded-full px-6 py-3 mb-6">
+                <span className="text-[#FF9999] font-bold text-sm uppercase tracking-widest">Conference</span>
               </div>
 
-              <div className="space-y-4 md:space-y-6 -mt-56 md:-mt-72 lg:-mt-80">
-                <h1 className="font-display font-bold text-3xl md:text-4xl lg:text-5xl xl:text-6xl lg:text-7xl leading-tight">
-                  <span className="text-[#FF4DB8] font-extrabold">Technology Meets Human Security</span>
-                  <br className="hidden sm:block" />
-                  <span className="text-[#00BFFF] font-extrabold">
-                    Conference
-                  </span>
-                </h1>
-                
-                <div className="h-1 w-24 md:w-32 bg-gradient-to-r from-[#00BFFF] to-[#06b6d4]" />
-                
-                <p className="text-lg md:text-xl lg:text-2xl xl:text-3xl text-white/90 font-light">
-                  Where Technology Protects Children Before Harm Occurs
-                </p>
+              <h1 className="font-display font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-tight mb-6">
+                National Technology,<br className="hidden sm:block" />
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FF9999] via-[#6A0DAD] to-[#6A0DAD]">
+                  Crime & Digital Protection Conference
+                </span>
+              </h1>
 
-                <p className="text-white/70 text-sm md:text-base lg:text-lg">
-                  Hosted by: <span className="text-white font-semibold">NN Forensics & Guardian Tech Alliance (GTA)</span>
-                </p>
-              </div>
-            </div>
+              <div className="h-1 w-32 bg-gradient-to-r from-[#FF9999] via-[#6A0DAD] to-[#6A0DAD]" />
 
-            {/* Right Side - Event Info Block */}
-            <div className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-6 md:p-8 lg:p-10 space-y-6 md:space-y-8 order-1 lg:order-2">
               <div className="space-y-6">
-                <div className="flex items-start gap-4">
-                  <div className="w-14 h-14 bg-[#00BFFF]/20 rounded-2xl flex items-center justify-center flex-shrink-0">
-                    <Calendar className="w-7 h-7 text-[#00BFFF]" />
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-xl mb-1">September 10–13, 2026</h3>
-                    <p className="text-white/70">Four transformative days</p>
-                  </div>
-                </div>
+                <p className="text-2xl md:text-3xl text-white/90 font-light">
+                  Hosted by
+                  <span className="font-semibold">NN Forensics & Guardian Tech Alliance (GTA)</span>
+                </p>
 
-                <div className="flex items-start gap-4">
-                  <div className="w-14 h-14 bg-[#00BFFF]/20 rounded-2xl flex items-center justify-center flex-shrink-0">
-                    <MapPin className="w-7 h-7 text-[#00BFFF]" />
+                <div className="space-y-4">
+                  <div className="flex items-center gap-3">
+                    <Calendar className="w-6 h-6 text-[#6A0DAD] flex-shrink-0" />
+                    <div>
+                      <div className="font-semibold text-lg">September 10–13, 2026</div>
+                      <div className="text-white/70">Four transformative days</div>
+                    </div>
                   </div>
-                  <div>
-                    <h3 className="font-semibold text-xl mb-1">NYLO Las Colinas Hotel</h3>
-                    <p className="text-white/70">Tapestry Collection by Hilton</p>
-                    <p className="text-white/60">Irving, Texas</p>
-                  </div>
-                </div>
 
-                <div className="flex items-start gap-4">
-                  <div className="w-14 h-14 bg-[#dc2626]/20 rounded-2xl flex items-center justify-center flex-shrink-0">
-                    <Shield className="w-7 h-7 text-[#dc2626]" />
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-xl mb-1">National Movement</h3>
-                    <p className="text-white/70">Building safer digital futures</p>
+                  <div className="flex items-center gap-3">
+                    <MapPin className="w-6 h-6 text-[#6A0DAD] flex-shrink-0" />
+                    <div>
+                      <div className="font-semibold text-lg">NYLO Las Colinas Hotel</div>
+                      <div className="text-white/70">Tapestry Collection by Hilton</div>
+                      <div className="text-white/60">Irving, Texas</div>
+                    </div>
                   </div>
                 </div>
               </div>
 
-              <div className="space-y-4 pt-4">
-                <Button asChild size="lg" className="w-full bg-gradient-to-r from-[#00BFFF] to-[#06b6d4] hover:opacity-90 text-white font-bold text-lg">
-                  <Link to="#register">Register Now</Link>
+              <div className="flex flex-col sm:flex-row gap-4 pt-8">
+                <Button size="lg" className="bg-gradient-to-r from-[#FF9999] to-[#6A0DAD] hover:opacity-90 text-white font-bold text-lg px-8 py-4">
+                  Register Interest
                 </Button>
-                <Button asChild size="lg" className="w-full bg-white/10 hover:bg-white/20 text-white font-semibold border border-white/20">
-                  <Link to="#sponsors">Become a Sponsor</Link>
-                </Button>
-                <Button asChild size="lg" className="w-full bg-[#dc2626]/20 hover:bg-[#dc2626]/30 text-white font-semibold border border-[#dc2626]/30">
-                  <Link to="/donate">Support Our Mission</Link>
+                <Button size="lg" variant="outline" className="border-2 border-[#6A0DAD] text-[#6A0DAD] hover:bg-[#6A0DAD]/10 font-semibold text-lg px-8 py-4">
+                  Become a Sponsor
                 </Button>
               </div>
             </div>
@@ -203,259 +155,517 @@ const Events = () => {
       </section>
 
       {/* Executive Summary */}
-      <section className="section-spacing bg-gradient-to-b from-[#0B1F3B] to-[#0d2847]">
+      <section className="section-spacing bg-gradient-to-b from-[#1F2937] to-[#8B0000]">
         <div className="container-custom max-w-6xl mx-auto">
           <div className="text-center mb-12 md:mb-16">
-            <span className="inline-block text-xs md:text-sm font-button font-semibold text-[#00BFFF] uppercase tracking-widest mb-4">Our Vision</span>
-            <h2 className="font-display font-bold text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl mb-6">
-              Why This Conference Matters
+            <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">Our Vision</span>
+            <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
+              Executive Summary
             </h2>
           </div>
 
-          <div className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm border border-white/10 rounded-2xl md:rounded-3xl p-6 md:p-8 lg:p-12 mb-12">
-            <p className="text-base md:text-lg lg:text-xl xl:text-2xl leading-relaxed text-white/90 mb-6 md:mb-8">
-              Technology is advancing faster than our ability to protect children from digital harm. 
-              <span className="text-[#dc2626] font-semibold">Artificial intelligence, deepfakes, online exploitation, and cyber-enabled trafficking</span> 
-              have created new risks for families and communities.
+          <div className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm border border-white/10 rounded-2xl md:rounded-3xl p-6 md:p-12 mb-12">
+            <p className="text-base md:text-lg lg:text-xl leading-relaxed text-white/90 mb-8">
+              Technology is evolving faster than institutions can secure it. <span className="text-[#FF9999] font-semibold">Artificial intelligence misuse, deepfakes, cybercrime, digital exploitation, and cross-border criminal networks</span> present escalating risks to families, schools, businesses, and public agencies.
             </p>
 
-            <p className="text-base md:text-lg lg:text-xl xl:text-2xl leading-relaxed text-white/90 mb-6">
-              Technology Meets Human Security shifts the conversation from reaction to prevention by bringing together leaders in:
+            <p className="text-base md:text-lg lg:text-xl leading-relaxed text-white/90 mb-8">
+              The National Technology, Crime & Digital Protection Conference is a multi-day convening designed to unite law enforcement, prosecutors, legislators, technologists, educators, and workforce leaders around one objective:
             </p>
 
-            <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 mt-6 md:mt-8">
+            <div className="inline-block bg-gradient-to-r from-[#FF9999] via-[#6A0DAD] to-[#6A0DAD] rounded-full px-8 py-3 mb-8">
+              <span className="font-bold text-xl md:text-2xl">Prevention. Protection. Workforce Readiness.</span>
+            </div>
+
+            <p className="text-base md:text-lg lg:text-xl leading-relaxed text-white/90">
+              Hosted by Guardian Tech Alliance and NN Forensics, the conference integrates expertise across:
+            </p>
+
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 mt-8">
               {[
                 "Artificial Intelligence",
                 "Cybersecurity",
                 "Digital Forensics",
-                "Public Safety",
-                "Digital Harm Prevention",
-                "Community Protection",
+                "E-Discovery",
+                "Law Enforcement & Prosecution",
+                "Legislative Policy",
+                "Registered Apprenticeship Pathways",
               ].map((item, index) => (
-                <div key={index} className="flex items-center gap-3 bg-white/10 rounded-xl p-3 md:p-4">
-                  <CheckCircle className="w-4 h-4 md:w-5 md:h-5 text-[#00BFFF] flex-shrink-0" />
+                <div key={index} className="flex items-start gap-3 bg-white/10 rounded-xl p-4">
+                  <CheckCircle className="w-5 h-5 text-[#6A0DAD] flex-shrink-0" />
                   <span className="text-sm md:text-base font-semibold">{item}</span>
                 </div>
               ))}
             </div>
+
+            <p className="text-base md:text-lg lg:text-xl leading-relaxed text-white/90 text-center mt-8">
+              This conference is designed as a national coordination platform focused on <span className="font-semibold text-white">real-world execution and measurable outcomes.</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* The Challenge */}
+      <section className="section-spacing bg-[#8B0000]">
+        <div className="container-custom max-w-6xl mx-auto">
+          <div className="text-center mb-12 md:mb-16">
+            <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">The Challenge</span>
+            <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
+              The Challenge
+            </h2>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6 mb-12">
+            {challenges.map((item, index) => {
+              const IconComponent = item.icon;
+              return (
+                <div
+                  key={index}
+                  className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 flex items-start gap-4"
+                >
+                  <div className="w-12 h-12 bg-[#FF9999]/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <IconComponent className="w-6 h-6 text-[#FF9999]" />
+                  </div>
+                  <p className="text-base md:text-lg text-white/90">{item.title}</p>
+                </div>
+              );
+            })}
           </div>
 
           <div className="text-center">
-            <div className="inline-block bg-[#00BFFF]/20 border-2 border-[#00BFFF] rounded-2xl px-4 md:px-6 sm:px-8 py-4 md:py-6">
-              <p className="text-xl md:text-2xl lg:text-3xl font-bold text-white">
-                This is not just a conference —{" "}
-                <span className="text-[#00BFFF]">it is a national movement.</span>
+            <p className="text-xl md:text-2xl lg:text-3xl font-semibold text-white/90">
+              Without alignment between technology leaders, law enforcement, and workforce systems, these risks will accelerate.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Our Mission */}
+      <section className="section-spacing bg-gradient-to-b from-[#8B0000] to-[#1F2937]">
+        <div className="container-custom max-w-6xl mx-auto">
+          <div className="text-center mb-12 md:mb-16">
+            <span className="inline-block text-xs md:text-sm font-bold text-[#6A0DAD] uppercase tracking-widest mb-4">Our Purpose</span>
+            <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
+              Our Mission
+            </h2>
+          </div>
+
+          <div className="bg-gradient-to-br from-[#6A0DAD]/20 to-[#6A0DAD]/10 border border-[#6A0DAD]/30 rounded-2xl md:rounded-3xl p-8 md:p-12">
+            <p className="text-xl md:text-2xl leading-relaxed text-white/90 mb-8">
+              To strengthen digital protection across communities by delivering practical education, enforcement collaboration, and registered apprenticeship pipelines in:
+            </p>
+
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 mt-8">
+              {[
+                "Artificial Intelligence",
+                "Cybersecurity",
+                "Digital Forensics",
+                "E-Discovery",
+              ].map((item, index) => (
+                <div key={index} className="flex items-start gap-3 bg-white/10 rounded-xl p-4">
+                  <CheckCircle className="w-5 h-5 text-[#6A0DAD] flex-shrink-0" />
+                  <span className="text-base md:text-lg font-semibold">{item}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* What Makes This Conference Different */}
+      <section className="section-spacing bg-[#1F2937]">
+        <div className="container-custom max-w-6xl mx-auto">
+          <div className="text-center mb-12 md:mb-16">
+            <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">Our Approach</span>
+            <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
+              What Makes This Conference Different
+            </h2>
+          </div>
+
+          <div className="bg-gradient-to-br from-[#FF9999]/20 to-[#FF9999]/10 border border-[#FF9999]/30 rounded-2xl md:rounded-3xl p-8 md:p-12">
+            <p className="text-lg md:text-xl leading-relaxed text-white/90 mb-8">
+              Most conferences focus on innovation.
+            </p>
+            <p className="text-lg md:text-xl leading-relaxed text-white/90 mb-8">
+              <span className="font-bold text-xl md:text-2xl text-white">This conference focuses on implementation.</span>
+            </p>
+
+            <div className="space-y-6">
+              {differences.map((item, index) => {
+                const IconComponent = item.icon;
+                return (
+                  <div key={index} className="flex items-start gap-4">
+                    <div className="w-12 h-12 bg-[#6A0DAD]/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                      <IconComponent className="w-6 h-6 text-[#6A0DAD]" />
+                    </div>
+                    <div>
+                      <div className="flex items-center gap-2 mb-2">
+                        <span className="text-lg md:text-xl font-bold text-white">{item.title}</span>
+                      </div>
+                      <div className="h-px w-8 bg-[#FF9999]/30" />
+                    </div>
+                    <p className="text-base md:text-lg text-white/80">We unite:</p>
+                  </div>
+                );
+              })}
+            </div>
+
+            <div className="mt-8 p-6 bg-[#6A0DAD]/20 border border-[#6A0DAD]/30 rounded-xl text-center">
+              <p className="text-lg md:text-xl text-white/90">
+                In one unified program designed for <span className="font-bold text-white">operational impact.</span>
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* The Problem We're Solving */}
-      <section className="section-spacing bg-[#0d2847]">
+      {/* Conference Program */}
+      <section className="section-spacing bg-gradient-to-b from-[#1F2937] to-[#8B0000]">
         <div className="container-custom max-w-6xl mx-auto">
           <div className="text-center mb-12 md:mb-16">
-            <span className="inline-block text-xs md:text-sm font-button font-semibold text-[#dc2626] uppercase tracking-widest mb-4">The Challenge</span>
-            <h2 className="font-display font-bold text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl mb-6">
-              The Problem We Are Solving
+            <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">Agenda</span>
+            <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
+              Conference Program
             </h2>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-4 md:gap-6 mb-12">
-            {[
-              "Children exposed daily to AI-generated exploitation",
-              "Parents lack practical digital safety tools",
-              "Law enforcement faces rapidly evolving tech",
-              "Digital harm is often detected long after the damage is done",
-            ].map((problem, index) => (
-              <div
-                key={index}
-                className="bg-gradient-to-br from-[#dc2626]/20 to-[#dc2626]/10 border border-[#dc2626]/30 rounded-xl md:rounded-2xl p-4 md:p-6 flex items-start gap-3 md:gap-4"
-              >
-                <div className="w-10 h-10 md:w-12 md:h-12 bg-[#dc2626]/20 rounded-lg md:rounded-xl flex items-center justify-center flex-shrink-0">
-                  <Zap className="w-5 h-5 md:w-6 md:h-6 text-[#dc2626]" />
-                </div>
-                <p className="text-sm md:text-base lg:text-lg text-white/90">{problem}</p>
-              </div>
-            ))}
-          </div>
-
-          <div className="text-center">
-            <p className="text-lg md:text-2xl lg:text-3xl font-semibold text-white/90">
-              Without proactive education and collaboration, these risks will continue to grow.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Program Highlights */}
-      <section id="program" className="section-spacing bg-gradient-to-b from-[#0d2847] to-[#0B1F3B]">
-        <div className="container-custom max-w-6xl mx-auto">
-          <div className="text-center mb-12 md:mb-16">
-            <span className="inline-block text-xs md:text-sm font-button font-semibold text-[#00BFFF] uppercase tracking-widest mb-4">What to Expect</span>
-            <h2 className="font-display font-bold text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl mb-6">
-              Program Highlights
-            </h2>
-          </div>
-
-          <div className="space-y-8 md:space-y-12">
-            {programDays.map((day, dayIndex) => (
-              <div key={dayIndex} className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm border border-white/10 rounded-2xl md:rounded-3xl p-6 md:p-8 lg:p-12">
-                <div className="mb-6 md:mb-8">
-                  <div className="inline-block bg-[#00BFFF]/20 border border-[#00BFFF]/30 rounded-full px-4 md:px-6 py-2 mb-4">
-                    <span className="text-[#00BFFF] font-bold text-base md:text-lg">{day.day}</span>
+          {/* Day 1 */}
+          <div className="mb-16">
+            <div className="bg-gradient-to-br from-[#6A0DAD]/20 to-[#6A0DAD]/10 border border-[#6A0DAD]/30 rounded-2xl md:rounded-3xl overflow-hidden">
+              <div className="bg-[#6A0DAD] p-6 md:p-8">
+                <div className="flex items-center justify-between mb-6">
+                  <h3 className="font-display font-bold text-2xl md:text-3xl">Day 1 – Technology Foundations & Digital Defense</h3>
+                  <div className="bg-[#FF9999]/20 rounded-full px-6 py-2 text-sm font-bold text-[#FF9999]">
+                    September 10, 2026
                   </div>
-                  <h3 className="font-display font-bold text-2xl sm:text-3xl md:text-4xl mb-2">{day.title}</h3>
                 </div>
-
-                {day.items && day.items.map((item, itemIndex) => {
-                  // Check if item has category property (Day 2 structure)
-                  if (item.category) {
-                    return (
-                      <div key={itemIndex} className="mb-6 md:mb-8 last:mb-0">
-                        <h4 className="font-semibold text-lg md:text-xl mb-3 md:mb-4 text-[#00BFFF]">{item.category}</h4>
-                        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 gap-3 md:gap-4">
-                          {item.tracks.map((track, trackIndex) => (
-                            <div key={trackIndex} className="flex items-center gap-2 md:gap-3 bg-white/10 rounded-lg md:rounded-xl p-3 md:p-4">
-                              <CheckCircle className="w-4 h-4 md:w-5 md:h-5 text-[#00BFFF] flex-shrink-0" />
-                              <span className="text-sm md:text-base text-white/90">{track}</span>
-                            </div>
-                          ))}
-                        </div>
-                      </div>
-                    );
-                  }
-                  
-                  // Day 1 structure with icon, title, desc
-                  const IconComponent = item.icon;
-                  return (
-                    <div key={itemIndex} className="mb-4 md:mb-6 last:mb-0">
-                      <div className="flex items-start gap-3 md:gap-4 mb-2 md:mb-3">
-                        <div className="w-10 h-10 md:w-12 md:h-12 bg-[#00BFFF]/20 rounded-lg md:rounded-xl flex items-center justify-center flex-shrink-0">
-                          <IconComponent className="w-5 h-5 md:w-6 md:h-6 text-[#00BFFF]" />
-                        </div>
-                        <div>
-                          <h4 className="font-semibold text-lg md:text-xl mb-1">{item.title}</h4>
-                          <p className="text-sm md:text-base text-white/70">{item.desc}</p>
-                        </div>
-                      </div>
+                <div className="space-y-4 md:space-y-6">
+                  {day1Sessions.map((session, index) => (
+                    <div key={index} className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 bg-white/5 rounded-xl p-4 md:p-5">
+                      <div className="text-[#FF9999] font-bold text-sm md:text-base mb-2">{session.time}</div>
+                      <p className="text-base md:text-lg text-white/90">{session.title}</p>
                     </div>
-                  );
-                })}
+                  ))}
+                </div>
               </div>
-            ))}
+            </div>
+          </div>
+
+          {/* Day 2 */}
+          <div className="mb-16">
+            <div className="bg-gradient-to-br from-[#8B0000]/20 to-[#8B0000]/10 border border-white/20 rounded-2xl md:rounded-3xl overflow-hidden">
+              <div className="bg-[#8B0000] p-6 md:p-8">
+                <div className="flex items-center justify-between mb-6">
+                  <h3 className="font-display font-bold text-2xl md:text-3xl">Day 2 – Crime, Forensics & Solutions</h3>
+                  <div className="bg-[#6A0DAD]/20 rounded-full px-6 py-2 text-sm font-bold text-white">
+                    September 11, 2026
+                  </div>
+                </div>
+                <div className="space-y-4 md:space-y-6">
+                  {day2Sessions.map((session, index) => (
+                    <div key={index} className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 bg-white/10 rounded-xl p-4 md:p-5">
+                      <div className="text-[#FF9999] font-bold text-sm md:text-base mb-2">{session.time}</div>
+                      <p className="text-base md:text-lg text-white/90">{session.title}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       {/* Who Attends */}
-      <section className="section-spacing bg-[#0B1F3B]">
+      <section className="section-spacing bg-[#8B0000]">
         <div className="container-custom max-w-6xl mx-auto">
           <div className="text-center mb-12 md:mb-16">
-            <span className="inline-block text-xs md:text-sm font-button font-semibold text-[#00BFFF] uppercase tracking-widest mb-4">Join Us</span>
-            <h2 className="font-display font-bold text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl mb-6">
+            <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">Attendees</span>
+            <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
               Who Attends
             </h2>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
-            {attendees.map((attendee, index) => {
-              const IconComponent = attendee.icon;
-              return (
-                <div
-                  key={index}
-                  className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm border border-white/10 rounded-xl md:rounded-2xl p-4 md:p-6 flex items-center gap-3 md:gap-4 hover:border-[#00BFFF]/50 transition-colors"
-                >
-                  <div className="w-10 h-10 md:w-14 md:h-14 bg-[#00BFFF]/20 rounded-lg md:rounded-xl flex items-center justify-center flex-shrink-0">
-                    <IconComponent className="w-5 h-5 md:w-7 md:h-7 text-[#00BFFF]" />
-                  </div>
-                  <h3 className="font-semibold text-sm md:text-base lg:text-lg">{attendee.title}</h3>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+            {attendees.map((attendee, index) => (
+              <div
+                key={index}
+                className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm border border-white/10 rounded-xl md:rounded-2xl p-4 md:p-6 flex items-start gap-3 hover:border-[#6A0DAD]/50 transition-colors"
+              >
+                <div className="w-10 h-10 md:w-12 md:h-12 bg-[#6A0DAD]/20 rounded-lg md:rounded-xl flex items-center justify-center flex-shrink-0">
+                  <Users className="w-5 h-5 md:w-6 md:h-6 text-[#6A0DAD]" />
                 </div>
-              );
-            })}
+                <span className="text-sm md:text-base lg:text-lg text-white/90">{attendee}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Event Investment Overview */}
+      <section className="section-spacing bg-gradient-to-b from-[#8B0000] to-[#1F2937]">
+        <div className="container-custom max-w-6xl mx-auto">
+          <div className="text-center mb-12 md:mb-16">
+            <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">Investment</span>
+            <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
+              Event Investment Overview
+            </h2>
+          </div>
+
+          <div className="grid lg:grid-cols-2 gap-8">
+            {/* Venue */}
+            <div className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm border border-white/10 rounded-2xl md:rounded-3xl p-6 md:p-8 mb-6">
+              <div className="flex items-center gap-3 mb-6">
+                <MapPin className="w-8 h-8 text-[#6A0DAD]" />
+                <div>
+                  <h3 className="font-display font-bold text-xl md:text-2xl mb-2">Venue</h3>
+                  <p className="text-white/90">NYLO Las Colinas Hotel | Tapestry Collection by Hilton</p>
+                </div>
+              </div>
+
+              <div className="space-y-4">
+                <div className="flex justify-between items-center p-3 bg-white/10 rounded-lg">
+                  <span className="text-sm md:text-base">Continental Breakfast</span>
+                  <span className="font-bold text-lg md:text-xl">$5,400</span>
+                </div>
+                <div className="flex justify-between items-center p-3 bg-white/10 rounded-lg">
+                  <span className="text-sm md:text-base">Boxed Lunches</span>
+                  <span className="font-bold text-lg md:text-xl">$7,000</span>
+                </div>
+                <div className="flex justify-between items-center p-3 bg-white/10 rounded-lg">
+                  <span className="text-sm md:text-base">Service Charge (24%) & Tax (8.25%)</span>
+                  <span className="font-bold text-lg md:text-xl">$4,244</span>
+                </div>
+                <div className="h-px w-full bg-white/20 my-4" />
+                <div className="text-right">
+                  <span className="text-sm md:text-base text-white/70">Estimated Total Per Day</span>
+                  <span className="font-display font-bold text-2xl md:text-3xl text-[#6A0DAD]">$16,645</span>
+                </div>
+              </div>
+
+              <div className="bg-[#6A0DAD]/20 border border-[#6A0DAD]/30 rounded-xl p-4">
+                <h4 className="font-semibold text-lg mb-3">Venue Food & Beverage Commitment</h4>
+                <div className="space-y-2">
+                  <div className="flex justify-between">
+                    <span>Minimum</span>
+                    <span className="font-bold">$20,000</span>
+                  </div>
+                  <div className="flex justify-between">
+                    <span>Gratuity</span>
+                    <span className="font-bold">$4,800</span>
+                  </div>
+                  <div className="flex justify-between">
+                    <span>Tax</span>
+                    <span className="font-bold">$2,046</span>
+                  </div>
+                </div>
+                <div className="h-px w-full bg-[#6A0DAD]/30 my-3" />
+                <div className="text-right font-display font-bold text-2xl text-white">
+                  Total Venue Commitment
+                  <span className="text-[#6A0DAD] ml-2">$26,846</span>
+                </div>
+              </div>
+            </div>
+
+            {/* Deposit */}
+            <div className="bg-gradient-to-br from-[#FF9999]/20 to-[#FF9999]/10 border border-[#FF9999]/30 rounded-2xl md:rounded-3xl p-6 md:p-8">
+              <h3 className="font-display font-bold text-xl md:text-2xl mb-6">Deposit Required</h3>
+              <div className="text-6xl md:text-7xl lg:text-8xl font-display font-bold text-[#6A0DAD] mb-4">
+                $6,711.50
+              </div>
+              <p className="text-base md:text-lg text-white/90">
+                Every sponsorship dollar offsets costs and expands accessibility.
+              </p>
+              <div className="flex gap-4 mt-6">
+                <Button size="lg" className="flex-1 bg-gradient-to-r from-[#FF9999] to-[#6A0DAD] hover:opacity-90 text-white font-bold text-lg">
+                  <Link to="#sponsors">View Sponsorship Levels</Link>
+                </Button>
+                <Button size="lg" variant="outline" className="flex-1 border-2 border-[#6A0DAD] text-[#6A0DAD] hover:bg-[#6A0DAD]/10 font-bold text-lg">
+                  <Link to="#sponsor-form">Become a Sponsor</Link>
+                </Button>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       {/* Sponsorship Levels */}
-      <section id="sponsors" className="section-spacing bg-gradient-to-b from-[#0B1F3B] to-[#0d2847]">
+      <section id="sponsors" className="section-spacing bg-[#1F2937]">
         <div className="container-custom max-w-7xl mx-auto">
           <div className="text-center mb-12 md:mb-16">
-            <span className="inline-block text-xs md:text-sm font-button font-semibold text-[#00BFFF] uppercase tracking-widest mb-4">Partnership</span>
-            <h2 className="font-display font-bold text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl mb-6">
-              Sponsorship & Impact Levels
+            <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">Partnership</span>
+            <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
+              Sponsorship Levels
             </h2>
-            <p className="text-base md:text-lg lg:text-xl text-white/70 max-w-3xl mx-auto">
-              Your partnership directly supports youth digital safety education and creates lasting impact
+            <p className="text-lg md:text-xl text-white/70 mb-12">
+              Custom partnership packages available.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-12">
-            {sponsorLevels.map((level, index) => (
-              <div
-                key={index}
-                className={`relative rounded-2xl md:rounded-3xl overflow-hidden border-2 transition-all hover:scale-105 ${level.popular ? 'border-[#00BFFF]' : 'border-white/10'}`}
-              >
-                <div className={`absolute inset-0 bg-gradient-to-br ${level.gradient}`} />
-                {level.popular && (
-                  <div className="absolute top-0 left-0 right-0 bg-[#00BFFF] text-center py-1.5 md:py-2 font-bold text-xs md:text-sm">
-                    MOST POPULAR
-                  </div>
-                )}
-                <div className="relative z-10 p-4 md:p-6 flex flex-col h-full">
-                  <div className="mb-6">
-                    <h3 className="font-display font-bold text-xl mb-2">{level.name}</h3>
-                    <div className="text-3xl font-bold mb-2">{level.price}</div>
-                    <div className="text-sm text-white/80">{level.highlight}</div>
-                  </div>
-
-                  <ul className="space-y-3 flex-grow">
-                    {level.features.map((feature, featureIndex) => (
-                      <li key={featureIndex} className="flex items-start gap-2 text-sm">
-                        <CheckCircle className="w-4 h-4 text-white/80 flex-shrink-0 mt-0.5" />
-                        <span className="text-white/90">{feature}</span>
-                      </li>
-                    ))}
-                  </ul>
-
-                  <Button asChild className={`w-full mt-6 bg-white text-foreground hover:bg-white/90 font-semibold ${level.popular ? 'font-bold' : ''}`}>
-                    <Link to="#register">Become {level.name}</Link>
-                  </Button>
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+            {/* Community Guardian */}
+            <div className="relative rounded-2xl md:rounded-3xl overflow-hidden border-2 border-white/10 transition-all hover:scale-105">
+              <div className="absolute inset-0 bg-gradient-to-br from-[#8B0000] to-[#1F2937]" />
+              <div className="relative z-10 p-6 md:p-8 flex flex-col h-full">
+                <div className="mb-6">
+                  <h3 className="font-display font-bold text-xl md:text-2xl mb-2">Community Guardian</h3>
+                  <div className="text-3xl md:text-4xl font-display font-bold text-[#6A0DAD] mb-4">$1,000</div>
+                  <p className="text-sm md:text-base text-white/80">Sponsors 10 registrations</p>
                 </div>
-              </div>
-            ))}
-          </div>
 
-          <div className="text-center">
-            <p className="text-lg text-white/70 mb-6">Custom packages available for organizations with specific goals</p>
-            <Button asChild size="lg" variant="outline" className="border-[#00BFFF] text-[#00BFFF] hover:bg-[#00BFFF]/10">
-              <Link to="/contact">
-                <Download className="w-5 h-5 mr-2" />
-                Download Sponsor Prospectus
-              </Link>
-            </Button>
+                <ul className="space-y-3 flex-grow">
+                  <li className="flex items-start gap-2 text-sm md:text-base text-white/90">
+                    <CheckCircle className="w-4 h-4 text-[#6A0DAD] flex-shrink-0 mt-1" />
+                    <span>Recognition in program materials</span>
+                  </li>
+                </ul>
+
+                <Button className="w-full mt-6 bg-white/10 hover:bg-white/20 text-white font-semibold border border-white/20">
+                  Select Level
+                </Button>
+              </div>
+            </div>
+
+            {/* Digital Defender */}
+            <div className="relative rounded-2xl md:rounded-3xl overflow-hidden border-2 border-[#6A0DAD] transition-all hover:scale-105">
+              <div className="absolute inset-0 bg-gradient-to-br from-[#6A0DAD]/80 to-[#6A0DAD]/40" />
+              <div className="relative z-10 p-6 md:p-8 flex flex-col h-full">
+                <div className="mb-6">
+                  <h3 className="font-display font-bold text-xl md:text-2xl mb-2">Digital Defender</h3>
+                  <div className="text-3xl md:text-4xl font-display font-bold text-white mb-4">$5,000</div>
+                  <p className="text-sm md:text-base text-white/80">Funds one youth technology lab</p>
+                </div>
+
+                <ul className="space-y-3 flex-grow">
+                  <li className="flex items-start gap-2 text-sm md:text-base text-white/90">
+                    <CheckCircle className="w-4 h-4 text-white flex-shrink-0 mt-1" />
+                    <span>All Community Guardian benefits</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-sm md:text-base text-white/90">
+                    <CheckCircle className="w-4 h-4 text-white flex-shrink-0 mt-1" />
+                    <span>Logo placement on website and signage</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-sm md:text-base text-white/90">
+                    <CheckCircle className="w-4 h-4 text-white flex-shrink-0 mt-1" />
+                    <span>Speaking opportunity</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-sm md:text-base text-white/90">
+                    <CheckCircle className="w-4 h-4 text-white flex-shrink-0 mt-1" />
+                    <span>Two complimentary passes</span>
+                  </li>
+                </ul>
+
+                <Button className="w-full mt-6 bg-white/10 hover:bg-white/20 text-white font-semibold border border-white/20">
+                  Select Level
+                </Button>
+              </div>
+            </div>
+
+            {/* Technology Protector */}
+            <div className="relative rounded-2xl md:rounded-3xl overflow-hidden border-2 border-white/10 transition-all hover:scale-105">
+              <div className="absolute inset-0 bg-gradient-to-br from-[#1F2937] to-[#8B0000]" />
+              <div className="relative z-10 p-6 md:p-8 flex flex-col h-full">
+                <div className="mb-6">
+                  <h3 className="font-display font-bold text-xl md:text-2xl mb-2">Technology Protector</h3>
+                  <div className="text-3xl md:text-4xl font-display font-bold text-[#6A0DAD] mb-4">$10,000</div>
+                  <p className="text-sm md:text-base text-white/80">Sponsors law enforcement training track</p>
+                </div>
+
+                <ul className="space-y-3 flex-grow">
+                  <li className="flex items-start gap-2 text-sm md:text-base text-white/90">
+                    <CheckCircle className="w-4 h-4 text-[#6A0DAD] flex-shrink-0 mt-1" />
+                    <span>All Digital Defender benefits</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-sm md:text-base text-white/90">
+                    <CheckCircle className="w-4 h-4 text-[#6A0DAD] flex-shrink-0 mt-1" />
+                    <span>Main stage recognition</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-sm md:text-base text-white/90">
+                    <CheckCircle className="w-4 h-4 text-[#6A0DAD] flex-shrink-0 mt-1" />
+                    <span>VIP dinner access</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-sm md:text-base text-white/90">
+                    <CheckCircle className="w-4 h-4 text-[#6A0DAD] flex-shrink-0 mt-1" />
+                    <span>Five complimentary passes</span>
+                  </li>
+                </ul>
+
+                <Button className="w-full mt-6 bg-white/10 hover:bg-white/20 text-white font-semibold border border-white/20">
+                  Select Level
+                </Button>
+              </div>
+            </div>
+
+            {/* Founding Partner */}
+            <div className="relative rounded-2xl md:rounded-3xl overflow-hidden border-2 border-[#FF9999] transition-all hover:scale-105">
+              <div className="absolute inset-0 bg-gradient-to-br from-[#FF9999]/80 via-[#6A0DAD] to-[#6A0DAD]/60" />
+              <div className="relative z-10 p-6 md:p-8 flex flex-col h-full">
+                <div className="mb-6">
+                  <div className="flex items-center justify-between">
+                    <div>
+                      <h3 className="font-display font-bold text-xl md:text-2xl mb-2">Founding Partner</h3>
+                      <div className="text-3xl md:text-4xl font-display font-bold text-white mb-4">$25,000+</div>
+                    </div>
+                    <div className="bg-[#FF9999]/20 rounded-full px-3 py-1 text-xs font-bold text-[#FF9999]">
+                      PREMIUM
+                    </div>
+                  </div>
+                  <p className="text-sm md:text-base text-white/80">Supports national scholarship fund + keynote recognition</p>
+                </div>
+
+                <ul className="space-y-3 flex-grow">
+                  <li className="flex items-start gap-2 text-sm md:text-base text-white/90">
+                    <CheckCircle className="w-4 h-4 text-white flex-shrink-0 mt-1" />
+                    <span>All Technology Protector benefits</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-sm md:text-base text-white/90">
+                    <CheckCircle className="w-4 h-4 text-white flex-shrink-0 mt-1" />
+                    <span>Keynote speaking slot</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-sm md:text-base text-white/90">
+                    <CheckCircle className="w-4 h-4 text-white flex-shrink-0 mt-1" />
+                    <span>Vendor booth + speaking opportunity</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-sm md:text-base text-white/90">
+                    <CheckCircle className="w-4 h-4 text-white flex-shrink-0 mt-1" />
+                    <span>Prominent branding across all materials</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-sm md:text-base text-white/90">
+                    <CheckCircle className="w-4 h-4 text-white flex-shrink-0 mt-1" />
+                    <span>15 complimentary passes</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-sm md:text-base text-white/90">
+                    <CheckCircle className="w-4 h-4 text-white flex-shrink-0 mt-1" />
+                    <span>Advisory board seat</span>
+                  </li>
+                </ul>
+
+                <Button className="w-full mt-6 bg-[#FF9999]/20 hover:bg-[#FF9999]/30 text-white font-semibold border border-[#FF9999]/40">
+                  Select Level
+                </Button>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       {/* Long-Term Impact */}
-      <section className="section-spacing bg-[#0d2847]">
+      <section className="section-spacing bg-[#8B0000]">
         <div className="container-custom max-w-6xl mx-auto">
           <div className="text-center mb-12 md:mb-16">
-            <span className="inline-block text-xs md:text-sm font-button font-semibold text-[#00BFFF] uppercase tracking-widest mb-4">Our Mission</span>
-            <h2 className="font-display font-bold text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl mb-6">
-              Building Safer Digital Futures
+            <span className="inline-block text-xs md:text-sm font-bold text-[#6A0DAD] uppercase tracking-widest mb-4">Our Impact</span>
+            <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
+              Building National Digital Protection Infrastructure
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
             {impacts.map((impact, index) => (
               <div
                 key={index}
-                className="bg-gradient-to-br from-[#00BFFF]/20 to-[#00BFFF]/10 border border-[#00BFFF]/30 rounded-xl md:rounded-2xl p-4 md:p-6"
+                className="bg-gradient-to-br from-[#6A0DAD]/20 to-[#6A0DAD]/10 border border-[#6A0DAD]/30 rounded-xl md:rounded-2xl p-4 md:p-6"
               >
-                <div className="flex items-start gap-3 md:gap-4">
-                  <Target className="w-5 h-5 md:w-6 md:h-6 text-[#00BFFF] flex-shrink-0 mt-0.5 md:mt-1" />
+                <div className="flex items-start gap-3">
+                  <Target className="w-6 h-6 text-[#6A0DAD] flex-shrink-0 mt-1" />
                   <p className="text-sm md:text-base lg:text-lg text-white/90">{impact}</p>
                 </div>
               </div>
@@ -464,37 +674,217 @@ const Events = () => {
         </div>
       </section>
 
-      {/* Final CTA */}
-      <section id="register" className="section-spacing bg-gradient-to-br from-[#00BFFF]/20 to-[#06b6d4]/20">
-        <div className="container-custom max-w-5xl mx-auto text-center">
-          <div className="bg-gradient-to-br from-[#0B1F3B] to-[#0d2847] border border-white/10 rounded-2xl md:rounded-3xl p-8 md:p-12 lg:p-16">
-            <h2 className="font-display font-bold text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl mb-4 md:mb-6">
-              Together, we can build a safer digital future for every child.
+      {/* Call to Action */}
+      <section className="section-spacing bg-gradient-to-br from-[#1F2937] via-[#8B0000] to-[#8B0000]">
+        <div className="container-custom max-w-6xl mx-auto">
+          <div className="bg-gradient-to-br from-[#1F2937] to-[#8B0000] border border-white/10 rounded-2xl md:rounded-3xl p-8 md:p-12 text-center">
+            <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
+              Stand With Guardian Tech Alliance
             </h2>
-            <p className="text-base md:text-lg lg:text-xl text-white/70 mb-8 md:mb-12 max-w-3xl mx-auto">
-              Join the movement that's shifting from reaction to prevention. Your participation matters.
+
+            <p className="text-lg md:text-xl lg:text-2xl text-white/90 mb-8 leading-relaxed">
+              Together we can ensure innovation strengthens security, enforcement remains effective, and the next generation is prepared to defend the digital landscape.
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center mb-6 md:mb-8">
-              <Button asChild size="lg" className="w-full sm:w-auto bg-gradient-to-r from-[#00BFFF] to-[#06b6d4] hover:opacity-90 text-white font-bold text-base md:text-lg px-6 md:px-8 sm:px-10 py-4">
-                <Link to="#register">Register Today</Link>
+            <div className="mb-8">
+              <p className="text-2xl md:text-3xl font-bold text-[#6A0DAD] mb-4">
+                Prevention. Protection. Workforce Readiness.
+              </p>
+              <p className="text-base md:text-lg text-white/80">Tagline</p>
+            </div>
+
+            <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
+              <Button size="lg" className="w-full sm:w-auto bg-gradient-to-r from-[#FF9999] to-[#6A0DAD] hover:opacity-90 text-white font-bold text-lg px-10 py-4">
+                Become a Sponsor
               </Button>
-              <Button asChild size="lg" className="w-full sm:w-auto bg-white/10 hover:bg-white/20 text-white font-semibold text-base md:text-lg px-6 md:px-8 sm:px-10 py-4 border border-white/20">
-                <Link to="#sponsors">Become a Founding Partner</Link>
+              <Button size="lg" variant="outline" className="w-full sm:w-auto border-2 border-[#6A0DAD] text-[#6A0DAD] hover:bg-[#6A0DAD]/10 font-bold text-lg px-10 py-4">
+                Request Conference Information
               </Button>
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center">
-              <Button asChild size="lg" variant="outline" className="w-full sm:w-auto border-2 border-[#dc2626] text-[#dc2626] hover:bg-[#dc2626]/10 font-semibold text-base md:text-lg px-6 md:px-8 sm:px-10 py-4">
-                <Link to="/donate">Donate Now</Link>
+            <div className="h-px w-full bg-white/10 my-6" />
+
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Button size="lg" variant="outline" className="w-full sm:w-auto border-2 border-white/20 text-white hover:bg-white/10 font-semibold text-lg px-10 py-4">
+                <Link to="#sponsor-form">Sponsor Inquiry Form</Link>
               </Button>
-              <Button asChild size="lg" variant="outline" className="w-full sm:w-auto border-2 border-white/20 text-white hover:bg-white/10 font-semibold text-base md:text-lg px-6 md:px-8 sm:px-10 py-4">
+              <Button size="lg" variant="outline" className="w-full sm:w-auto border-2 border-white/20 text-white hover:bg-white/10 font-semibold text-lg px-10 py-4">
                 <Link to="/contact">Contact Us</Link>
               </Button>
             </div>
           </div>
         </div>
       </section>
+
+      {/* Sponsor Inquiry Form */}
+      <section id="sponsor-form" className="section-spacing bg-[#1F2937]">
+        <div className="container-custom max-w-3xl mx-auto">
+          <div className="text-center mb-12">
+            <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">Get In Touch</span>
+            <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
+              Sponsorship Inquiry
+            </h2>
+          </div>
+
+          <div className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm border border-white/10 rounded-2xl md:rounded-3xl p-6 md:p-10">
+            <form onSubmit={handleSubmit} className="space-y-6">
+              <div>
+                <Label htmlFor="organization" className="text-base font-semibold mb-2">Organization Name</Label>
+                <Input
+                  id="organization"
+                  type="text"
+                  required
+                  value={formData.organization}
+                  onChange={(e) => setFormData({ ...formData, organization: e.target.value })}
+                  placeholder="Enter your organization name"
+                  className="py-4"
+                />
+              </div>
+
+              <div>
+                <Label htmlFor="contactName" className="text-base font-semibold mb-2">Contact Name</Label>
+                <Input
+                  id="contactName"
+                  type="text"
+                  required
+                  value={formData.contactName}
+                  onChange={(e) => setFormData({ ...formData, contactName: e.target.value })}
+                  placeholder="Enter contact name"
+                  className="py-4"
+                />
+              </div>
+
+              <div>
+                <Label htmlFor="email" className="text-base font-semibold mb-2">Email</Label>
+                <Input
+                  id="email"
+                  type="email"
+                  required
+                  value={formData.email}
+                  onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                  placeholder="Enter your email address"
+                  className="py-4"
+                />
+              </div>
+
+              <div>
+                <Label htmlFor="phone" className="text-base font-semibold mb-2">Phone</Label>
+                <Input
+                  id="phone"
+                  type="tel"
+                  value={formData.phone}
+                  onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                  placeholder="Enter your phone number (optional)"
+                  className="py-4"
+                />
+              </div>
+
+              <div>
+                <Label htmlFor="level" className="text-base font-semibold mb-2">Sponsorship Level Interest</Label>
+                <select
+                  id="level"
+                  required
+                  value={formData.level}
+                  onChange={(e) => setFormData({ ...formData, level: e.target.value })}
+                  className="w-full px-4 py-4 border-2 border-border rounded-xl focus:outline-none focus:border-[#6A0DAD] bg-white"
+                >
+                  <option value="">Select sponsorship level</option>
+                  <option value="community">$1,000 - Community Guardian</option>
+                  <option value="digital">$5,000 - Digital Defender</option>
+                  <option value="technology">$10,000 - Technology Protector</option>
+                  <option value="founding">$25,000+ - Founding Partner</option>
+                </select>
+              </div>
+
+              <div>
+                <Label htmlFor="message" className="text-base font-semibold mb-2">Message</Label>
+                <Textarea
+                  id="message"
+                  value={formData.message}
+                  onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+                  placeholder="Tell us about your interest (optional)"
+                  rows={4}
+                  className="resize-none"
+                />
+              </div>
+
+              <Button
+                type="submit"
+                className="w-full bg-gradient-to-r from-[#FF9999] to-[#6A0DAD] hover:opacity-90 text-white font-bold text-lg py-4"
+              >
+                <Send className="w-5 h-5 mr-2" />
+                Submit Sponsorship Inquiry
+              </Button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-[#1F2937] border-t border-white/10">
+        <div className="container-custom py-12">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+            {/* Organization */}
+            <div className="space-y-4">
+              <div className="flex items-center gap-3 mb-4">
+                <Shield className="w-8 h-8 text-[#6A0DAD]" />
+                <div>
+                  <h3 className="font-display font-bold text-xl md:text-2xl">Guardian Tech Alliance</h3>
+                  <p className="text-white/70">Digital Defense. Human Security.</p>
+                </div>
+              </div>
+              <p className="text-base text-white/80 leading-relaxed">
+                Strengthening communities through cybersecurity, digital forensics, and workforce development.
+              </p>
+            </div>
+
+            {/* Contact */}
+            <div className="space-y-4">
+              <h4 className="font-semibold text-lg mb-3">Contact</h4>
+              <div className="flex items-center gap-2 mb-3">
+                <Mail className="w-5 h-5 text-[#6A0DAD]" />
+                <span className="text-white/90">info@guardiantechalliance.org</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <Phone className="w-5 h-5 text-[#6A0DAD]" />
+                <span className="text-white/90">713.239.9779</span>
+              </div>
+            </div>
+
+            {/* Social */}
+            <div className="space-y-4">
+              <h4 className="font-semibold text-lg mb-3">Connect</h4>
+              <div className="flex gap-3">
+                <a href="#" className="w-10 h-10 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors">
+                  <Facebook className="w-5 h-5 text-[#6A0DAD]" />
+                </a>
+                <a href="#" className="w-10 h-10 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors">
+                  <Twitter className="w-5 h-5 text-[#6A0DAD]" />
+                </a>
+                <a href="#" className="w-10 h-10 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors">
+                  <Linkedin className="w-5 h-5 text-[#6A0DAD]" />
+                </a>
+                <a href="#" className="w-10 h-10 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors">
+                  <Instagram className="w-5 h-5 text-[#6A0DAD]" />
+                </a>
+              </div>
+            </div>
+
+            {/* Legal */}
+            <div className="space-y-2">
+              <div className="h-px w-full bg-white/10 mb-2" />
+              <div className="text-center text-sm text-white/60">
+                <p>© {new Date().getFullYear()} Guardian Tech Alliance. All rights reserved.</p>
+                <div className="flex justify-center gap-4 mt-2">
+                  <Link to="/privacy" className="hover:text-[#6A0DAD] transition-colors">Privacy Policy</Link>
+                  <span>•</span>
+                  <Link to="/terms" className="hover:text-[#6A0DAD] transition-colors">Terms of Service</Link>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 };
