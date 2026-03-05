@@ -92,11 +92,11 @@ const Events = () => {
         <div className="absolute inset-0">
           <img 
             src="/lovable-uploads/e3906ea913d7c97b5ffb0f826bde2970.jpg"
-            alt="Technology Conference Background"
+            alt="Conference"
             className="w-full h-full object-cover"
           />
           {/* Dark Overlay for readability */}
-          <div className="absolute inset-0 bg-gradient-to-b from-[#1F2937]/20 via-[#0d2847]/15 to-[#0B1F3B]/10" />
+          <div className="absolute inset-0 bg-[#1F2937]/30" />
         </div>
         
         {/* Content Overlay */}
