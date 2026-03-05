@@ -96,7 +96,7 @@ const Events = () => {
             className="w-full h-full object-cover"
           />
           {/* Dark Overlay for readability */}
-          <div className="absolute inset-0 bg-gradient-to-b from-[#1F2937]/40 via-[#0d2847]/50 to-[#0B1F3B]/70" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#1F2937]/20 via-[#0d2847]/15 to-[#0B1F3B]/10" />
         </div>
         
         {/* Content Overlay */}
