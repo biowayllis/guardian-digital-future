@@ -97,19 +97,19 @@ const Events = () => {
             {/* Left Content */}
             <div className="space-y-6 md:space-y-8 order-2 lg:order-1">
               <div className="space-y-4">
-                <div className="bg-[#FF9999]/20 border border-[#FF9999]/40 rounded-full px-6 py-3 mb-6">
-                  <span className="text-[#FF9999] font-bold text-sm uppercase tracking-widest">Conference</span>
+                <div className="bg-[#3B82F6]/20 border border-[#3B82F6]/40 rounded-full px-6 py-3 mb-6">
+                  <span className="text-[#3B82F6] font-bold text-sm uppercase tracking-widest">Conference</span>
                 </div>
 
                 <h1 className="font-display font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-tight">
                   <span className="text-white">National Technology,</span>
                   <br className="hidden sm:block" />
-                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FF9999] via-[#6A0DAD] to-[#6A0DAD]">
+                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#3B82F6] via-[#6A0DAD] to-[#6A0DAD]">
                     Crime & Digital Protection Conference
                   </span>
                 </h1>
 
-                <div className="h-1 w-32 bg-gradient-to-r from-[#FF9999] to-[#6A0DAD]" />
+                <div className="h-1 w-32 bg-gradient-to-r from-[#3B82F6] to-[#6A0DAD]" />
 
                 <p className="text-2xl md:text-3xl text-white/90 font-light">
                   Hosted by
@@ -135,7 +135,7 @@ const Events = () => {
                   </div>
 
                   <div className="flex items-center gap-3">
-                    <Shield className="w-6 h-6 text-[#FF9999] flex-shrink-0" />
+                    <Shield className="w-6 h-6 text-[#3B82F6] flex-shrink-0" />
                     <div>
                       <div className="font-semibold text-lg">National Movement</div>
                       <div className="text-white/70">Building safer digital futures</div>
@@ -145,7 +145,7 @@ const Events = () => {
               </div>
 
               <div className="flex flex-col sm:flex-row gap-4 pt-8">
-                <Button size="lg" className="bg-gradient-to-r from-[#FF9999] to-[#6A0DAD] hover:opacity-90 text-white font-bold text-lg px-8 py-4">
+                <Button size="lg" className="bg-gradient-to-r from-[#3B82F6] to-[#6A0DAD] hover:opacity-90 text-white font-bold text-lg px-8 py-4">
                   Register Interest
                 </Button>
                 <Button 
@@ -171,7 +171,7 @@ const Events = () => {
       <section className="section-spacing bg-gradient-to-b from-[#1F2937] to-[#1F2937]">
         <div className="container-custom max-w-6xl mx-auto">
           <div className="text-center mb-12 md:mb-16">
-            <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">Our Vision</span>
+            <span className="inline-block text-xs md:text-sm font-bold text-[#3B82F6] uppercase tracking-widest mb-4">Our Vision</span>
             <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
               Executive Summary
             </h2>
@@ -179,14 +179,14 @@ const Events = () => {
 
           <div className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm border border-white/10 rounded-2xl md:rounded-3xl p-6 md:p-12 mb-12">
             <p className="text-base md:text-lg lg:text-xl leading-relaxed text-white/90 mb-8">
-              Technology is evolving faster than institutions can secure it. <span className="text-[#FF9999] font-semibold">Artificial intelligence misuse, deepfakes, cybercrime, digital exploitation, and cross-border criminal networks</span> present escalating risks to families, schools, businesses, and public agencies.
+              Technology is evolving faster than institutions can secure it. <span className="text-[#3B82F6] font-semibold">Artificial intelligence misuse, deepfakes, cybercrime, digital exploitation, and cross-border criminal networks</span> present escalating risks to families, schools, businesses, and public agencies.
             </p>
 
             <p className="text-base md:text-lg lg:text-xl leading-relaxed text-white/90 mb-8">
               The National Technology, Crime & Digital Protection Conference is a multi-day convening designed to unite law enforcement, prosecutors, legislators, technologists, educators, and workforce leaders around one objective:
             </p>
 
-            <div className="inline-block bg-gradient-to-r from-[#FF9999] via-[#6A0DAD] to-[#6A0DAD] rounded-full px-8 py-3 mb-8">
+            <div className="inline-block bg-gradient-to-r from-[#3B82F6] via-[#6A0DAD] to-[#6A0DAD] rounded-full px-8 py-3 mb-8">
               <span className="font-bold text-xl md:text-2xl">Prevention. Protection. Workforce Readiness.</span>
             </div>
 
@@ -222,7 +222,7 @@ const Events = () => {
       <section className="section-spacing bg-[#1F2937]">
         <div className="container-custom max-w-6xl mx-auto">
           <div className="text-center mb-12 md:mb-16">
-            <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">The Challenge</span>
+            <span className="inline-block text-xs md:text-sm font-bold text-[#3B82F6] uppercase tracking-widest mb-4">The Challenge</span>
             <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
               The Challenge
             </h2>
@@ -236,8 +236,8 @@ const Events = () => {
                   key={index}
                   className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 flex items-start gap-4"
                 >
-                  <div className="w-12 h-12 bg-[#FF9999]/20 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <IconComponent className="w-6 h-6 text-[#FF9999]" />
+                  <div className="w-12 h-12 bg-[#3B82F6]/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <IconComponent className="w-6 h-6 text-[#3B82F6]" />
                   </div>
                   <p className="text-base md:text-lg text-white/90">{item.title}</p>
                 </div>
@@ -289,13 +289,13 @@ const Events = () => {
       <section className="section-spacing bg-[#1F2937]">
         <div className="container-custom max-w-6xl mx-auto">
           <div className="text-center mb-12 md:mb-16">
-            <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">Our Approach</span>
+            <span className="inline-block text-xs md:text-sm font-bold text-[#3B82F6] uppercase tracking-widest mb-4">Our Approach</span>
             <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
               What Makes This Conference Different
             </h2>
           </div>
 
-          <div className="bg-gradient-to-br from-[#FF9999]/20 to-[#FF9999]/10 border border-[#FF9999]/30 rounded-2xl md:rounded-3xl p-8 md:p-12">
+          <div className="bg-gradient-to-br from-[#3B82F6]/20 to-[#3B82F6]/10 border border-[#3B82F6]/30 rounded-2xl md:rounded-3xl p-8 md:p-12">
             <p className="text-lg md:text-xl leading-relaxed text-white/90 mb-8">
               Most conferences focus on innovation.
             </p>
@@ -315,7 +315,7 @@ const Events = () => {
                       <div className="flex items-center gap-2 mb-2">
                         <span className="text-lg md:text-xl font-bold text-white">{item.title}</span>
                       </div>
-                      <div className="h-px w-8 bg-[#FF9999]/30" />
+                      <div className="h-px w-8 bg-[#3B82F6]/30" />
                     </div>
                     <p className="text-base md:text-lg text-white/80">We unite:</p>
                   </div>
@@ -336,7 +336,7 @@ const Events = () => {
       <section className="section-spacing bg-gradient-to-b from-[#1F2937] to-[#1F2937]">
         <div className="container-custom max-w-6xl mx-auto">
           <div className="text-center mb-12 md:mb-16">
-            <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">Agenda</span>
+            <span className="inline-block text-xs md:text-sm font-bold text-[#3B82F6] uppercase tracking-widest mb-4">Agenda</span>
             <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
               Conference Program
             </h2>
@@ -348,14 +348,14 @@ const Events = () => {
               <div className="bg-[#6A0DAD] p-6 md:p-8">
                 <div className="flex items-center justify-between mb-6">
                   <h3 className="font-display font-bold text-2xl md:text-3xl">Day 1 – Technology Foundations & Digital Defense</h3>
-                  <div className="bg-[#FF9999]/20 rounded-full px-6 py-2 text-sm font-bold text-[#FF9999]">
+                  <div className="bg-[#3B82F6]/20 rounded-full px-6 py-2 text-sm font-bold text-[#3B82F6]">
                     September 10, 2026
                   </div>
                 </div>
                 <div className="space-y-4 md:space-y-6">
                   {day1Sessions.map((session, index) => (
                     <div key={index} className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 bg-white/5 rounded-xl p-4 md:p-5">
-                      <div className="text-[#FF9999] font-bold text-sm md:text-base mb-2">{session.time}</div>
+                      <div className="text-[#3B82F6] font-bold text-sm md:text-base mb-2">{session.time}</div>
                       <p className="text-base md:text-lg text-white/90">{session.title}</p>
                     </div>
                   ))}
@@ -377,7 +377,7 @@ const Events = () => {
                 <div className="space-y-4 md:space-y-6">
                   {day2Sessions.map((session, index) => (
                     <div key={index} className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 bg-white/10 rounded-xl p-4 md:p-5">
-                      <div className="text-[#FF9999] font-bold text-sm md:text-base mb-2">{session.time}</div>
+                      <div className="text-[#3B82F6] font-bold text-sm md:text-base mb-2">{session.time}</div>
                       <p className="text-base md:text-lg text-white/90">{session.title}</p>
                     </div>
                   ))}
@@ -392,7 +392,7 @@ const Events = () => {
       <section className="section-spacing bg-[#1F2937]">
         <div className="container-custom max-w-6xl mx-auto">
           <div className="text-center mb-12 md:mb-16">
-            <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">Attendees</span>
+            <span className="inline-block text-xs md:text-sm font-bold text-[#3B82F6] uppercase tracking-widest mb-4">Attendees</span>
             <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
               Who Attends
             </h2>
@@ -418,7 +418,7 @@ const Events = () => {
       <section className="section-spacing bg-gradient-to-b from-[#1F2937] to-[#1F2937]">
         <div className="container-custom max-w-6xl mx-auto">
           <div className="text-center mb-12 md:mb-16">
-            <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">Investment</span>
+            <span className="inline-block text-xs md:text-sm font-bold text-[#3B82F6] uppercase tracking-widest mb-4">Investment</span>
             <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
               Event Investment Overview
             </h2>
@@ -480,7 +480,7 @@ const Events = () => {
             </div>
 
             {/* Deposit */}
-            <div className="bg-gradient-to-br from-[#FF9999]/20 to-[#FF9999]/10 border border-[#FF9999]/30 rounded-2xl md:rounded-3xl p-6 md:p-8">
+            <div className="bg-gradient-to-br from-[#3B82F6]/20 to-[#3B82F6]/10 border border-[#3B82F6]/30 rounded-2xl md:rounded-3xl p-6 md:p-8">
               <h3 className="font-display font-bold text-xl md:text-2xl mb-6">Deposit Required</h3>
               <div className="text-6xl md:text-7xl lg:text-8xl font-display font-bold text-[#6A0DAD] mb-4">
                 $6,711.50
@@ -491,7 +491,7 @@ const Events = () => {
               <div className="flex gap-4 mt-6">
                 <Button 
                   size="lg" 
-                  className="flex-1 bg-gradient-to-r from-[#FF9999] to-[#6A0DAD] hover:opacity-90 text-white font-bold text-lg"
+                  className="flex-1 bg-gradient-to-r from-[#3B82F6] to-[#6A0DAD] hover:opacity-90 text-white font-bold text-lg"
                   onClick={() => document.getElementById('sponsors')?.scrollIntoView({ behavior: 'smooth' })}
                 >
                   View Sponsorship Levels
@@ -514,7 +514,7 @@ const Events = () => {
       <section id="sponsors" className="section-spacing bg-[#1F2937]">
         <div className="container-custom max-w-7xl mx-auto">
           <div className="text-center mb-12 md:mb-16">
-            <span className="inline-block text-xs md:text-sm font-bold text-[#FF9999] uppercase tracking-widest mb-4">Partnership</span>
+            <span className="inline-block text-xs md:text-sm font-bold text-[#3B82F6] uppercase tracking-widest mb-4">Partnership</span>
             <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
               Sponsorship Levels
             </h2>
@@ -627,8 +627,8 @@ const Events = () => {
             </div>
 
             {/* Founding Partner */}
-            <div className="relative rounded-2xl md:rounded-3xl overflow-hidden border-2 border-[#FF9999] transition-all hover:scale-105">
-              <div className="absolute inset-0 bg-gradient-to-br from-[#FF9999]/80 via-[#6A0DAD] to-[#6A0DAD]/60" />
+            <div className="relative rounded-2xl md:rounded-3xl overflow-hidden border-2 border-[#3B82F6] transition-all hover:scale-105">
+              <div className="absolute inset-0 bg-gradient-to-br from-[#3B82F6]/80 via-[#6A0DAD] to-[#6A0DAD]/60" />
               <div className="relative z-10 p-6 md:p-8 flex flex-col h-full">
                 <div className="mb-6">
                   <div className="flex items-center justify-between">
